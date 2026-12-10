@@ -1,0 +1,293 @@
+{
+  "cases": {
+    "c24_s24": {
+      "solve_seconds": 8.7889681,
+      "Cp_max": 0.5730856090712426,
+      "closed_tips": false,
+      "panels": 4608,
+      "speed_mps": 30.0,
+      "reference_nodes_used": false,
+      "source_sha256": "9b549fe3a909c68072bc74d8d5d05bd4bbb32c0b69af658aa2daaa8a413e5faa",
+      "span_intervals": 24,
+      "level": "c24_s24",
+      "span_spacing": "uniform",
+      "CD_inviscid": 0.0064737333583955855,
+      "smallest_span_interval_mm": 51.85833333333312,
+      "first_chord_interval_mm": 0.4715913966787184,
+      "connected_root": false,
+      "sref_m2": 1.239223328,
+      "wake_segments": 48,
+      "linear_solver": "in-place LU, 32 sampled equation residual checks",
+      "normal_velocity_rms_mps": 5.110826894619773e-13,
+      "flowpanel_version": "2.0.0",
+      "density_kg_m3": 1.225,
+      "triangulation": "structured",
+      "contour_metric": "arc",
+      "aoa_deg": 4.2,
+      "spacing": "bounded",
+      "adapter": "weber_ordered",
+      "normal_velocity_residual_mps": 6.225908677492953e-12,
+      "units": "m",
+      "contour_intervals": 48,
+      "maximum_sampled_node_CAD_distance_mm": 2.5763818756669686e-08,
+      "pressure_reconstruction": "legacy_flowpanel",
+      "Cp_min": -2.75376090061346,
+      "boundary_solver": "open direct",
+      "CL": 0.27893457841026237,
+      "bref_m": 2.4892
+    },
+    "c54_s24": {
+      "solve_seconds": 30.9961786,
+      "Cp_max": 0.5884415663362967,
+      "closed_tips": false,
+      "panels": 10368,
+      "speed_mps": 30.0,
+      "reference_nodes_used": false,
+      "source_sha256": "9b549fe3a909c68072bc74d8d5d05bd4bbb32c0b69af658aa2daaa8a413e5faa",
+      "span_intervals": 24,
+      "level": "c54_s24",
+      "span_spacing": "uniform",
+      "CD_inviscid": 0.005357831199781063,
+      "smallest_span_interval_mm": 51.85833333333312,
+      "first_chord_interval_mm": 0.08292692016175351,
+      "connected_root": false,
+      "sref_m2": 1.239223328,
+      "wake_segments": 48,
+      "linear_solver": "in-place LU, 32 sampled equation residual checks",
+      "normal_velocity_rms_mps": 1.7102434058094172e-12,
+      "flowpanel_version": "2.0.0",
+      "density_kg_m3": 1.225,
+      "triangulation": "structured",
+      "contour_metric": "arc",
+      "aoa_deg": 4.2,
+      "spacing": "bounded",
+      "adapter": "weber_ordered",
+      "normal_velocity_residual_mps": 1.98552285723963e-11,
+      "units": "m",
+      "contour_intervals": 108,
+      "maximum_sampled_node_CAD_distance_mm": 2.5763818756669686e-08,
+      "pressure_reconstruction": "legacy_flowpanel",
+      "Cp_min": -6.824289828252943,
+      "boundary_solver": "open direct",
+      "CL": 0.2692453761689056,
+      "bref_m": 2.4892
+    },
+    "c36_s16": {
+      "solve_seconds": 4.3655519,
+      "Cp_max": 0.5556390749130158,
+      "closed_tips": false,
+      "panels": 4608,
+      "speed_mps": 30.0,
+      "reference_nodes_used": false,
+      "source_sha256": "9b549fe3a909c68072bc74d8d5d05bd4bbb32c0b69af658aa2daaa8a413e5faa",
+      "span_intervals": 16,
+      "level": "c36_s16",
+      "span_spacing": "uniform",
+      "CD_inviscid": 0.005268120708231057,
+      "smallest_span_interval_mm": 77.78749999999991,
+      "first_chord_interval_mm": 0.19454390510327357,
+      "connected_root": false,
+      "sref_m2": 1.239223328,
+      "wake_segments": 32,
+      "linear_solver": "in-place LU, 32 sampled equation residual checks",
+      "normal_velocity_rms_mps": 7.572272506596759e-13,
+      "flowpanel_version": "2.0.0",
+      "density_kg_m3": 1.225,
+      "triangulation": "structured",
+      "contour_metric": "arc",
+      "aoa_deg": 4.2,
+      "spacing": "bounded",
+      "adapter": "weber_ordered",
+      "normal_velocity_residual_mps": 1.0011769191464737e-11,
+      "units": "m",
+      "contour_intervals": 72,
+      "maximum_sampled_node_CAD_distance_mm": 3.111880020250697e-07,
+      "pressure_reconstruction": "legacy_flowpanel",
+      "Cp_min": -0.7240308205629706,
+      "boundary_solver": "open direct",
+      "CL": 0.2693036675548874,
+      "bref_m": 2.4892
+    },
+    "c36_s36": {
+      "solve_seconds": 21.9529768,
+      "Cp_max": 0.6249113562723383,
+      "closed_tips": false,
+      "panels": 10368,
+      "speed_mps": 30.0,
+      "reference_nodes_used": false,
+      "source_sha256": "9b549fe3a909c68072bc74d8d5d05bd4bbb32c0b69af658aa2daaa8a413e5faa",
+      "span_intervals": 36,
+      "level": "c36_s36",
+      "span_spacing": "uniform",
+      "CD_inviscid": 0.006506584732998841,
+      "smallest_span_interval_mm": 34.57222222222208,
+      "first_chord_interval_mm": 0.19454390510327357,
+      "connected_root": false,
+      "sref_m2": 1.239223328,
+      "wake_segments": 72,
+      "linear_solver": "in-place LU, 32 sampled equation residual checks",
+      "normal_velocity_rms_mps": 1.383856954570659e-12,
+      "flowpanel_version": "2.0.0",
+      "density_kg_m3": 1.225,
+      "triangulation": "structured",
+      "contour_metric": "arc",
+      "aoa_deg": 4.2,
+      "spacing": "bounded",
+      "adapter": "weber_ordered",
+      "normal_velocity_residual_mps": 1.8011842017884305e-11,
+      "units": "m",
+      "contour_intervals": 72,
+      "maximum_sampled_node_CAD_distance_mm": 3.674464352015121e-05,
+      "pressure_reconstruction": "legacy_flowpanel",
+      "Cp_min": -23.804565569805433,
+      "boundary_solver": "open direct",
+      "CL": 0.2783537895650466,
+      "bref_m": 2.4892
+    },
+    "c36_s24": {
+      "solve_seconds": 2.9562639,
+      "Cp_max": 0.5868573866575819,
+      "closed_tips": false,
+      "panels": 6912,
+      "speed_mps": 30.0,
+      "reference_nodes_used": false,
+      "source_sha256": "9b549fe3a909c68072bc74d8d5d05bd4bbb32c0b69af658aa2daaa8a413e5faa",
+      "span_intervals": 24,
+      "level": "medium",
+      "span_spacing": "uniform",
+      "CD_inviscid": 0.005918717808346833,
+      "smallest_span_interval_mm": 51.85833333333312,
+      "first_chord_interval_mm": 0.19454390510327357,
+      "connected_root": false,
+      "sref_m2": 1.239223328,
+      "wake_segments": 48,
+      "linear_solver": "in-place LU, 32 sampled equation residual checks",
+      "normal_velocity_rms_mps": 1.0639991436603727e-12,
+      "flowpanel_version": "2.0.0",
+      "density_kg_m3": 1.225,
+      "triangulation": "structured",
+      "contour_metric": "arc",
+      "aoa_deg": 4.2,
+      "spacing": "bounded",
+      "adapter": "weber_ordered",
+      "normal_velocity_residual_mps": 1.4050538510446131e-11,
+      "units": "m",
+      "contour_intervals": 72,
+      "maximum_sampled_node_CAD_distance_mm": 2.5763818756669686e-08,
+      "pressure_reconstruction": "legacy_flowpanel",
+      "Cp_min": -5.240463773982463,
+      "boundary_solver": "open direct",
+      "CL": 0.273732571533072,
+      "bref_m": 2.4892
+    }
+  },
+  "pairs": [
+    {
+      "direction": "chord",
+      "pair": "c24_s24 -> c36_s24",
+      "CL_percent": 1.8649558999957128,
+      "CD_percent": 8.573345847322711,
+      "Cp_RMS": 0.024859346984730902,
+      "Cp_p95": 0.05372038143936385,
+      "principal_contribution_RMS": 0.045224091804334114,
+      "gradient_contribution_RMS": 0.05080432762782425,
+      "passed": false
+    },
+    {
+      "direction": "chord",
+      "pair": "c36_s24 -> c54_s24",
+      "CL_percent": 1.6392624885797624,
+      "CD_percent": 9.476488434281883,
+      "Cp_RMS": 0.02277108180900619,
+      "Cp_p95": 0.05393463212027198,
+      "principal_contribution_RMS": 0.0302349274113376,
+      "gradient_contribution_RMS": 0.030455531810705046,
+      "passed": false
+    },
+    {
+      "direction": "span",
+      "pair": "c36_s16 -> c36_s24",
+      "CL_percent": 1.644576183605806,
+      "CD_percent": 12.349699943269421,
+      "Cp_RMS": 0.027921460735167367,
+      "Cp_p95": 0.06738376665922215,
+      "principal_contribution_RMS": 0.051075013664191385,
+      "gradient_contribution_RMS": 0.052937736934323985,
+      "passed": false
+    },
+    {
+      "direction": "span",
+      "pair": "c36_s24 -> c36_s36",
+      "CL_percent": 1.6882236578909415,
+      "CD_percent": 9.93233574716086,
+      "Cp_RMS": 0.0263305894128647,
+      "Cp_p95": 0.06715220307318638,
+      "principal_contribution_RMS": 0.04953648639117149,
+      "gradient_contribution_RMS": 0.050558917006929216,
+      "passed": false
+    }
+  ],
+  "inputs": [
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c24_s24\\results\\wing_L.vtk",
+      "sha256": "bca16b9681700473c8a99f611866c3566f64bcb9a0631befd5e73c9b9df2ecba"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c24_s24\\results\\wing_R.vtk",
+      "sha256": "714f29d129763bfc3c761ce991d521ec168a9f984fedba85c4ed1fda34659b5f"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c24_s24\\results\\coefficients.toml",
+      "sha256": "834c0a70aa26e46e67086412c72785d810e4a56b7864d73d47b9b3c886953711"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c54_s24\\results\\wing_L.vtk",
+      "sha256": "f952fbb512b964723bfe89eb55e1cecf7f36bf1bd7cf1fb40e88f9ac30768d9a"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c54_s24\\results\\wing_R.vtk",
+      "sha256": "bce3e192b46a6d024acf29bb39981347d21513e0ee74db4f35c2355d63b5593f"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c54_s24\\results\\coefficients.toml",
+      "sha256": "92f29028a257147f1669e57f912ecbe3b5f2a1e8f5df82596425eb6326fb78fb"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c36_s16\\results\\wing_L.vtk",
+      "sha256": "8fd7e89d553f4cb9a8c833b4c91a1bc155718e65a55189412f25146a2cf3c1ee"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c36_s16\\results\\wing_R.vtk",
+      "sha256": "de3d111e35915700fa0b6cdd11fcf84a8d9a32f9179bb25dec65ddb7cf9dbdc6"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c36_s16\\results\\coefficients.toml",
+      "sha256": "c4c7634599ab9feee478ab3dfd282d2bc338d514f22ca74b55afe27a323ddad3"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c36_s36\\results\\wing_L.vtk",
+      "sha256": "1e4809cf681378e093a65c980ba3ece726d393646d107a1a5424129994445890"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c36_s36\\results\\wing_R.vtk",
+      "sha256": "ec9353270cb65a2ac0b6feee3b27ad3a0c6defadd61f3aa6f9eefd0b6be8e3b0"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\native_directional_control\\c36_s36\\results\\coefficients.toml",
+      "sha256": "89789367b9153a9ff88b8ac2e82a2848f8acfee42cb022698c9cc64615c672dc"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\cad_official_method\\medium\\results\\wing_L.vtk",
+      "sha256": "28984ad53af43c49a65a3adca4fbd739132e5fce41dcbf23c339d6cc32909fd5"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\cad_official_method\\medium\\results\\wing_R.vtk",
+      "sha256": "c5141631fabfab92645ff9f0a98d2360b0f5267d57ddc52166b5b20ba3904c7b"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\cad_official_method\\medium\\results\\coefficients.toml",
+      "sha256": "aa155a375677a965af8ea97a69882035ace925ba7c5033930140268af0871d92"
+    }
+  ],
+  "note": "One directional sequence alone cannot establish full mesh convergence. Contributions describe raw Bernoulli Cp; their RMS values are not additive. Reported Cp metrics use saved Cp including TE correction. No smoothing or clipping."
+}

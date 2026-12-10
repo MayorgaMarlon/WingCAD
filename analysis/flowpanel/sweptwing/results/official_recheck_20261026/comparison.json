@@ -1,0 +1,66 @@
+{
+  "official": {
+    "official_source": "C:\\Users\\PERSONAL\\.julia\\packages\\FLOWPanel\\mJsRb\\src\\..\\examples\\sweptwing.jl",
+    "panels": 2880,
+    "speed_mps": 30.0,
+    "CD_inviscid": 0.006597903105963339,
+    "execution_override": "paraview=false; spline diagnostic previews disabled for PythonPlot compatibility; no geometry, mesh or numerical changes",
+    "official_source_sha256": "943be6f413f051f67df493e75477dfb79132978622992a1784c05093f9bfe3c1",
+    "CL_experimental": 0.238,
+    "flowpanel_version": "2.0.0",
+    "CD_experimental": 0.005,
+    "density_kg_m3": 1.225,
+    "aoa_deg": 4.2,
+    "CL": 0.2715607829840911,
+    "aspect_ratio": 5.0,
+    "span_m": 2.4892
+  },
+  "wingcad": {
+    "adapter": "weber_ordered",
+    "units": "m",
+    "level": "c122_s81 - parent panels (saved result)",
+    "contour_intervals": 244,
+    "span_intervals": 81,
+    "panels": 79056,
+    "source_sha256": "9b549fe3a909c68072bc74d8d5d05bd4bbb32c0b69af658aa2daaa8a413e5faa",
+    "maximum_sampled_node_CAD_distance_mm": 3.755070408044331e-05,
+    "first_chord_interval_mm": 0.015162954999823341,
+    "smallest_span_interval_mm": 15.365432098765268,
+    "speed_mps": 30.0,
+    "aoa_deg": 4.2,
+    "density_kg_m3": 1.225,
+    "bref_m": 2.4892,
+    "sref_m2": 1.239223328,
+    "reference_nodes_used": false,
+    "connected_root": true,
+    "pressure_reconstruction": "parent panels / center collocation / LS gradient",
+    "triangulation": "mirrored_shortest",
+    "spacing": "bounded",
+    "span_spacing": "uniform",
+    "closed_tips": false,
+    "contour_metric": "arc",
+    "result_only": true,
+    "CL": 0.2532599628026929,
+    "CD_inviscid": 0.003725695576366839,
+    "Cp_min": -0.6955178163470392,
+    "Cp_max": 0.567629615183974,
+    "normal_velocity_residual_mps": 1.3188072855996325e-10,
+    "parent_panels": 39528,
+    "solved_unknowns": 19764
+  },
+  "wingcad_minus_official_percent": {
+    "CL": -6.739124839859622,
+    "CD_inviscid": -43.532126547910835
+  },
+  "fresh_minus_previous_official": {
+    "CL": 5.551115123125783e-17,
+    "CD_inviscid": 5.204170427930421e-18
+  },
+  "inputs": {
+    "exports\\flowpanel\\weber\\official_recheck_20261026\\coefficients.toml": "3b9f0c8a1915e00ae288b44170d72a3f25d1b1d6c4df1df74abffdcb29252818",
+    "exports\\flowpanel\\weber\\official_recheck_20261026\\wing_L.vtk": "fdfb35334bea439605e563c74041e755bb68aaa873659404ac4b955a7548a245",
+    "exports\\flowpanel\\weber\\official_recheck_20261026\\wing_R.vtk": "518da9a1a1153b3c2525abc523bb810dbeab5761fbbe4d97189643eef820b9b0",
+    "exports\\flowpanel\\weber\\parent_panel_control\\c122_s81\\wingcad_view\\results\\coefficients.toml": "231d2da5e14ea64ab308cb55725cf61dd8577d6041433b3a0db2b3a745ccde01",
+    "exports\\flowpanel\\weber\\parent_panel_control\\c122_s81\\wingcad_view\\results\\wing_C.vtk": "d85ea9983a27c55ae86c381afb7da93a40ff53a584a66103d89bd4d175f5f023"
+  }
+}

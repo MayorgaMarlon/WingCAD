@@ -19,6 +19,7 @@ from PySide6.QtWidgets import (
     QMessageBox,
     QPushButton,
     QScrollArea,
+    QSplitter,
     QStackedWidget,
     QTabWidget,
     QVBoxLayout,
@@ -68,9 +69,11 @@ class MainWindow(QMainWindow):
         self.limites_modelo = None
 
         self.setWindowTitle(
-            "Parametric Aircraft Modeler"
+            "WingCAD | Aircraft Design & Analysis"
         )
         self.resize(1450, 900)
+        from gui.theme import STYLESHEET
+        self.setStyleSheet(STYLESHEET)
 
         self._crear_interfaz()
         self._configurar_visualizador()
@@ -98,7 +101,7 @@ class MainWindow(QMainWindow):
         )
 
         titulo = QLabel(
-            "AIRCRAFT MODEL"
+            "WingCAD"
         )
         titulo.setStyleSheet(
             """
@@ -414,7 +417,7 @@ class MainWindow(QMainWindow):
         # -----------------------------------------------------
 
         grupo_resultados = QGroupBox(
-            "Results"
+            "Component data"
         )
         distribucion_resultados = QVBoxLayout(
             grupo_resultados
@@ -449,10 +452,37 @@ class MainWindow(QMainWindow):
 
         desplazamiento_panel = QScrollArea()
         desplazamiento_panel.setWidgetResizable(True)
-        desplazamiento_panel.setFixedWidth(410)
+        desplazamiento_panel.setMinimumWidth(330)
         desplazamiento_panel.setWidget(
             contenido_panel
         )
+        # Separate project management from the long component editor.
+        sidebar_tabs = QTabWidget()
+        sidebar_tabs.addTab(desplazamiento_panel, "Project")
+        for label, widgets in (
+            ("Properties", (grupo_propiedades, self.panel_placement)),
+            ("Export & data", (self.boton_exportar, self.boton_exportar_proyecto, grupo_resultados)),
+        ):
+            page = QWidget()
+            page_layout = QVBoxLayout(page)
+            for widget in widgets:
+                distribucion_panel.removeWidget(widget)
+                page_layout.addWidget(widget)
+            page_layout.addStretch()
+            scroll = QScrollArea()
+            scroll.setWidgetResizable(True)
+            scroll.setWidget(page)
+            sidebar_tabs.addTab(scroll, label)
+        hint = QLabel("Select a component, then open Properties to edit its geometry and position.")
+        hint.setWordWrap(True)
+        hint.setProperty('role', 'hint')
+        distribucion_panel.insertWidget(distribucion_panel.count()-1, hint)
+        self.boton_guardar_proyecto.setProperty('role', 'primary')
+        self.boton_eliminar.setProperty('role', 'danger')
+        self.boton_guardar_proyecto.setShortcut('Ctrl+S')
+        self.boton_abrir_proyecto.setShortcut('Ctrl+O')
+        self.boton_guardar_proyecto.setToolTip('Save project (Ctrl+S)')
+        self.boton_abrir_proyecto.setToolTip('Open a .wingcad project (Ctrl+O)')
 
         # =====================================================
         # VISUALIZADOR 3D
@@ -536,16 +566,28 @@ class MainWindow(QMainWindow):
             self.visualizador
         )
 
-        distribucion_principal.addWidget(
-            desplazamiento_panel
-        )
+        workspace_splitter = QSplitter(Qt.Orientation.Horizontal)
+        workspace_splitter.setChildrenCollapsible(False)
+        workspace_splitter.addWidget(sidebar_tabs)
         workspace_tabs = QTabWidget()
         workspace_tabs.addTab(grupo_visualizador, "Design")
         self.analysis_panel = FlowPanelPanel(self.aplicacion, self)
-        workspace_tabs.addTab(self.analysis_panel, "Analysis / FLOWPanel")
+        from gui.panel_mesh_tab import PanelMeshTab
+        self.panel_mesh_tab = PanelMeshTab(self.aplicacion, self)
+        workspace_tabs.addTab(self.panel_mesh_tab, "Surface panels")
+        workspace_tabs.addTab(self.analysis_panel, "Aerodynamics / FLOWPanel")
+        workspace_tabs.setTabToolTip(0, 'Create and edit the aircraft geometry.')
+        workspace_tabs.setTabToolTip(1, 'Generate and inspect surface panels for any CAD example; no aerodynamic solve.')
+        workspace_tabs.setTabToolTip(2, 'Prepare supported aerodynamic cases, run FLOWPanel and inspect saved results.')
+        self.workspace_tabs = workspace_tabs
         # Modelling tools belong to Design; analysis uses the full window width.
-        workspace_tabs.currentChanged.connect(lambda index: desplazamiento_panel.setVisible(index == 0))
-        distribucion_principal.addWidget(workspace_tabs, 1)
+        workspace_tabs.currentChanged.connect(lambda index: sidebar_tabs.setVisible(index == 0))
+        workspace_splitter.addWidget(workspace_tabs)
+        workspace_splitter.setStretchFactor(0, 0)
+        workspace_splitter.setStretchFactor(1, 1)
+        workspace_splitter.setSizes([410, 1040])
+        distribucion_principal.addWidget(workspace_splitter, 1)
+        self.statusBar().showMessage('Design: edit geometry  |  Surface panels: inspect meshes  |  Aerodynamics: simulate supported cases')
 
         self.setCentralWidget(
             widget_central
@@ -2463,5 +2505,6 @@ class MainWindow(QMainWindow):
             evento.ignore()
             return
         self.analysis_panel.finalize()
+        self.panel_mesh_tab.finalize()
         self.visualizador.Finalize()
         evento.accept()

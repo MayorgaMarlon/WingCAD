@@ -1,0 +1,339 @@
+{
+  "cases": [
+    {
+      "case": "c24_s24",
+      "panels": 4608,
+      "gradient_errors": {
+        "constant": {
+          "all": {
+            "RMS": 0.0,
+            "maximum": 0.0
+          },
+          "interior": {
+            "RMS": 0.0,
+            "maximum": 0.0
+          }
+        },
+        "x": {
+          "all": {
+            "RMS": 0.01274334633303635,
+            "maximum": 0.08120504460400033
+          },
+          "interior": {
+            "RMS": 0.0007839329942946753,
+            "maximum": 0.00247891184032759
+          }
+        },
+        "y": {
+          "all": {
+            "RMS": 0.012743346333036022,
+            "maximum": 0.0812050446040038
+          },
+          "interior": {
+            "RMS": 0.0007839329942946268,
+            "maximum": 0.002478911840324243
+          }
+        },
+        "z": {
+          "all": {
+            "RMS": 0.01158833725809753,
+            "maximum": 0.1447411333593931
+          },
+          "interior": {
+            "RMS": 0.006017912000172782,
+            "maximum": 0.01148397237202106
+          }
+        }
+      },
+      "sampling_RMS": {
+        "constant": 0.0,
+        "x": 0.01575381708964866,
+        "eta": 0.01011615026953882
+      },
+      "gradient_replay_max": 1.8115287048203754e-11,
+      "Cp_replay_max": 1.099120794378905e-12
+    },
+    {
+      "case": "c54_s24",
+      "panels": 10368,
+      "gradient_errors": {
+        "constant": {
+          "all": {
+            "RMS": 0.0,
+            "maximum": 0.0
+          },
+          "interior": {
+            "RMS": 0.0,
+            "maximum": 0.0
+          }
+        },
+        "x": {
+          "all": {
+            "RMS": 0.005161089330986597,
+            "maximum": 0.10087747950688813
+          },
+          "interior": {
+            "RMS": 0.00033965634778640246,
+            "maximum": 0.00130378231823442
+          }
+        },
+        "y": {
+          "all": {
+            "RMS": 0.005161089330986941,
+            "maximum": 0.10087747950688869
+          },
+          "interior": {
+            "RMS": 0.00033965634778636067,
+            "maximum": 0.0013037823182266357
+          }
+        },
+        "z": {
+          "all": {
+            "RMS": 0.010260930685886405,
+            "maximum": 0.16193728890795694
+          },
+          "interior": {
+            "RMS": 0.002189886353149637,
+            "maximum": 0.004369970714174509
+          }
+        }
+      },
+      "sampling_RMS": {
+        "constant": 0.0,
+        "x": 0.007015231363487593,
+        "eta": 0.010316514250411872
+      },
+      "gradient_replay_max": 1.7569945498507877e-11,
+      "Cp_replay_max": 1.0175749132201872e-12
+    },
+    {
+      "case": "c36_s16",
+      "panels": 4608,
+      "gradient_errors": {
+        "constant": {
+          "all": {
+            "RMS": 0.0,
+            "maximum": 0.0
+          },
+          "interior": {
+            "RMS": 0.0,
+            "maximum": 0.0
+          }
+        },
+        "x": {
+          "all": {
+            "RMS": 0.007699136921651723,
+            "maximum": 0.07427790579295979
+          },
+          "interior": {
+            "RMS": 0.000509923853606289,
+            "maximum": 0.0018360585918743985
+          }
+        },
+        "y": {
+          "all": {
+            "RMS": 0.00769913692165156,
+            "maximum": 0.0742779057929604
+          },
+          "interior": {
+            "RMS": 0.000509923853606176,
+            "maximum": 0.0018360585918668765
+          }
+        },
+        "z": {
+          "all": {
+            "RMS": 0.012446330726678258,
+            "maximum": 0.1479773096257031
+          },
+          "interior": {
+            "RMS": 0.0033193304886750805,
+            "maximum": 0.006929992089942804
+          }
+        }
+      },
+      "sampling_RMS": {
+        "constant": 0.0,
+        "x": 0.010102553863822278,
+        "eta": 0.015123079377028115
+      },
+      "gradient_replay_max": 1.7928769580066728e-11,
+      "Cp_replay_max": 1.0056400157054668e-12
+    },
+    {
+      "case": "c36_s36",
+      "panels": 10368,
+      "gradient_errors": {
+        "constant": {
+          "all": {
+            "RMS": 0.0,
+            "maximum": 0.0
+          },
+          "interior": {
+            "RMS": 0.0,
+            "maximum": 0.0
+          }
+        },
+        "x": {
+          "all": {
+            "RMS": 0.007093016094744692,
+            "maximum": 0.07126234093712944
+          },
+          "interior": {
+            "RMS": 0.0006222665538490722,
+            "maximum": 0.0020660537787548687
+          }
+        },
+        "y": {
+          "all": {
+            "RMS": 0.007093016094745029,
+            "maximum": 0.07126234093712436
+          },
+          "interior": {
+            "RMS": 0.0006222665538490481,
+            "maximum": 0.00206605377875581
+          }
+        },
+        "z": {
+          "all": {
+            "RMS": 0.008676387956421998,
+            "maximum": 0.14241699850880032
+          },
+          "interior": {
+            "RMS": 0.004183949980787537,
+            "maximum": 0.007798082483624758
+          }
+        }
+      },
+      "sampling_RMS": {
+        "constant": 0.0,
+        "x": 0.010005138201317978,
+        "eta": 0.006579778475891203
+      },
+      "gradient_replay_max": 1.8401280499347195e-11,
+      "Cp_replay_max": 1.035616037370346e-12
+    },
+    {
+      "case": "c36_s24",
+      "panels": 6912,
+      "gradient_errors": {
+        "constant": {
+          "all": {
+            "RMS": 0.0,
+            "maximum": 0.0
+          },
+          "interior": {
+            "RMS": 0.0,
+            "maximum": 0.0
+          }
+        },
+        "x": {
+          "all": {
+            "RMS": 0.007350622118187134,
+            "maximum": 0.07317834107823704
+          },
+          "interior": {
+            "RMS": 0.0005514160773609499,
+            "maximum": 0.0018998774443390795
+          }
+        },
+        "y": {
+          "all": {
+            "RMS": 0.007350622118186087,
+            "maximum": 0.07317834107823164
+          },
+          "interior": {
+            "RMS": 0.0005514160773609705,
+            "maximum": 0.0018998774443331858
+          }
+        },
+        "z": {
+          "all": {
+            "RMS": 0.010297759392546636,
+            "maximum": 0.1461256055337054
+          },
+          "interior": {
+            "RMS": 0.003725755797372589,
+            "maximum": 0.007170869012250381
+          }
+        }
+      },
+      "sampling_RMS": {
+        "constant": 0.0,
+        "x": 0.0103888367572969,
+        "eta": 0.010260732148439422
+      },
+      "gradient_replay_max": 1.7914558725351526e-11,
+      "Cp_replay_max": 1.0056400157054668e-12
+    }
+  ],
+  "frozen_inputs": {
+    "exports\\flowpanel\\weber\\uniform_span_cross\\c24_s24\\results\\wing_C.vtk": "b07b9b8be0a96ae6096bd1c20683baa98099cb2d5b8edd28387e152cca2665cf",
+    "exports\\flowpanel\\weber\\uniform_span_cross\\c24_s24\\results\\coefficients.toml": "52cfd3a30d6c84e14884ce1a718934f649aca28e94d3ac203a74d34df3daaf1d",
+    "exports\\flowpanel\\weber\\uniform_span_cross\\c54_s24\\results\\wing_C.vtk": "79a1794b3eb0e4d0191d4542f8480af1582f1c1ed077088399141acfcd82a39c",
+    "exports\\flowpanel\\weber\\uniform_span_cross\\c54_s24\\results\\coefficients.toml": "a6d18825fccbeef9198b32a9ef6c7944c9b29ccab497b411233b93cb3df82077",
+    "exports\\flowpanel\\weber\\uniform_span_cross\\c36_s16\\results\\wing_C.vtk": "5e8dfb24e1bf34d6b17a1cc033ab2ad54485696516d964520fef87c0be28333f",
+    "exports\\flowpanel\\weber\\uniform_span_cross\\c36_s16\\results\\coefficients.toml": "7085c092a6d35e18bb7362ecb65f29267168d2a7fad60bd7d490225c1668876c",
+    "exports\\flowpanel\\weber\\uniform_span_cross\\c36_s36\\results\\wing_C.vtk": "2a7e23049c4f312a55b085e69505fa34105bec96e862b44bb027a5f5fd82333d",
+    "exports\\flowpanel\\weber\\uniform_span_cross\\c36_s36\\results\\coefficients.toml": "758d33dc349875e64086039e72a47fd804ee047a4b1a765ab10e60b20148a5de",
+    "exports\\flowpanel\\weber\\uniform_span_arc\\medium\\results\\wing_C.vtk": "64eeca5941e750fd0b8edfa5612e094aed1c2d200770e431e942082c0a0790cf",
+    "exports\\flowpanel\\weber\\uniform_span_arc\\medium\\results\\coefficients.toml": "6eacb59b094510d54467165b7b9ff580c3e936aef3425f21d22974192b2b86f0",
+    "analysis\\flowpanel\\sweptwing\\audit_frozen_stages.py": "cf4aad65326108fef56aa0e87ffdbebcb798955c788339e80d24650b1ee9bbf7",
+    "analysis\\flowpanel\\sweptwing\\reconstruct_pressure.py": "5a059d0728a542de292e67a099cfb8ed9f54990427800a32d938877400afb2bd",
+    "analysis\\flowpanel\\topology_gradient.jl": "922ba3a5ea6c977041b9a0735a43a9553c6cbd8385e8b6603a96c2a2a13fccb2",
+    "analysis\\flowpanel\\sweptwing\\solve_ordered.jl": "3f217d6142a7b564d1067142d42d97f06216e441ff6f57cbfc0d813d12f48385",
+    "analysis\\flowpanel\\sweptwing\\compare_ordered.py": "6f845365e6d0884e8fe9329e4bf68fd9e97524b8bdee77e8beb8a62a5a45317f",
+    "analysis\\flowpanel\\sweptwing\\results\\sphere_coupled_validation\\audit.toml": "9606e77a422267e229829b2acab4f0ec01e0df94cb98200df63f21e9b9ce4bd1"
+  },
+  "sphere_existing_validation": [
+    {
+      "constant_response_max": 4.996003610813204e-16,
+      "Cp_max": 0.7449891749426789,
+      "Cp_min": -1.1011154171679016,
+      "method": "least_squares",
+      "velocity_vector_RMS_error": 0.05633087577019918,
+      "Cp_RMS_error": 0.13214365336948722,
+      "principal_normal_RMS": 7.58578812694395e-15,
+      "panels": 80,
+      "Cp_max_error": 0.23040054333693094,
+      "velocity_normal_RMS": 7.583318483686897e-15
+    },
+    {
+      "constant_response_max": 1.7763568394002505e-15,
+      "Cp_max": 0.9361172863390141,
+      "Cp_min": -1.1339660421953277,
+      "method": "least_squares",
+      "velocity_vector_RMS_error": 0.03632249886403975,
+      "Cp_RMS_error": 0.08939812952711713,
+      "principal_normal_RMS": 7.148486405344297e-15,
+      "panels": 320,
+      "Cp_max_error": 0.17198970873206854,
+      "velocity_normal_RMS": 7.147675798353106e-15
+    },
+    {
+      "constant_response_max": 2.9976021664879227e-15,
+      "Cp_max": 0.9836000575835249,
+      "Cp_min": -1.2147908377084629,
+      "method": "least_squares",
+      "velocity_vector_RMS_error": 0.0211919199771493,
+      "Cp_RMS_error": 0.052731216469402466,
+      "principal_normal_RMS": 1.9700449609298646e-14,
+      "panels": 1280,
+      "Cp_max_error": 0.12664340841311716,
+      "velocity_normal_RMS": 1.9702165568572983e-14
+    },
+    {
+      "constant_response_max": 7.105427357601002e-15,
+      "Cp_max": 0.9958402151266686,
+      "Cp_min": -1.2518677046722178,
+      "method": "least_squares",
+      "velocity_vector_RMS_error": 0.012471517824075823,
+      "Cp_RMS_error": 0.03073209439181491,
+      "principal_normal_RMS": 1.1505281441213465e-13,
+      "panels": 5120,
+      "Cp_max_error": 0.09853866695477054,
+      "velocity_normal_RMS": 1.1505247488687403e-13
+    }
+  ],
+  "sphere_Cp_check_passed": true,
+  "limits": "Affine restriction checks test consistency, not an exact aerodynamic wing solution. Sphere evidence is reused, not newly solved. Sampling errors are not subtractable from actual Cp RMS."
+}

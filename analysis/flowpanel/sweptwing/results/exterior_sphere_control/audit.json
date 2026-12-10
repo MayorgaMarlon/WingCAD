@@ -1,0 +1,152 @@
+{
+  "note": "Unit sphere and freestream. Physical targets identical; solved strengths; no gradient outside.",
+  "complete": true,
+  "exact_induced": "(e_x - 3 rhat_x rhat)/(2 r^3)",
+  "targets": 256,
+  "cases": [
+    {
+      "velocity_max_error": 0.07622478874642306,
+      "distance_over_radius": 0.3,
+      "panels": 80,
+      "velocity_RMS_error": 0.04430125271681093
+    },
+    {
+      "velocity_max_error": 0.41932577660219833,
+      "distance_over_radius": 0.1,
+      "panels": 80,
+      "velocity_RMS_error": 0.20442828785261824
+    },
+    {
+      "velocity_max_error": 1.7425226876482314,
+      "distance_over_radius": 0.03,
+      "panels": 80,
+      "velocity_RMS_error": 0.5603497896662087
+    },
+    {
+      "velocity_max_error": 3.4853027777463415,
+      "distance_over_radius": 0.01,
+      "panels": 80,
+      "velocity_RMS_error": 0.8653928768722614
+    },
+    {
+      "velocity_max_error": 4.544049200123914,
+      "distance_over_radius": 0.003,
+      "panels": 80,
+      "velocity_RMS_error": 1.0498433028636873
+    },
+    {
+      "velocity_max_error": 5.088946288431834,
+      "distance_over_radius": 0.001,
+      "panels": 80,
+      "velocity_RMS_error": 1.1185936465384922
+    },
+    {
+      "velocity_max_error": 0.01603175813859459,
+      "distance_over_radius": 0.3,
+      "panels": 320,
+      "velocity_RMS_error": 0.010972409064475911
+    },
+    {
+      "velocity_max_error": 0.158220872105193,
+      "distance_over_radius": 0.1,
+      "panels": 320,
+      "velocity_RMS_error": 0.0791534096842125
+    },
+    {
+      "velocity_max_error": 1.0811263040602872,
+      "distance_over_radius": 0.03,
+      "panels": 320,
+      "velocity_RMS_error": 0.44380692089997476
+    },
+    {
+      "velocity_max_error": 3.256962723170131,
+      "distance_over_radius": 0.01,
+      "panels": 320,
+      "velocity_RMS_error": 0.8913662349693574
+    },
+    {
+      "velocity_max_error": 5.995675264222021,
+      "distance_over_radius": 0.003,
+      "panels": 320,
+      "velocity_RMS_error": 1.2704060010295322
+    },
+    {
+      "velocity_max_error": 7.271592110398098,
+      "distance_over_radius": 0.001,
+      "panels": 320,
+      "velocity_RMS_error": 1.4497115896937434
+    },
+    {
+      "velocity_max_error": 0.004232277390506426,
+      "distance_over_radius": 0.3,
+      "panels": 1280,
+      "velocity_RMS_error": 0.0029296369904108616
+    },
+    {
+      "velocity_max_error": 0.03200292651119777,
+      "distance_over_radius": 0.1,
+      "panels": 1280,
+      "velocity_RMS_error": 0.012599252239783755
+    },
+    {
+      "velocity_max_error": 0.4261899138796299,
+      "distance_over_radius": 0.03,
+      "panels": 1280,
+      "velocity_RMS_error": 0.2213376431921993
+    },
+    {
+      "velocity_max_error": 1.8434356775890592,
+      "distance_over_radius": 0.01,
+      "panels": 1280,
+      "velocity_RMS_error": 0.6738909046800088
+    },
+    {
+      "velocity_max_error": 4.039006465312133,
+      "distance_over_radius": 0.003,
+      "panels": 1280,
+      "velocity_RMS_error": 1.220686302097379
+    },
+    {
+      "velocity_max_error": 6.268036183602381,
+      "distance_over_radius": 0.001,
+      "panels": 1280,
+      "velocity_RMS_error": 1.6437002599025716
+    },
+    {
+      "velocity_max_error": 0.0013986528917767907,
+      "distance_over_radius": 0.3,
+      "panels": 5120,
+      "velocity_RMS_error": 0.0008412084814666825
+    },
+    {
+      "velocity_max_error": 0.0076900716317253055,
+      "distance_over_radius": 0.1,
+      "panels": 5120,
+      "velocity_RMS_error": 0.0035765832369177913
+    },
+    {
+      "velocity_max_error": 0.11471002484789133,
+      "distance_over_radius": 0.03,
+      "panels": 5120,
+      "velocity_RMS_error": 0.056283765491457825
+    },
+    {
+      "velocity_max_error": 0.9106464901056236,
+      "distance_over_radius": 0.01,
+      "panels": 5120,
+      "velocity_RMS_error": 0.3953108855040589
+    },
+    {
+      "velocity_max_error": 3.88613763857559,
+      "distance_over_radius": 0.003,
+      "panels": 5120,
+      "velocity_RMS_error": 1.0513207839027998
+    },
+    {
+      "velocity_max_error": 7.370067723255712,
+      "distance_over_radius": 0.001,
+      "panels": 5120,
+      "velocity_RMS_error": 1.8383425782726863
+    }
+  ]
+}

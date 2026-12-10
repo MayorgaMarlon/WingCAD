@@ -25,7 +25,7 @@ def trefftz(trace, circulation, speed, area):
     return float(cl),float(cd)
 
 
-def from_solution(nodes,cells,fields,config):
+def wake_trace(nodes,cells,fields,config):
     edges={}
     for i,tri in enumerate(cells):
         for a,b in zip(tri,np.roll(tri,-1)):
@@ -48,7 +48,12 @@ def from_solution(nodes,cells,fields,config):
     alpha=np.deg2rad(config['aoa_deg'])
     trace=np.column_stack((boundary[:,1],-np.sin(alpha)*boundary[:,0]+np.cos(alpha)*boundary[:,2]))
     circulation=np.array([s[3] for s in strips])
+    return boundary,trace,circulation
+
+
+def from_solution(nodes,cells,fields,config):
+    boundary,trace,circulation=wake_trace(nodes,cells,fields,config)
     cl,cd=trefftz(trace,circulation,config['speed_mps'],config['sref_m2'])
-    return dict(CL_wake=cl,CD_trefftz=cd,wake_segments=len(strips),
+    return dict(CL_wake=cl,CD_trefftz=cd,wake_segments=len(circulation),
                 outer_strip_circulation=float(max(abs(circulation[[0,-1]]))),
                 wake_length_m=float(np.linalg.norm(np.diff(boundary,axis=0),axis=1).sum()))

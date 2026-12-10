@@ -1,0 +1,125 @@
+{
+  "cases": [
+    {
+      "case": "c36_s16",
+      "shape": "original",
+      "field": "affine",
+      "panels": 4608,
+      "RMS_all": 0.011854032053295554,
+      "RMS_interior": 0.002383741228406549,
+      "max_interior": 0.00723787063237109,
+      "condition": 49.32941822404361
+    },
+    {
+      "case": "c36_s16",
+      "shape": "original",
+      "field": "quadratic",
+      "panels": 4608,
+      "RMS_all": 0.01215996100346022,
+      "RMS_interior": 0.0011808883430812725,
+      "max_interior": 0.001665737161972603,
+      "condition": 49.32941822404361
+    },
+    {
+      "case": "c36_s16",
+      "shape": "flat",
+      "field": "affine",
+      "panels": 4608,
+      "RMS_all": 4.337891816445145e-14,
+      "RMS_interior": 2.862909958955843e-15,
+      "max_interior": 1.4650001758177456e-14,
+      "condition": 184.4608890245491
+    },
+    {
+      "case": "c36_s16",
+      "shape": "flat",
+      "field": "quadratic",
+      "panels": 4608,
+      "RMS_all": 0.01263973998106857,
+      "RMS_interior": 0.0012203163761600828,
+      "max_interior": 0.0017200525811887691,
+      "condition": 184.4608890245491
+    },
+    {
+      "case": "c36_s24",
+      "shape": "original",
+      "field": "affine",
+      "panels": 6912,
+      "RMS_all": 0.010528816616881076,
+      "RMS_interior": 0.0026708127284261005,
+      "max_interior": 0.007489448986193792,
+      "condition": 32.990139564082675
+    },
+    {
+      "case": "c36_s24",
+      "shape": "original",
+      "field": "quadratic",
+      "panels": 6912,
+      "RMS_all": 0.006556953804523535,
+      "RMS_interior": 0.001049128361417065,
+      "max_interior": 0.0015565011388903869,
+      "condition": 32.990139564082675
+    },
+    {
+      "case": "c36_s24",
+      "shape": "flat",
+      "field": "affine",
+      "panels": 6912,
+      "RMS_all": 3.522161544542784e-14,
+      "RMS_interior": 2.9671844075215223e-15,
+      "max_interior": 1.766286413522512e-14,
+      "condition": 122.96560468997039
+    },
+    {
+      "case": "c36_s24",
+      "shape": "flat",
+      "field": "quadratic",
+      "panels": 6912,
+      "RMS_all": 0.006860974541279378,
+      "RMS_interior": 0.0010789374746765605,
+      "max_interior": 0.0016186655583193264,
+      "condition": 122.96560468997039
+    },
+    {
+      "case": "c36_s36",
+      "shape": "original",
+      "field": "affine",
+      "panels": 10368,
+      "RMS_all": 0.00957736462477104,
+      "RMS_interior": 0.002999954902957664,
+      "max_interior": 0.008144527650914259,
+      "condition": 22.103243404280807
+    },
+    {
+      "case": "c36_s36",
+      "shape": "original",
+      "field": "quadratic",
+      "panels": 10368,
+      "RMS_all": 0.0036782852714141146,
+      "RMS_interior": 0.0008677490035884726,
+      "max_interior": 0.0013920667184459624,
+      "condition": 22.103243404280807
+    },
+    {
+      "case": "c36_s36",
+      "shape": "flat",
+      "field": "affine",
+      "panels": 10368,
+      "RMS_all": 4.197564896470521e-14,
+      "RMS_interior": 3.173289066618076e-15,
+      "max_interior": 1.6723166184202992e-14,
+      "condition": 81.96997298202587
+    },
+    {
+      "case": "c36_s36",
+      "shape": "flat",
+      "field": "quadratic",
+      "panels": 10368,
+      "RMS_all": 0.003889656816737194,
+      "RMS_interior": 0.0008824336525219326,
+      "max_interior": 0.0014618159761673642,
+      "condition": 81.96997298202587
+    }
+  ],
+  "note": "Flattened meshes are diagnostic only: upper and lower surfaces overlap. No aerodynamic flow is solved on them. Coordinates, normals, weights and normal-based neighbor eligibility change; this is not an isolated test of normals alone. Same connectivity, blocked TE edges, field formula and reconstruction algorithm. Quadratic fields need not be exact for a linear fit. Errors are unweighted per-cell; fixed chord resolution means span-only refinement need not eliminate curvature/truncation error."
+}

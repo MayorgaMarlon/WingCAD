@@ -1,0 +1,20 @@
+[
+  {
+    "case": "c36_s16",
+    "targets": 2322,
+    "targets_within_1e_8_m_of_panel_edge": 0,
+    "minimum_edge_distance_m": 0.00020949511556012248
+  },
+  {
+    "case": "c36_s24",
+    "targets": 2322,
+    "targets_within_1e_8_m_of_panel_edge": 0,
+    "minimum_edge_distance_m": 0.0006181024809366952
+  },
+  {
+    "case": "c36_s36",
+    "targets": 2322,
+    "targets_within_1e_8_m_of_panel_edge": 1154,
+    "minimum_edge_distance_m": 0.0
+  }
+]

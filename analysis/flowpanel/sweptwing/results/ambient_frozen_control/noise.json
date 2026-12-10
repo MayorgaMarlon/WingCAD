@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "seed": 17,
+      "potential_RMS": 1.4935199999999999e-05,
+      "baseline_velocity_RMS_over_V": 6.92989749952788e-05,
+      "ambient_velocity_RMS_over_V": 0.00014288164741355568
+    },
+    {
+      "seed": 29,
+      "potential_RMS": 1.4935199999999999e-05,
+      "baseline_velocity_RMS_over_V": 7.151675870964315e-05,
+      "ambient_velocity_RMS_over_V": 0.00015771821405147313
+    },
+    {
+      "seed": 43,
+      "potential_RMS": 1.4935199999999999e-05,
+      "baseline_velocity_RMS_over_V": 7.256953101055331e-05,
+      "ambient_velocity_RMS_over_V": 0.0001577689549119061
+    }
+  ],
+  "note": "Linear response to identical deterministic perturbations, not estimates of actual potential error."
+}

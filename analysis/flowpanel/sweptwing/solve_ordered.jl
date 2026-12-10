@@ -131,6 +131,7 @@ function run_ordered(folder)
     mkpath(output); pnl.save(body,closed ? "wing_C" : "wing";path=output)
     open(joinpath(output,"coefficients.toml"),"w") do io; TOML.print(io,result); end
     println("CL=",result["CL"]," CD=",result["CD_inviscid"]); flush(stdout)
+    return body, result
 end
 
 if abspath(PROGRAM_FILE) == @__FILE__

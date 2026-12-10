@@ -1,0 +1,414 @@
+{
+  "setup": {
+    "distances_over_chord": [
+      0.1,
+      0.03,
+      0.01,
+      0.003,
+      0.001,
+      0.0
+    ],
+    "targets": 1168,
+    "inputs": {
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\nodes.csv": "f759c38a128c592a1747978f5b1b4d783775e2e7eb1fde562aad35b47f0e619e",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\cells.csv": "710ef1a95c7088e395899d22a67d20a545628cd13fa996c41e414058639d24ea",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\shedding.csv": "d2a2d3ccfe7ebcd46f17e5460a8811c7dd5e67e898a82e06b8baa2431df35b09",
+      "exports\\flowpanel\\weber\\clear_fixed_points_control\\c36_s16\\smooth_gamma.csv": "5deb2bef8d51984cee6529531c16a85abc954b912e2cfabe27143148e5b5ec4d",
+      "exports\\flowpanel\\weber\\clear_fixed_points_control\\c36_s16\\actual_gamma.csv": "a5bc1457dba42076f798e9888a9a14cbafb2f49e5d5d1076befbb5bf9f13a51f",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\nodes.csv": "7f073f6c265c7bea9205d2efcfe2c6613b922d383fc8f5de538d531c11769d5c",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\cells.csv": "429111e4a263fabc8aec0f4ee4892e3e99f7f34dc6edc57aa98c7595e61d0bb3",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\shedding.csv": "bad1647514a2e0e725856431abf5b5d10334964a7e4bf26cd8d005ecc71ad2d3",
+      "exports\\flowpanel\\weber\\clear_fixed_points_control\\c36_s24\\smooth_gamma.csv": "490d655b35520f4a971b10c2401c365b4c6f3982fedc04034527759561424594",
+      "exports\\flowpanel\\weber\\clear_fixed_points_control\\c36_s24\\actual_gamma.csv": "53714db58946a453cc8a5f9b8b61e987d59e3b51ebcb9ccc91ba815dfdeb4b6b",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\nodes.csv": "67ea26a213e928af07af563d893f94f57e82bb8a043fc29efb31a79146c17328",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\cells.csv": "817be04583da0f6cd2c942d2c6579fb3aadb7a04162145c112965d31bc2299cf",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\shedding.csv": "502ce8ef303c6e45355bac89c429179b3824eba7dcfd4e867643be03f60cf9f9",
+      "exports\\flowpanel\\weber\\clear_fixed_points_control\\c36_s36\\smooth_gamma.csv": "f443b9f61385bde87f88791084fc2ec646ea214584bf1beb6099b66d87e5ae32",
+      "exports\\flowpanel\\weber\\clear_fixed_points_control\\c36_s36\\actual_gamma.csv": "ea19980af2da46c633ff4c557646d47b1d414a40775811814e8beadd5b29edb9"
+    },
+    "note": "Identical physical exterior normal rays on all meshes; same facet normals verified. No gradient correction is added outside."
+  },
+  "pairs": [
+    {
+      "mode": "smooth",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.1,
+      "velocity_change_RMS_mps": 0.2108103146343907
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.03,
+      "velocity_change_RMS_mps": 3.4775214974932513
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.01,
+      "velocity_change_RMS_mps": 9.335840843404672
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.003,
+      "velocity_change_RMS_mps": 18.352288744852945
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.001,
+      "velocity_change_RMS_mps": 21.736685593084843
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.0,
+      "velocity_change_RMS_mps": 22.369006455159635
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.1,
+      "velocity_change_RMS_mps": 0.03388827965078383
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.03,
+      "velocity_change_RMS_mps": 1.2916894829426808
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.01,
+      "velocity_change_RMS_mps": 3.534933082070845
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.003,
+      "velocity_change_RMS_mps": 6.643530346468451
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.001,
+      "velocity_change_RMS_mps": 7.5301775359161045
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.0,
+      "velocity_change_RMS_mps": 7.700542235863164
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.1,
+      "velocity_change_RMS_mps": 0.1888649515473751
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.03,
+      "velocity_change_RMS_mps": 3.000238105634595
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.01,
+      "velocity_change_RMS_mps": 6.308915638766588
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.003,
+      "velocity_change_RMS_mps": 9.914031106980616
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.001,
+      "velocity_change_RMS_mps": 12.647752955195417
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "distance_over_chord": 0.0,
+      "velocity_change_RMS_mps": 13.706057425245785
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.1,
+      "velocity_change_RMS_mps": 0.08168029188658918
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.03,
+      "velocity_change_RMS_mps": 1.2577130104298246
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.01,
+      "velocity_change_RMS_mps": 4.65782604864214
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.003,
+      "velocity_change_RMS_mps": 10.45272392043045
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.001,
+      "velocity_change_RMS_mps": 12.999134637432357
+    },
+    {
+      "mode": "actual",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "distance_over_chord": 0.0,
+      "velocity_change_RMS_mps": 13.836088849731027
+    }
+  ],
+  "approach": [
+    {
+      "case": "c36_s16",
+      "mode": "smooth",
+      "distance_over_chord": 0.1,
+      "difference_from_surface_induced_RMS_mps": 35.49178350461809,
+      "difference_from_surface_plus_gradient_RMS_mps": 29.532387784372798
+    },
+    {
+      "case": "c36_s16",
+      "mode": "smooth",
+      "distance_over_chord": 0.03,
+      "difference_from_surface_induced_RMS_mps": 36.05503732852338,
+      "difference_from_surface_plus_gradient_RMS_mps": 26.008033057915718
+    },
+    {
+      "case": "c36_s16",
+      "mode": "smooth",
+      "distance_over_chord": 0.01,
+      "difference_from_surface_induced_RMS_mps": 31.34696457846728,
+      "difference_from_surface_plus_gradient_RMS_mps": 20.95684101018604
+    },
+    {
+      "case": "c36_s16",
+      "mode": "smooth",
+      "distance_over_chord": 0.003,
+      "difference_from_surface_induced_RMS_mps": 17.64221552058834,
+      "difference_from_surface_plus_gradient_RMS_mps": 18.582031832000975
+    },
+    {
+      "case": "c36_s16",
+      "mode": "smooth",
+      "distance_over_chord": 0.001,
+      "difference_from_surface_induced_RMS_mps": 7.265845815644631,
+      "difference_from_surface_plus_gradient_RMS_mps": 23.258285990810577
+    },
+    {
+      "case": "c36_s16",
+      "mode": "actual",
+      "distance_over_chord": 0.1,
+      "difference_from_surface_induced_RMS_mps": 17.24224399779476,
+      "difference_from_surface_plus_gradient_RMS_mps": 14.368990182771393
+    },
+    {
+      "case": "c36_s16",
+      "mode": "actual",
+      "distance_over_chord": 0.03,
+      "difference_from_surface_induced_RMS_mps": 17.208310637171653,
+      "difference_from_surface_plus_gradient_RMS_mps": 13.625629855422611
+    },
+    {
+      "case": "c36_s16",
+      "mode": "actual",
+      "distance_over_chord": 0.01,
+      "difference_from_surface_induced_RMS_mps": 17.172443078114906,
+      "difference_from_surface_plus_gradient_RMS_mps": 13.097322536832584
+    },
+    {
+      "case": "c36_s16",
+      "mode": "actual",
+      "distance_over_chord": 0.003,
+      "difference_from_surface_induced_RMS_mps": 12.760740218038164,
+      "difference_from_surface_plus_gradient_RMS_mps": 9.5862456969033
+    },
+    {
+      "case": "c36_s16",
+      "mode": "actual",
+      "distance_over_chord": 0.001,
+      "difference_from_surface_induced_RMS_mps": 6.915673491508589,
+      "difference_from_surface_plus_gradient_RMS_mps": 8.730385589810238
+    },
+    {
+      "case": "c36_s24",
+      "mode": "smooth",
+      "distance_over_chord": 0.1,
+      "difference_from_surface_induced_RMS_mps": 25.330663710123776,
+      "difference_from_surface_plus_gradient_RMS_mps": 16.06158777060144
+    },
+    {
+      "case": "c36_s24",
+      "mode": "smooth",
+      "distance_over_chord": 0.03,
+      "difference_from_surface_induced_RMS_mps": 26.576676886847725,
+      "difference_from_surface_plus_gradient_RMS_mps": 10.707769265744231
+    },
+    {
+      "case": "c36_s24",
+      "mode": "smooth",
+      "distance_over_chord": 0.01,
+      "difference_from_surface_induced_RMS_mps": 22.72164494588606,
+      "difference_from_surface_plus_gradient_RMS_mps": 9.896898418168968
+    },
+    {
+      "case": "c36_s24",
+      "mode": "smooth",
+      "distance_over_chord": 0.003,
+      "difference_from_surface_induced_RMS_mps": 10.666187400210491,
+      "difference_from_surface_plus_gradient_RMS_mps": 18.582692985273017
+    },
+    {
+      "case": "c36_s24",
+      "mode": "smooth",
+      "distance_over_chord": 0.001,
+      "difference_from_surface_induced_RMS_mps": 3.9215668467633726,
+      "difference_from_surface_plus_gradient_RMS_mps": 24.728771341837632
+    },
+    {
+      "case": "c36_s24",
+      "mode": "actual",
+      "distance_over_chord": 0.1,
+      "difference_from_surface_induced_RMS_mps": 11.57368445638429,
+      "difference_from_surface_plus_gradient_RMS_mps": 5.288676108422555
+    },
+    {
+      "case": "c36_s24",
+      "mode": "actual",
+      "distance_over_chord": 0.03,
+      "difference_from_surface_induced_RMS_mps": 11.84955130517296,
+      "difference_from_surface_plus_gradient_RMS_mps": 3.4960808114621074
+    },
+    {
+      "case": "c36_s24",
+      "mode": "actual",
+      "distance_over_chord": 0.01,
+      "difference_from_surface_induced_RMS_mps": 10.993331037077036,
+      "difference_from_surface_plus_gradient_RMS_mps": 3.9331909182637608
+    },
+    {
+      "case": "c36_s24",
+      "mode": "actual",
+      "distance_over_chord": 0.003,
+      "difference_from_surface_induced_RMS_mps": 6.608722210126308,
+      "difference_from_surface_plus_gradient_RMS_mps": 7.620010863694749
+    },
+    {
+      "case": "c36_s24",
+      "mode": "actual",
+      "distance_over_chord": 0.001,
+      "difference_from_surface_induced_RMS_mps": 3.0440129807034086,
+      "difference_from_surface_plus_gradient_RMS_mps": 10.383247255977647
+    },
+    {
+      "case": "c36_s36",
+      "mode": "smooth",
+      "distance_over_chord": 0.1,
+      "difference_from_surface_induced_RMS_mps": 26.055373338299045,
+      "difference_from_surface_plus_gradient_RMS_mps": 17.135404882526515
+    },
+    {
+      "case": "c36_s36",
+      "mode": "smooth",
+      "distance_over_chord": 0.03,
+      "difference_from_surface_induced_RMS_mps": 27.047589668122427,
+      "difference_from_surface_plus_gradient_RMS_mps": 11.394370574082716
+    },
+    {
+      "case": "c36_s36",
+      "mode": "smooth",
+      "distance_over_chord": 0.01,
+      "difference_from_surface_induced_RMS_mps": 24.455635952050738,
+      "difference_from_surface_plus_gradient_RMS_mps": 9.277659993039965
+    },
+    {
+      "case": "c36_s36",
+      "mode": "smooth",
+      "distance_over_chord": 0.003,
+      "difference_from_surface_induced_RMS_mps": 13.667144727482428,
+      "difference_from_surface_plus_gradient_RMS_mps": 16.37129938987702
+    },
+    {
+      "case": "c36_s36",
+      "mode": "smooth",
+      "distance_over_chord": 0.001,
+      "difference_from_surface_induced_RMS_mps": 5.426015083162409,
+      "difference_from_surface_plus_gradient_RMS_mps": 23.557543514588925
+    },
+    {
+      "case": "c36_s36",
+      "mode": "actual",
+      "distance_over_chord": 0.1,
+      "difference_from_surface_induced_RMS_mps": 18.08517286791773,
+      "difference_from_surface_plus_gradient_RMS_mps": 14.288441591055804
+    },
+    {
+      "case": "c36_s36",
+      "mode": "actual",
+      "distance_over_chord": 0.03,
+      "difference_from_surface_induced_RMS_mps": 18.280565062304756,
+      "difference_from_surface_plus_gradient_RMS_mps": 13.721972452601127
+    },
+    {
+      "case": "c36_s36",
+      "mode": "actual",
+      "distance_over_chord": 0.01,
+      "difference_from_surface_induced_RMS_mps": 17.822892768485314,
+      "difference_from_surface_plus_gradient_RMS_mps": 11.874476931956767
+    },
+    {
+      "case": "c36_s36",
+      "mode": "actual",
+      "distance_over_chord": 0.003,
+      "difference_from_surface_induced_RMS_mps": 12.410722904896136,
+      "difference_from_surface_plus_gradient_RMS_mps": 7.964554168583571
+    },
+    {
+      "case": "c36_s36",
+      "mode": "actual",
+      "distance_over_chord": 0.001,
+      "difference_from_surface_induced_RMS_mps": 6.393238606795631,
+      "difference_from_surface_plus_gradient_RMS_mps": 9.21998217605587
+    }
+  ],
+  "note": "Known potential does not supply an exact induced velocity. Differences are inter-mesh diagnostics, not errors. No new solve, pressure/force integration or convergence criteria. At distance zero the gradient correction is not included in the plotted induced-field differences. Approaching a fixed discrete panel surface need not equal the smooth-surface limit."
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "case": "c54_s16",
+    "span_intervals": 16,
+    "panels": 6912,
+    "sha256": "6050c24ed7e0b5d4be78fd0b47b5e917763c36d6bda49deede0984b0f5e4a629",
+    "affine_tip_rms": 0.0030510679304794485,
+    "affine_tip_max": 0.04914465979919615,
+    "smooth_tip_rms": 0.0024286269391174766,
+    "smooth_tip_max": 0.03682366459844137,
+    "Cp_min": -0.9743109841297923,
+    "solved_tip_gradient_rms": 0.4505959958378095,
+    "worst_gradient_ratio": 1.1681103019335393,
+    "max_neighbor_potential_slope_over_speed": 1.9452335245363246
+  },
+  {
+    "case": "c54_s24",
+    "span_intervals": 24,
+    "panels": 10368,
+    "sha256": "d77305d9a73bdc001b5c527a64ef2de80fb6b0e269c14b29340dc30fd3e073a2",
+    "affine_tip_rms": 0.002900420131870141,
+    "affine_tip_max": 0.04876885449015742,
+    "smooth_tip_rms": 0.0022701506572001466,
+    "smooth_tip_max": 0.035735782028515954,
+    "Cp_min": -2.0761995038546117,
+    "solved_tip_gradient_rms": 0.5184284091826764,
+    "worst_gradient_ratio": 1.8039289892384407,
+    "max_neighbor_potential_slope_over_speed": 3.4730597074247322
+  },
+  {
+    "case": "c54_s36",
+    "span_intervals": 36,
+    "panels": 15552,
+    "sha256": "c8634c97d4e6e387973f8fa223c20a9d35fecccb7e76448a17d4ea13f7eeb6bc",
+    "affine_tip_rms": 0.002841227029461336,
+    "affine_tip_max": 0.050788823194109475,
+    "smooth_tip_rms": 0.0021976903046736413,
+    "smooth_tip_max": 0.03718846216467147,
+    "Cp_min": -4.407586072606183,
+    "solved_tip_gradient_rms": 0.5226005383856651,
+    "worst_gradient_ratio": 2.541382619817897,
+    "max_neighbor_potential_slope_over_speed": 4.352780804422506
+  },
+  {
+    "case": "c54_s54",
+    "span_intervals": 54,
+    "panels": 23328,
+    "sha256": "4d5deb3b9208abdbd4e54361d68e6c5edc5941982d923cdc7a064bebecf273ce",
+    "affine_tip_rms": 0.002818605107269864,
+    "affine_tip_max": 0.050706556039878954,
+    "smooth_tip_rms": 0.002161737540954761,
+    "smooth_tip_max": 0.037303024248348055,
+    "Cp_min": -8.353085466085394,
+    "solved_tip_gradient_rms": 0.5369270382744078,
+    "worst_gradient_ratio": 3.4659341113540756,
+    "max_neighbor_potential_slope_over_speed": 5.724717338664617
+  }
+]

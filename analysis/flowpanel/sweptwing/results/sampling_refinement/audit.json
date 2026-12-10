@@ -1,0 +1,249 @@
+{
+  "manufactured_errors": [
+    {
+      "study": "chord_resolved",
+      "level": "coarse",
+      "field": "x",
+      "RMS": 0.00728095677682411,
+      "p95": 0.013176611052879872
+    },
+    {
+      "study": "chord_resolved",
+      "level": "coarse",
+      "field": "eta",
+      "RMS": 0.023321604269275917,
+      "p95": 0.03996217834853277
+    },
+    {
+      "study": "chord_resolved",
+      "level": "coarse",
+      "field": "quadratic",
+      "RMS": 0.023029819798396647,
+      "p95": 0.048585703462729425
+    },
+    {
+      "study": "chord_resolved",
+      "level": "coarse",
+      "field": "constant",
+      "RMS": 0.0,
+      "p95": 0.0
+    },
+    {
+      "study": "chord_resolved",
+      "level": "medium",
+      "field": "x",
+      "RMS": 0.004904593460277273,
+      "p95": 0.00941535295887408
+    },
+    {
+      "study": "chord_resolved",
+      "level": "medium",
+      "field": "eta",
+      "RMS": 0.016183104370396564,
+      "p95": 0.026246588007205918
+    },
+    {
+      "study": "chord_resolved",
+      "level": "medium",
+      "field": "quadratic",
+      "RMS": 0.015920901492891083,
+      "p95": 0.03113484696055817
+    },
+    {
+      "study": "chord_resolved",
+      "level": "medium",
+      "field": "constant",
+      "RMS": 0.0,
+      "p95": 0.0
+    },
+    {
+      "study": "chord_resolved",
+      "level": "fine",
+      "field": "x",
+      "RMS": 0.003074278188274867,
+      "p95": 0.005236690387326437
+    },
+    {
+      "study": "chord_resolved",
+      "level": "fine",
+      "field": "eta",
+      "RMS": 0.00973442261731153,
+      "p95": 0.017550349009636645
+    },
+    {
+      "study": "chord_resolved",
+      "level": "fine",
+      "field": "quadratic",
+      "RMS": 0.009608939971743068,
+      "p95": 0.020566239257026588
+    },
+    {
+      "study": "chord_resolved",
+      "level": "fine",
+      "field": "constant",
+      "RMS": 0.0,
+      "p95": 0.0
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "coarse",
+      "field": "x",
+      "RMS": 0.015245557799283596,
+      "p95": 0.029765251299421314
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "coarse",
+      "field": "eta",
+      "RMS": 0.014908082313753342,
+      "p95": 0.029166666666666646
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "coarse",
+      "field": "quadratic",
+      "RMS": 0.01852438751196672,
+      "p95": 0.036465356219308985
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "coarse",
+      "field": "constant",
+      "RMS": 0.0,
+      "p95": 0.0
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "medium",
+      "field": "x",
+      "RMS": 0.010388836757296904,
+      "p95": 0.020528290166424545
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "medium",
+      "field": "eta",
+      "RMS": 0.010260732148439422,
+      "p95": 0.019444444444444486
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "medium",
+      "field": "quadratic",
+      "RMS": 0.01282208102978952,
+      "p95": 0.02565904678650231
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "medium",
+      "field": "constant",
+      "RMS": 0.0,
+      "p95": 0.0
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "fine",
+      "field": "x",
+      "RMS": 0.006710660936468749,
+      "p95": 0.013151740801344524
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "fine",
+      "field": "eta",
+      "RMS": 0.006611362109716806,
+      "p95": 0.012962962962962954
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "fine",
+      "field": "quadratic",
+      "RMS": 0.00813415204106274,
+      "p95": 0.0163500457569083
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "fine",
+      "field": "constant",
+      "RMS": 0.0,
+      "p95": 0.0
+    }
+  ],
+  "refinement_changes": [
+    {
+      "study": "chord_resolved",
+      "pair": "coarse to medium",
+      "RMS": {
+        "x": 0.008071097274145051,
+        "eta": 0.025733918199500203,
+        "quadratic": 0.025781352052636763,
+        "constant": 0.0,
+        "Cp": 0.020403085414004478
+      },
+      "coordinate_error_cross_moment": -9.892623191987673e-05
+    },
+    {
+      "study": "chord_resolved",
+      "pair": "medium to fine",
+      "RMS": {
+        "x": 0.005233493836885792,
+        "eta": 0.015966803567125813,
+        "quadratic": 0.01622498570334981,
+        "constant": 0.0,
+        "Cp": 0.017637919775794084
+      },
+      "coordinate_error_cross_moment": -3.5182944160096923e-05
+    },
+    {
+      "study": "uniform_span_arc",
+      "pair": "coarse to medium",
+      "RMS": {
+        "x": 0.016800946542077037,
+        "eta": 0.01595162264068868,
+        "quadratic": 0.020457437569348595,
+        "constant": 0.0,
+        "Cp": 0.03342271123817951
+      },
+      "coordinate_error_cross_moment": -0.0001196867866101832
+    },
+    {
+      "study": "uniform_span_arc",
+      "pair": "medium to fine",
+      "RMS": {
+        "x": 0.011424618079722334,
+        "eta": 0.01128793841958555,
+        "quadratic": 0.01408246734417219,
+        "constant": 0.0,
+        "Cp": 0.022931951605712635
+      },
+      "coordinate_error_cross_moment": -6.013553905829288e-05
+    }
+  ],
+  "inputs": [
+    {
+      "path": "exports\\flowpanel\\weber\\chord_resolved\\coarse\\results\\wing_C.vtk",
+      "sha256": "72d2e9b1b633e407316048ccb159a70e8afb91f686d72f26ab7d3b520ec9d1a5"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\chord_resolved\\medium\\results\\wing_C.vtk",
+      "sha256": "69cf0c4e93e38484979668692406b0abde6ef4b8403286392fd55a0a49734cec"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\chord_resolved\\fine\\results\\wing_C.vtk",
+      "sha256": "cb22ae9fce9b0aab6a6eef0c0dd13d33310bae433123bdfaeac742a17f0fcad7"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\uniform_span_arc\\coarse\\results\\wing_C.vtk",
+      "sha256": "d628f3298b6178feb1f06d17c2e70c38af915893140d9cd7ffffcbe29ee25cbe"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\uniform_span_arc\\medium\\results\\wing_C.vtk",
+      "sha256": "64eeca5941e750fd0b8edfa5612e094aed1c2d200770e431e942082c0a0790cf"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\uniform_span_arc\\fine\\results\\wing_C.vtk",
+      "sha256": "65102d9a1a825232d4923e569501a137cd3e9ef4323c6da8a2c4dfe335bfa471"
+    }
+  ],
+  "note": "Unit-gradient scalar fields are not actual Cp error estimates. Do not subtract these RMS values from Cp RMS. Constant fields must reproduce exactly. Existing convergence criteria remain unchanged."
+}

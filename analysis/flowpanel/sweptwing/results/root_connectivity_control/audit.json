@@ -1,0 +1,283 @@
+{
+  "cases": [
+    {
+      "family": "cad",
+      "level": "coarse",
+      "variant": "disconnected",
+      "panels": 3072,
+      "CL": 0.273618663780622,
+      "CD": 0.00590964609536987,
+      "Cp_min": -0.710926296497401
+    },
+    {
+      "family": "cad",
+      "level": "coarse",
+      "variant": "welded",
+      "panels": 3072,
+      "CL": 0.27309334867933266,
+      "CD": 0.00556221000915009,
+      "Cp_min": -0.710926296497401
+    },
+    {
+      "family": "cad",
+      "level": "medium",
+      "variant": "disconnected",
+      "panels": 6912,
+      "CL": 0.2737325715330715,
+      "CD": 0.005918717808346773,
+      "Cp_min": -5.240463773982465
+    },
+    {
+      "family": "cad",
+      "level": "medium",
+      "variant": "welded",
+      "panels": 6912,
+      "CL": 0.2730680426947586,
+      "CD": 0.005591179328946809,
+      "Cp_min": -0.7263048595435617
+    },
+    {
+      "family": "cad",
+      "level": "fine",
+      "variant": "disconnected",
+      "panels": 15552,
+      "CL": 0.27329025142943747,
+      "CD": 0.0059664846685377896,
+      "Cp_min": -29.919213138289454
+    },
+    {
+      "family": "cad",
+      "level": "fine",
+      "variant": "welded",
+      "panels": 15552,
+      "CL": 0.2726263136006092,
+      "CD": 0.0055414034141435566,
+      "Cp_min": -0.7953640178485883
+    },
+    {
+      "family": "official",
+      "level": "coarse",
+      "variant": "disconnected",
+      "panels": 2880,
+      "CL": 0.2715607829840912,
+      "CD": 0.006597903105963314,
+      "Cp_min": -1.259703886862654
+    },
+    {
+      "family": "official",
+      "level": "coarse",
+      "variant": "welded",
+      "panels": 2880,
+      "CL": 0.2718198033438462,
+      "CD": 0.006306360482592835,
+      "Cp_min": -1.259703886862654
+    },
+    {
+      "family": "official",
+      "level": "medium",
+      "variant": "disconnected",
+      "panels": 6912,
+      "CL": 0.27194303988286217,
+      "CD": 0.006320018326758269,
+      "Cp_min": -2.467295381594175
+    },
+    {
+      "family": "official",
+      "level": "medium",
+      "variant": "welded",
+      "panels": 6912,
+      "CL": 0.27190816682135255,
+      "CD": 0.006006583323239756,
+      "Cp_min": -1.3846130407400952
+    },
+    {
+      "family": "official",
+      "level": "fine",
+      "variant": "disconnected",
+      "panels": 15552,
+      "CL": 0.27142704595277123,
+      "CD": 0.005928589117674701,
+      "Cp_min": -12.075379725233137
+    },
+    {
+      "family": "official",
+      "level": "fine",
+      "variant": "welded",
+      "panels": 15552,
+      "CL": 0.27128886166559885,
+      "CD": 0.005533409843801032,
+      "Cp_min": -1.7295478729323603
+    }
+  ],
+  "pairs": [
+    {
+      "family": "cad",
+      "variant": "disconnected",
+      "pair": "coarse -> medium",
+      "CL_percent": 0.04163011063487154,
+      "CD_percent": 0.15350687385511375,
+      "Cp_RMS": 0.03358265811809235,
+      "Cp_p95": 0.07424269781072637,
+      "passed": false
+    },
+    {
+      "family": "cad",
+      "variant": "disconnected",
+      "pair": "medium -> fine",
+      "CL_percent": 0.1615884076771601,
+      "CD_percent": 0.8070474338826239,
+      "Cp_RMS": 0.028958005258847595,
+      "Cp_p95": 0.0690209984272931,
+      "passed": false
+    },
+    {
+      "family": "cad",
+      "variant": "welded",
+      "pair": "coarse -> medium",
+      "CL_percent": 0.009266422890352732,
+      "CD_percent": 0.5208239126006209,
+      "Cp_RMS": 0.033516786569434964,
+      "Cp_p95": 0.0750196593487775,
+      "passed": false
+    },
+    {
+      "family": "cad",
+      "variant": "welded",
+      "pair": "medium -> fine",
+      "CL_percent": 0.1617652105278311,
+      "CD_percent": 0.8902578843349107,
+      "Cp_RMS": 0.028958005258847595,
+      "Cp_p95": 0.0690209984272931,
+      "passed": false
+    },
+    {
+      "family": "official",
+      "variant": "disconnected",
+      "pair": "coarse -> medium",
+      "CL_percent": 0.1407629240755881,
+      "CD_percent": 4.211713551141538,
+      "Cp_RMS": 0.03721532198743694,
+      "Cp_p95": 0.07906848512444432,
+      "passed": false
+    },
+    {
+      "family": "official",
+      "variant": "disconnected",
+      "pair": "medium -> fine",
+      "CL_percent": 0.18974338534760715,
+      "CD_percent": 6.193482183845878,
+      "Cp_RMS": 0.031425233552788166,
+      "Cp_p95": 0.07615451731730695,
+      "passed": false
+    },
+    {
+      "family": "official",
+      "variant": "welded",
+      "pair": "coarse -> medium",
+      "CL_percent": 0.03250810883508315,
+      "CD_percent": 4.7535684041618005,
+      "Cp_RMS": 0.0377485638779574,
+      "Cp_p95": 0.08038175855448298,
+      "passed": false
+    },
+    {
+      "family": "official",
+      "variant": "welded",
+      "pair": "medium -> fine",
+      "CL_percent": 0.22776261669278375,
+      "CD_percent": 7.877581213399532,
+      "Cp_RMS": 0.032132467683691344,
+      "Cp_p95": 0.07823519167739053,
+      "passed": false
+    }
+  ],
+  "changed_regions": [
+    {
+      "family": "cad",
+      "level": "coarse",
+      "changed_panels": 80,
+      "max_changed_abs_eta": 0.04166666666666667
+    },
+    {
+      "family": "cad",
+      "level": "medium",
+      "changed_panels": 120,
+      "max_changed_abs_eta": 0.02777777777777783
+    },
+    {
+      "family": "cad",
+      "level": "fine",
+      "changed_panels": 176,
+      "max_changed_abs_eta": 0.01851851851851853
+    },
+    {
+      "family": "official",
+      "level": "coarse",
+      "changed_panels": 84,
+      "max_changed_abs_eta": 0.08080808080808091
+    },
+    {
+      "family": "official",
+      "level": "medium",
+      "changed_panels": 124,
+      "max_changed_abs_eta": 0.050505050505050456
+    },
+    {
+      "family": "official",
+      "level": "fine",
+      "changed_panels": 184,
+      "max_changed_abs_eta": 0.033670033670033524
+    }
+  ],
+  "note": "Fixed solved strengths and principal velocity; only derivative connectivity changes. No new flow solve. Two successive passing pairs required.",
+  "inputs": [
+    {
+      "path": "exports\\flowpanel\\weber\\cad_official_method\\coarse\\results\\wing_L.vtk",
+      "sha256": "16c5db75acfe3bae0ac318f197472b8acf708d272a1bfb636386981ddb5d61be"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\cad_official_method\\coarse\\results\\wing_R.vtk",
+      "sha256": "de26d4550a7a2d8e8ae1ee86166d56f49d3972ae2e3ac127bfdfcaea0d893536"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\cad_official_method\\medium\\results\\wing_L.vtk",
+      "sha256": "28984ad53af43c49a65a3adca4fbd739132e5fce41dcbf23c339d6cc32909fd5"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\cad_official_method\\medium\\results\\wing_R.vtk",
+      "sha256": "c5141631fabfab92645ff9f0a98d2360b0f5267d57ddc52166b5b20ba3904c7b"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\cad_official_method\\fine\\results\\wing_L.vtk",
+      "sha256": "34212f4074071301cd685429a131c40f7cf5b9c4265829436af5fc7aae4fbc9c"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\cad_official_method\\fine\\results\\wing_R.vtk",
+      "sha256": "c2332fc5ab091cebe69431899b3b3a41bbe779b330cb8ea1332835808d7f3a62"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\official_refinement\\coarse\\wing_L.vtk",
+      "sha256": "92bbedb3c72451482e42ecfe56df0364384cc4af0dd06c0842ed06de0521e573"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\official_refinement\\coarse\\wing_R.vtk",
+      "sha256": "67f56fad6368adcd5df3ce7701a3c705de5a644da1d3d56d86383f607177e8a7"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\official_refinement\\medium\\wing_L.vtk",
+      "sha256": "69895bd10f60354448c386ee20084c8412c7593ec3baf4bf18208c0b011db091"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\official_refinement\\medium\\wing_R.vtk",
+      "sha256": "5be1c9a5ed503b4700cd2971d27778b9c19584690fda9b9c9495db53924a0e3a"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\official_refinement\\fine\\wing_L.vtk",
+      "sha256": "45e1ab73993e75658a3786cac25fafeaacacdf11798b63eda2dcd21fd7f9819a"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\official_refinement\\fine\\wing_R.vtk",
+      "sha256": "f9bacb3651cffb14c0f9c77c053c2107ca6378c5b1e483707fd7305b6bcf4c26"
+    }
+  ]
+}

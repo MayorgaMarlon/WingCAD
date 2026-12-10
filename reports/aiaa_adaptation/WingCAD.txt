@@ -1,0 +1,331 @@
+Development of an Open-Source Parametric CAD Framework and
+Aerodynamic Evaluation Using Panel Methods for
+Multidisciplinary Optimization of Wing Configurations
+Marlon Mayorga, Victor Alulema, Esteban Valencia
+Escuela Politécnica Nacional
+November 12, 2026
+Technical article draft. Multidisciplinary optimization is a development objective and is not presented as an
+already implemented capability. This document is based on the project’s saved state and results.
+Abstract
+This paper presents WingCAD, a parametric modeling environment for aircraft configura-
+tions and aerodynamic evaluation using FLOWPanel. The tool integrates geometric construc-
+tion with OpenCascade, project storage, case preparation, and results visualization. A reference
+wing with an RAE101 airfoil and 45°sweep is studied through two workflows: execution of the
+original tutorial and independent geometry and mesh generation in WingCAD. The tests distin-
+guish drag obtained by pressure integration from induced drag estimated in the Trefftz plane.
+Across a refinement series for the independent model, the latter reaches 0.004830, changing
+by 0.36% relative to the preceding mesh. This global stabilization coexists with sensitivity in
+local pressure near the tips. A controlled airfoil-contour substitution changes wake drag by
+approximately 0.11%, and therefore does not by itself explain the difference between workflows.
+The work establishes a reproducible basis for subsequently integrating a structural model and
+optimization algorithms.
+Keywords:parametric CAD; panel methods; FLOWPanel; induced drag; numerical verification;
+multidisciplinary optimization.
+1 Introduction and motivation
+Preliminary wing design requires relating shape to aerodynamic behavior and structural require-
+ments. Changes in span, chord, or sweep simultaneously affect the available surface, load distri-
+bution, and strength requirements. When geometry construction and analysis are performed in
+disconnected tools, each design change requires additional data transfer and checks. WingCAD is
+motivated by reducing this manual work and maintaining a traceable relationship between param-
+eters, geometry, mesh, and results. Multidisciplinary design optimization (MDO) provides formu-
+lations for managing these interactions. Martins and Lambe [1] survey its principal architectures
+and show that coordination among disciplines is central to the design problem. Jasa, Hwang, and
+1
+
+Martins [2] present OpenAeroStruct, which couples a vortex-lattice method with one-dimensional
+finite-element structural models.
+Aircraft parametric design is already supported by established tools such as OpenVSP, which com-
+bines aircraft-geometry generation with aerodynamic analysis through VSPAERO [4]. Its program-
+ming interface also supports automation and integration with external software [5]. Consequently,
+connecting geometry and analysis is not, by itself, a capability unique to WingCAD. OpenVSP is
+an important precedent for conceptual aircraft design and configuration evaluation.
+Other tools address complementary needs. FreeCAD provides general-purpose parametric solid
+modeling and finite-element analysis capabilities [6, 7], while OpenAeroStruct integrates a vortex-
+lattice aerodynamic model with a beam finite-element structural model for aerostructural analysis
+and optimization [2]. These precedents reflect different priorities: general-purpose CAD, specialized
+aircraft design, and multidisciplinary optimization. They provide relevant context for positioning
+WingCAD without implying that one tool replaces the others.
+In this context, WingCAD is developed as an experimental framework that connects parametric
+geometry construction using OpenCascade with aerodynamic evaluation using FLOWPanel. Its
+contribution is an implementation adapted to this research, in which geometric representation,
+panel distribution, pressure reconstruction, and results processing can be modified and examined
+separately. This supports controlled tests of how individual numerical choices influence aerodynamic
+predictions.
+Project-specific advantages include retaining editable parametric models, exporting CAD geometry,
+preparing and inspecting simulations through one interface, and tracking each case alongside its
+results. Each mesh or simulation remains associated with the configuration from which it was gen-
+erated, making it possible to compare changes without mixing geometries or operating conditions.
+The reference workflow and the independent-geometry workflow distinguish reproduction of an ex-
+isting example from evaluation of a configuration built in WingCAD. Reporting pressure-integrated
+drag separately from wake-induced drag provides additional information for studying mesh sensi-
+tivity. These are workflow and research advantages; they do not establish superior accuracy, speed,
+or functional scope relative to existing tools.
+Accordingly, WingCAD is presented as an adaptable research and development platform, not as
+a generally superior alternative to established tools. Future integration with a structural model
+and optimization algorithms will extend this approach toward multidisciplinary design. The accu-
+racy, computational cost, and benefits of such integration must be established through quantitative
+comparisons and validation cases. FLOWPanel’s swept-wing tutorial [3] provides the reproducible
+baseline used in the present study. Reproducing a native case verifies that specific execution and
+data exchange; it does not automatically establish that an independent discretization has the same
+numerical error.
+2
+
+2 Methodology
+2.1 CAD modeling
+The application represents an aircraft using parametric components, including wings, fuselages, and
+nacelles. Geometric parameters and component positions are stored in.wingcadprojects. Surface
+and solid construction relies on OpenCascade. For wings, airfoil coordinates are transformed into
+sections, and curves and lofting operations are used to generate surfaces between sections. The
+continuous CAD geometry is distinguished from its subsequent analysis discretization.
+The example collection includes a conventional aircraft, the Manta UAV, a glider, a twin-fuselage
+tail UAV, a box-wing concept, and transport configurations. These examples demonstrate geometric
+assembly and editing; not all have a dedicated aerodynamic adapter. Mass and inertia properties
+calculated from geometry and materials do not constitute finite-element structural analysis.
+For wings, the airfoil contour is scaled to the local chord and positioned at stations along the
+semispan. Sweep and dihedral translate the sections, while twist is applied about the quarter-
+chord. The section curves are lofted into surfaces; in symmetric mode, the semispan is reflected to
+form the complete wing. The CAD surface is a continuous geometric representation and should not
+be confused with either the visualization tessellation or the discretization used by an aerodynamic
+solver.
+2.2 Generic surface-panel meshing
+TheSurface panelsview provides a generic mesher for inspection of the assembled CAD geometry.
+For non-planar surfaces with rectangular parametric domains, it creates a grid along both surface
+parameters and splits each cell into two triangles. The resulting panels follow ordered rows rather
+than relying solely on the automatic visualization tessellation. The parameter directions do not nec-
+essarily correspond to physical chordwise and spanwise directions, and cosine spacing in parameter
+space does not imply uniform physical distances over the surface.
+Three mesh densities are available. The listed dimensions give the number of intervals per ordered
+face in its two parametric directions; the cosine distribution clusters points near the ends of each
+direction. Planar caps and trimmed faces retain OpenCascade triangulation. Component positions
+and orientations are preserved, collapsed triangles are discarded, and the generated mesh stores
+coordinates in meters, connectivity, areas, unit normals, and component identifiers.
+Table 1: Resolution settings for the generic surface-panel mesher.
+Resolution Parametric intervals Triangles per ordered cell
+Coarse24×122
+Medium48×242
+Fine72×362
+Table 2 summarizes coarse meshes generated for nine project examples. The ordered-triangle count
+covers triangles produced by the parametric grids; the difference from the total is due to caps and
+other faces triangulated automatically. These counts describe mesh elements, not aerodynamic
+3
+
+unknowns.
+Table 2: Coarse generic surface meshes generated for the CAD examples.
+Configuration Total triangles Ordered triangles
+Conventional aircraft 6,541 6,301
+Manta UAV 2,999 2,856
+Sierra glider 6,616 6,312
+Kestrel twin-tail UAV 9,069 8,568
+Orbit box-wing 11,480 10,920
+Atlas transport 6,671 6,312
+Aurora regional aircraft 12,099 10,920
+Independent Weber wing 2,384 2,304
+Adjusted reference-project Weber wing 2,364 2,304
+Figure 1: Generic surface-panel meshes shown in WingCAD: Manta UAV (2,999 triangles), Kestrel
+twin-tail UAV (9,069 triangles), and Orbit box-wing (11,480 triangles). The uniform color represents
+geometry only; no pressure field is shown.
+Mesh generation was checked across all nine examples for finite coordinates, positive triangle areas,
+unit normals, and valid connectivity indices. Resolution changes and response to a physical trans-
+lation were also checked for the Weber wing. These checks do not establish aerodynamic suitability.
+Components remain separate surfaces: all seams are not yet welded, component intersections are
+not trimmed, and trailing-edge pairs and wakes needed for a general simulation are not generated
+automatically. Thus, the ability to mesh an example does not imply that it is enabled to calculate
+CL,C D, orC p.
+2.3 Application organization and operation
+The interface follows the sequenceDesign→Surface panels→Aerodynamics / FLOWPanel. The
+Design view groups project management, component properties, and data export. Users can open
+or save a.wingcadproject, add or select a component in the project tree, edit its dimensions,
+airfoil, material, and position, and rebuild the geometry. Camera controls provide standard views,
+fit the model, and toggle edges. The side panel can be resized, and the controls include contextual
+help.
+In Surface panels, the user selects a resolution, generates panels for the current geometry, and
+toggles mesh edges for inspection. The model can be rotated in 3D, reframed, and exported as
+an image. Each mesh generation saves a copy of the source project with its mesh files. Editing
+geometry does not alter saved mesh or simulation results; the user must generate a new mesh or
+run a new simulation, as appropriate.
+The Aerodynamics / FLOWPanel view exposes the case-specific analysis sequence: prepare a mesh
+4
+
+Figure 2: WingCAD Design view. Numbered markers identify opening a project, adding a wing,
+selecting a component in the project tree, and saving the project.
+Figure 3: Surface-panel generation and inspection in WingCAD. The view reports the selected
+Manta UAV mesh and its total and ordered triangle counts.
+5
+
+with the compatible adapter, configure the next run, execute the simulation, and inspect saved
+results and plots. The setup includes freestream speed, angle of attack, density, and resolution; the
+task log reports progress and execution messages, and an existing case can be reopened. Displayed
+results correspond to the selected saved run and are not changed by editing setup fields alone.
+Generic inspection meshes and FLOWPanel-ready meshes are therefore separate products of the
+application.
+Figure 4: Aerodynamics / FLOWPanel controls. This interface snapshot is shown before a mesh
+case is selected; the displayed setup values are not the reference-study conditions.
+2.3.1 Post-simulation visualization
+After a simulation,View resultsopens the saved output in the Analysis 3D viewer. Figure 5 shows
+the independent Weber wing colored by the pressure coefficientCp; the adjacent scale maps colors
+to values. This illustrative run uses 6,144 triangles, a freestream speed of 30 m/s, and an angle
+of attack of 4.2°. Its pressure-integrated coefficients areC L = 0.26061andC D = 0.00460. The
+displayed color range is approximately−1.013to0.686. These values describe this saved run and
+are distinct from the mesh-refinement results reported later. Limiting theCp color range changes
+only the visualization, not the calculated coefficients.
+2.4 Aerodynamic evaluation with FLOWPanel
+The workflow consists of selecting geometry, preparing a discretization, defining conditions, running
+the calculation, and inspecting fields, coefficients, and plots. Results are retained for each run to
+avoid confusing a saved simulation with parameters subsequently modified in the interface.
+Two workflows are distinguished. The reference executes the original FLOWPanel example. The
+independent workflow starts from WingCAD geometry and uses its mesh-preparation process. In
+grouped-panelcontrols, twotrianglesareassociatedwithaparentpanelandoneunknownisusedper
+6
+
+Figure 5: Saved post-simulation result for the independent Weber wing in WingCAD. The surface
+colors and scale showCp for the illustrative 6,144-triangle case at 30 m/s and 4.2°angle of attack.
+group. Therefore, the number of triangles is not necessarily the number of unknowns. A structured
+distribution can be triangulated: structured and triangular are not mutually exclusive categories.
+The study usesb= 2.4892 m,c= 0.49784 m,AR= 5, 45°sweep, an RAE101 airfoil, no twist or
+dihedral, a velocity of30 m/s, an angle of attack of 4.2°, and a density of1.225 kg/m3. The reference
+area isb·c. The complete wing, including both semispans, is modeled. The wake is rigid, with
+semi-infinite filaments aligned with the freestream.
+Lift and drag coefficients obtained from pressure are recorded separately from lift and drag coeffi-
+cients derived from the wake. For incompressible potential flow,Cp = 1− |U|2/U 2 ∞; pressure forces
+are integrated over the panels and normalized byqS, whereq=ρU2 ∞/2. The Trefftz-plane estimate
+uses wake circulation to evaluate induced drag. It does not represent total drag including friction
+and cannot, by itself, describe separation or stall.
+2.5 Verification and comparison
+The checks cover coordinates, connectivity, normal orientation, symmetry, wake direction, strengths,
+velocities, andnormalization. Fieldsarecomparedatcommonphysicallocationstoavoidattributing
+sampling differences to the solution itself. Plots should specify whether they show cellwise-constant
+values or the averaging and extraction procedure used by the tutorial.
+Refinement is evaluated using circulationΓ(y)and globalC L andC D. Changes between meshes
+are calculated relative to the preceding mesh. The 1% threshold is a sensitivity criterion for this
+study, not a bound on exact error. The quantitye=C 2 L,wake/(π·AR·C D,Trefftz)is also reported
+as an indicator of consistency with the elliptic reference;e= 1is neither imposed nor used to tune
+results toward the tutorial value. ExtremeCp values are retained as a local diagnostic, not as the
+sole convergence criterion.
+7
+
+2.6 Planned multidisciplinary optimization formulation
+Integration with an optimizer and structural model belongs to the next development stage. Candi-
+date initial design variables are span, chord, taper, sweep, and twist, subject to geometric bounds
+and a required lift. A first objective would be minimizing induced drag under comparable conditions.
+Structural mass and stress and displacement constraints would be added subsequently.
+Coupling will require transferring aerodynamic loads to a structural discretization and, if deforma-
+tion is considered, returning the deformed geometry to the aerodynamic analysis. Gradient-based
+and derivative-free methods are to be compared using a common evaluation budget. No optimized
+designs or aerostructural coupling results have yet been obtained.
+3 Development contributions
+The project provides an implementation that connects CAD editing, case preparation, and results
+inspection in one application. It retains editable examples and distinguishes native reference execu-
+tion from analysis of independently constructed geometry. The developed checks separate geometric
+construction, aerodynamic solution, pressure reconstruction, and graphical representation. Finally,
+the study reports pressure and wake metrics separately, avoiding the use of visual agreement or a
+single coefficient as complete validation. These contributions describe the project’s scope; the panel
+method itself is not claimed as an invention.
+4 Results to date
+4.1 Examples and reproduction of the original case
+The geometric examples allow conventional and unconventional configurations to be studied in the
+same project format. The Weber wing is used for quantitative evaluation. The original run with
+2,880 triangles producesC L,pressure = 0.271561andC D,pressure = 0.006598, consistent with the
+values rounded in the tutorial. Reproduction in the working environment verifies this particular
+workflow; it does not validate every WingCAD example.
+Table 3: Saved coefficients; pressure and wake values are distinct metrics.
+Case TrianglesC L pressureC D pressureC L wakeC D Trefftz
+Tutorial 8_15 2880 0.271561 0.006598 0.281395 0.005473
+Tutorial 12_24 6912 0.271943 0.006320 0.278346 0.005449
+Tutorial 18_36 15552 0.271427 0.005929 0.275839 0.005392
+Tutorial 10_60 14400 0.285227 0.007701 0.285886 0.005810
+Tutorial 18_60 25920 0.276615 0.006495 0.278553 0.005528
+Grouped CAD 35136 0.256547 0.003515 0.262448 0.004791
+Grouped: tutorial airfoil 35136 0.256224 0.003414 0.262299 0.004785
+The table uses saved data from the refinement and airfoil-substitution study. The final two rows use
+8
+
+the grouped method’s linear pressure reconstruction. The 8×15 and 18×60 sizes identify tutorial-
+generation parameters; they do not represent rectangular meshes with those numbers of total cells.
+Figure 6: Native referenceCp: upper and lower surfaces. The color scale limits the display, not the
+underlying calculation data.
+The reference images correspond to the native FLOWPanel run, not to the independent WingCAD
+wing. They document the reproduction and the meaning of the outputs. The displayedCp can
+change when moving from per-triangle values to an averaged extraction; this does not, by itself,
+change the saved integrated coefficients.
+4.2 Global stabilization and local sensitivity
+With 122 contour divisions and cosine spacing along the span, cases with 35,136, 52,704, and 79,056
+triangles produceC D,Trefftz = 0.00479064,0.00481291, and0.00483023. The corresponding wake
+CL values are 0.262448, 0.261775, and 0.261347. Successive drag changes are 0.465% and 0.360%;
+for the finest case,e≈0.900. These metrics stabilize for the tested mesh family. This percentage
+must not be interpreted as total uncertainty or as evidence of physical accuracy.
+Reconstructed pressure near the tips remains sensitive to refinement. In the quadratic control,
+minimumC p values become more negative and regional pressure contributions do not stabilize.
+Therefore, there is no single convergence statement that applies to every quantity: the wake shows
+global stabilization, while local reconstruction remains an open issue. The refined reference should
+not be treated as an exact limit either.
+4.3 Tutorial refinement and airfoil effect
+The 18×36 to 18×60 control retains the tutorial’s chordwise parameter and increases spanwise
+resolution. WakeC L changes from 0.275839 to 0.278553, andCD,Trefftz changes from 0.00539176
+to 0.00552792. In this test,CL does not decrease toward 0.262. The suggested 10×60 alternative
+contains 14,400 triangles, fewer than 18×36; it is therefore not a uniform refinement of that mesh.
+9
+
+SurfaceC p traces
+Figure 7: Pressure-coefficient distributions from the native run at four spanwise stations. Gridlines
+support chordwise comparison; the blue traces show both upper- and lower-surface values at each
+station.
+10
+
+Comparing the contours at equalx/cgives a maximum vertical separation of approximately 1.228
+mm near the leading edge. Maximum thicknesses are 59.771 mm for the CAD contour and 59.743
+mmforthetutorial-interpolatedcontour. ThisverticaldifferenceisnotaHausdorffdistancebetween
+surfaces. Replacing only the contour in the grouped workflow, while retaining connectivity, setup,
+and planform distribution, changes wakeCL by−0.0567%andC D,Trefftz by−0.1085%. This effect is
+small relative to the difference between workflows; the airfoil alone does not explain that difference.
+Figure 8: Airfoil contour comparison for the controlled substitution test. Panel (a) shows the CAD
+and tutorial contours; panel (b) shows their vertical difference along the chord.
+The results do not allow the entire discrepancy to be assigned to a single cause. Mesh construc-
+tion, the grouped formulation, and surface reconstruction must be distinguished from a software
+communication error. Agreement in the native case demonstrates reproducibility of that run; an
+independent mesh can have different numerical sensitivity even under the same nominal parameters.
+11
+
+Figure 9: Spanwise wake-circulation distributions for the tutorial refinement and contour-
+substitutionstudy. ThelegendidentifiesthreetutorialmeshsettingsandthetwogroupedWingCAD
+cases.
+5 Expected outcomes and future work
+The next steps are to consolidate circulation comparisons at common locations and quantify coeffi-
+cientsensitivitybeforeautomatingdesigndecisions. Thenextintegrationshouldincludeastructural
+model, conservative load transfer, and checks of units, boundary conditions, and deformation. An
+optimizer can then be added, with algorithms compared under equivalent constraints and evaluation
+budgets.
+The expected outcome is a reproducible loop: parameters→CAD→mesh→aerodynamic and
+structural analysis→objectives and constraints→design update. Design improvement should be
+demonstrated through independent evaluations and refinement, not merely by reducing an objective
+on a fixed discretization. Viscous drag and other omitted phenomena will require additional models
+if the objective expands to full-aircraft performance.
+6 Conclusions
+WingCAD has a functional basis for parametric modeling and aerodynamic evaluation, editable
+geometry examples, and a workflow that reproduces the original tutorial coefficients. Independent
+12
+
+controls show stabilization of Trefftz drag around 0.0048 for the tested mesh family. They also
+identifytwoopenissues: localpressurenearthetipsandthedifferencebetweenthegroupedworkflow
+and the reference. Airfoil substitution and further tutorial refinement do not remove that difference.
+These results can guide subsequent development without claiming a complete multidisciplinary
+optimizer or general drag validation at this stage.
+References
+1. Martins, J. R. R. A., and Lambe, A. B., “Multidisciplinary Design Optimization: A Survey
+of Architectures,”AIAA Journal, 51(9), 2013, pp. 2049–2075.https://doi.org/10.2514/
+1.J051895
+2. Jasa, J. P., Hwang, J. T., and Martins, J. R. R. A., “Open-source coupled aerostructural
+optimization using Python,”Structural and Multidisciplinary Optimization, 57(4), 2018, pp.
+1815–1827.https://doi.org/10.1007/s00158-018-1912-8
+3. FLOWPanel, “Swept Wing: 4.2°Angle of Attack,” documentation and code example, accessed
+November 11, 2026.
+https://flow.byu.edu/FLOWPanel.jl/
+stable/examples/sweptwing-4p2aoa/
+4. NASA, “OpenVSP VSPAERO Basics,” accessed November 11, 2026.https://www.nasa.gov/
+reference/openvsp-vspaero-basics/
+5. OpenVSP, “Python API Documentation,” accessed November 11, 2026.https://openvsp.
+org/pyapi_docs/latest/
+6. FreeCAD, “Features,” accessed November 11, 2026.https://www.freecad.org/features.
+php
+7. FreeCAD, “Getting Started with FEM,” September 16, 2025.https://blog.freecad.org/
+2025/09/16/getting-started-with-fem/
+13

@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "study": "uniform_span_arc",
+      "level": "coarse",
+      "panels": 3072,
+      "CL": 0.25007999102676687,
+      "CD": 0.00490919993055234,
+      "LE_aspect_max": 48.1073727865859,
+      "all_aspect_max": 66.49033653257254,
+      "maximum_gradient_condition": 28.94784819139857
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "medium",
+      "panels": 6912,
+      "CL": 0.25569713148993056,
+      "CD": 0.00503277623313961,
+      "LE_aspect_max": 50.22735539319384,
+      "all_aspect_max": 70.10279464970998,
+      "maximum_gradient_condition": 32.990139564071214
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "fine",
+      "panels": 15552,
+      "CL": 0.2602530777715548,
+      "CD": 0.005537009345077612,
+      "LE_aspect_max": 51.260416763943745,
+      "all_aspect_max": 71.84184919936328,
+      "maximum_gradient_condition": 35.19051687918157
+    },
+    {
+      "study": "aspect_redistribution_control",
+      "level": "coarse",
+      "panels": 3072,
+      "CL": 0.2411504532226215,
+      "CD": 0.007327532160188969,
+      "LE_aspect_max": 9.992443971347043,
+      "all_aspect_max": 13.038019001773016,
+      "maximum_gradient_condition": 4.758901292556095
+    },
+    {
+      "study": "aspect_redistribution_control",
+      "level": "medium",
+      "panels": 6912,
+      "CL": 0.2466567863173627,
+      "CD": 0.0041464981068100315,
+      "LE_aspect_max": 11.385205879037482,
+      "all_aspect_max": 15.50871179314285,
+      "maximum_gradient_condition": 6.464264707166658
+    },
+    {
+      "study": "aspect_redistribution_control",
+      "level": "fine",
+      "panels": 15552,
+      "CL": 0.2508114998046437,
+      "CD": 0.0029583188614169735,
+      "LE_aspect_max": 12.219238241087144,
+      "all_aspect_max": 16.952224291259807,
+      "maximum_gradient_condition": 7.869804227365488
+    }
+  ],
+  "refinement": {
+    "uniform_span_arc": [
+      {
+        "old": "coarse",
+        "new": "medium",
+        "metrics": {
+          "CL_relative_percent": 2.246137501885337,
+          "CD_relative_percent": 2.517239149666617,
+          "Cp_rms": 0.03342271123817951,
+          "Cp_p95": 0.06350741446739651
+        },
+        "passed": false
+      },
+      {
+        "old": "medium",
+        "new": "fine",
+        "metrics": {
+          "CL_relative_percent": 1.7817744982421502,
+          "CD_relative_percent": 10.018985319032247,
+          "Cp_rms": 0.022931951605712635,
+          "Cp_p95": 0.04612226017152403
+        },
+        "passed": false
+      }
+    ],
+    "aspect_redistribution_control": [
+      {
+        "old": "coarse",
+        "new": "medium",
+        "metrics": {
+          "CL_relative_percent": 2.283360043971383,
+          "CD_relative_percent": 43.412079044316364,
+          "Cp_rms": 0.03518962847895253,
+          "Cp_p95": 0.07204997319317862
+        },
+        "passed": false
+      },
+      {
+        "old": "medium",
+        "new": "fine",
+        "metrics": {
+          "CL_relative_percent": 1.6844107755199955,
+          "CD_relative_percent": 28.655005134130974,
+          "Cp_rms": 0.026850129716315427,
+          "Cp_p95": 0.054203784769501606
+        },
+        "passed": false
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "path": "exports\\flowpanel\\weber\\uniform_span_arc\\comparison\\convergence.json",
+      "sha256": "347188b77a9fa82ddc4c432dae40147797bd803aab29f4d036ee68a9ba600a19"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\aspect_redistribution_control\\comparison\\convergence.json",
+      "sha256": "84c5421c5c5f2c9ace595900912d425f033e1d82d42c280d8878fdc0b015a8c6"
+    }
+  ],
+  "convergence": {
+    "uniform_span_arc": false,
+    "aspect_redistribution_control": false
+  },
+  "note": "Same panel counts and physical CAD parameters, different sampling and faceting. Better triangle aspect is not sufficient evidence of aerodynamic convergence."
+}

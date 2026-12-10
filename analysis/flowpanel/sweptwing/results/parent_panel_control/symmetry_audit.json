@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "connected_components": 1,
+  "triangles": 79056,
+  "triangles_per_half": 39528,
+  "parent_panels": 39528,
+  "independent_unknowns": 19764,
+  "root_shared_edges": 244,
+  "open_tip_edges": 488,
+  "wake_edges": 162,
+  "span_m": 2.4892,
+  "chord_m": 0.49783999999999995,
+  "full_reference_area_m2": 1.239223328,
+  "left_force_xyz_N": [
+    -5.066241068300945,
+    -5.066241068300938,
+    86.36460010947566
+  ],
+  "right_force_xyz_N": [
+    -5.066241068300942,
+    5.066241068300933,
+    86.36460010947559
+  ],
+  "total_force_xyz_N": [
+    -10.132482136601887,
+    -5.329070518200751e-15,
+    172.72920021895123
+  ],
+  "CL": 0.2532599628026969,
+  "CD": 0.003725695576367223,
+  "mirrored_Cp_max_difference": 3.5715874702191286e-13,
+  "velocity_reflection_max_error": 7.792877454448899e-12,
+  "saved_direct_kernel_reflection_error_mps": 6.76885214545564e-11,
+  "full_system_replay": {
+    "passed": true,
+    "note": "Replay tolerance 1e-8; zero-lift symmetry tolerance 1e-6. Zero-incidence drag is reported, not fitted or subtracted. These checks alone do not prove aerodynamic accuracy.",
+    "zero_aoa_CD": 0.0008891714558029845,
+    "zero_aoa_CL": -4.141040616401375e-11,
+    "replay_max_errors": {
+      "gamma": 6.707967514785196e-13,
+      "velocity": 6.802114427273409e-12,
+      "cp": 3.831379657981415e-13
+    }
+  },
+  "note": "One complete connected wing, two semispans. Both halves contribute to influence and forces. No extra factor two. Span reflection only; upper/lower pressure is not forced equal at 4.2 degrees. Direct kernel reflection check in saved run samples 64 points, not every reflected target."
+}

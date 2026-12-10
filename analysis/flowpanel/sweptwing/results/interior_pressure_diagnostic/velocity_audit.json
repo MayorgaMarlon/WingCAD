@@ -1,0 +1,20 @@
+{
+  "WingCAD": {
+    "raw_Cp_change_RMS": 0.028958005258848025,
+    "contribution_RMS": {
+      "principal": 0.07608338841129121,
+      "gradient": 0.08122460176638444
+    },
+    "correlation": -0.6793460588612763,
+    "note": "Exact midpoint decomposition of raw Bernoulli Cp, before TE averaging. Contributions can cancel; RMS values are not additive. These are inter-mesh differences, not errors against an exact solution."
+  },
+  "Official": {
+    "raw_Cp_change_RMS": 0.03142523355278751,
+    "contribution_RMS": {
+      "principal": 0.07310155449935686,
+      "gradient": 0.07586591442945777
+    },
+    "correlation": -0.3593484821111477,
+    "note": "Exact midpoint decomposition of raw Bernoulli Cp, before TE averaging. Contributions can cancel; RMS values are not additive. These are inter-mesh differences, not errors against an exact solution."
+  }
+}

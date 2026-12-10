@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Validación de reconstrucción en puntas</title>
+<style>body{font:16px system-ui;max-width:1200px;margin:30px auto;padding:15px;color:#183047}td,th{padding:9px;border-bottom:1px solid #ccc}table{border-collapse:collapse}</style>
+<h1>Reconstrucción unilateral de presión en puntas</h1>
+<p>Experimental reconstruction: ambient_affine. Nine saved solutions, unchanged
+circulation and principal velocity. No pressure clipping or reference fitting.</p>
+<p>boundary_quadratic uses three rings at open boundaries only; ambient_affine fits
+an ambient 3D affine potential over two rings before projecting its derivative
+onto each panel. Both retain the wake cut.</p>
+<p>Manufactured-field tests cover polynomial exactness, gauge and permutation
+invariance. The ambient method also passes curved-surface and rotation checks.</p>
+<p><strong>Validación aerodinámica completa: False.</strong>
+Refinamiento simultáneo: False. Pasar una prueba de exactitud
+polinómica no garantiza estabilidad sobre una solución aerodinámica discretizada.</p>
+<p>No se incorporó esta variante al solver ni a la interfaz. Los picos de presión deben
+examinarse junto con los coeficientes y todas las secuencias, sin elegir sólo la más favorable.</p>
+<table><tr><th>Caso</th><th>Paneles</th><th>CL candidato</th><th>CD candidato</th><th>Cp mínimo original</th><th>Cp mínimo candidato</th></tr><tr><td>coarse</td><td>6144</td><td>0.2543108</td><td>0.0771731</td><td>-1.013</td><td>-993.746</td></tr><tr><td>medium</td><td>13824</td><td>0.2558752</td><td>0.0897438</td><td>-1.725</td><td>-899.870</td></tr><tr><td>fine</td><td>31104</td><td>0.2573817</td><td>0.1023933</td><td>-2.841</td><td>-1408.297</td></tr><tr><td>c36_s36</td><td>10368</td><td>0.2533691</td><td>0.0415459</td><td>-4.832</td><td>-180.170</td></tr><tr><td>c36_s54</td><td>15552</td><td>0.2533783</td><td>0.0304426</td><td>-8.763</td><td>-131.935</td></tr><tr><td>c54_s36</td><td>15552</td><td>0.2561395</td><td>0.0595366</td><td>-4.408</td><td>-403.359</td></tr><tr><td>c54_s54</td><td>23328</td><td>0.2569560</td><td>0.0455949</td><td>-8.353</td><td>-304.809</td></tr><tr><td>c72_s36</td><td>20736</td><td>0.2572227</td><td>0.0746446</td><td>-3.829</td><td>-681.305</td></tr><tr><td>c72_s54</td><td>31104</td><td>0.2587138</td><td>0.0577679</td><td>-7.538</td><td>-519.510</td></tr></table>
+<h2>Criterios sin modificar</h2><p>CL ≤1%; CD ≤5%; Cp RMS ≤0,02; Cp p95 ≤0,05.
+Para el refinamiento simultáneo se exigen ambas parejas consecutivas.</p>
+<table><tr><th>Pareja</th><th>ΔCL %</th><th>ΔCD %</th><th>Cp RMS</th><th>Cp p95</th><th>Cumple</th></tr><tr><td>coarse → medium</td><td>0.615181</td><td>16.289</td><td>0.0237084</td><td>0.0462686</td><td>False</td></tr><tr><td>medium → fine</td><td>0.588761</td><td>14.0951</td><td>0.0271335</td><td>0.0445198</td><td>False</td></tr><tr><td>c36_s36 → c36_s54</td><td>0.00363104</td><td>26.7252</td><td>0.0238232</td><td>0.052212</td><td>False</td></tr><tr><td>c54_s36 → c54_s54</td><td>0.318765</td><td>23.4171</td><td>0.0179478</td><td>0.0407455</td><td>False</td></tr><tr><td>c72_s36 → c72_s54</td><td>0.579663</td><td>22.6095</td><td>0.0176647</td><td>0.0387612</td><td>False</td></tr></table>
+<p><a href="coefficients.csv">Coeficientes CSV</a> · <a href="refinement.csv">Refinamientos CSV</a> · <a href="audit.json">Auditoría y hashes</a></p></html>

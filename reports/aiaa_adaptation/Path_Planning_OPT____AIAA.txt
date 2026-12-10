@@ -1,0 +1,113 @@
+Energy-efficient Path Planning Optimization for Fixed-wing
+UAVs Considering a Generalized Motion Framework, a Quasi-3D
+DEM, and Data Gathering Constraints
+Victor H. Alulema∗ and Esteban Valencia†
+Escuela Politécnica Nacional
+Laboratory of Unmanned Aerial Systems
+Quito - Ecuador, 170143
+I. Extended abstract
+Fixed-wing unmanned aerial vehicles (UAVs) are widely used for monitoring missions in remote environments,
+where efficient path planning is essential to maximize operational performance and minimize energy consumption. This
+paper presents a novel framework for energy-efficient path planning optimization, focusing on two key contributions: a
+generalized mathematical description of the UAV’s motion and a quasi-3D representation of the digital elevation model
+(DEM) for terrain-aware path planning. The proposed path planning optimization is performed using a meta-heuristic
+algorithm, enabling efficient exploration of the solution space while accommodating complex constraints and objectives.
+Additionally, the framework aims to reduce computational cost and complexity by simplifying the representation of the
+terrain where appropriate.
+The first contribution of this work is the development of a generalized framework for the equations of motion of a
+fixed-wing UAV under cruise conditions. This framework provides a unified description that seamlessly integrates
+straight paths and curved trajectories into a single parametric model. By using the angle of incidence as a governing
+parameter,theequationsofmotiongeneralizeflightdynamicsacrossarangeofscenarios,fromlevelflighttocoordinated
+turns. This formulation enables optimization algorithms to evaluate path options efficiently while ensuring that UAV
+dynamics are accurately captured. A refined energy consumption model is integrated into this framework, accounting
+for detailed aerodynamics, curvature effects, and terrain-induced flight adjustments. This improvement enhances the
+accuracy of energy predictions, providing a robust tool for energy-aware path planning optimization.
+The second contribution introduces a quasi-3D representation of DEMs, specifically designed to support UAV
+missions in complex and rugged environments. Two approaches to representing the terrain are proposed. The first
+employs a surface-based method, where the DEM is modeled in a 2D latitude-longitude grid with altitude as a third
+component associated with each grid point. This representation provides a continuous surface model for precise path
+planning while simplifying the computational effort compared to fully 3D terrain representations. The second approach
+applies a checker-board analogy inspired by topology optimization, where the altitude is treated as a density value
+for each square in the grid. This method discretizes the terrain, offering a computationally efficient alternative for
+optimization tasks while maintaining sufficient detail for accurate path planning. The simplified 2D representations
+aim to reduce computational complexity, ensuring that the path planning process remains practical and scalable for
+real-world applications.
+The framework also incorporates data gathering constraints, such as Ground Sample Distance (GSD) and sensor
+coverage requirements, directly into the optimization process. By integrating these constraints, the meta-heuristic
+algorithm ensures that the generated paths are not only energy-efficient but also meet mission-specific requirements for
+data collection. This makes the framework particularly well-suited for monitoring missions in remote terrains where
+DEMs play a critical role.
+∗PhD Candidate, Department of Mechanical Engineering, ATA Research Group, and AIAA Student member
+†Associate Professor, Department of Mechanical Egineering, ATA Research Group, and AIAA Professional Member
+1
+
+Main Contributions
+A.A General and Parametric Description of the Equations of Motion for a Fixed-wing Aircraft in Cruise
+Conditions
+The motion of an aircraft in cruise conditions can be described parametrically by considering the angle of incidence
+𝜃, which defines the inclination of the aircraft’s velocity vector with respect to the horizontal plane. When𝜃 = 0, the
+aircraft flies along a straight path, and when𝜃 ≠ 0, it follows a curved trajectory, such as an arc. The forces acting on
+the aircraft are lift (𝐿), drag (𝐷), thrust (𝑇), and weight (𝑊 =𝑚𝑔), and the aircraft’s trajectory is assumed to be near
+equilibrium (⁄𝑉≈ 0) with small angular accelerations, ensuring quasi-static turning conditions.
+The force balance along the velocity-aligned frame gives three main equations: along the tangential direction,
+𝑇−𝐷 =𝑚⁄𝑉; along the vertical direction,𝐿 cos𝜃−𝑊 = 0; and for centripetal force,𝐿 sin𝜃 = 𝑚𝑉 2 𝑅 , where𝑅 is the
+radius of curvature. The lift and drag forces are given by𝐿 =𝐶𝐿 1 2𝜌𝑉 2𝑆 and𝐷 =𝐶𝐷 1 2𝜌𝑉 2𝑆, where𝐶𝐿 and𝐶𝐷 are the
+lift and drag coefficients,𝜌 is the air density,𝑉 is the velocity, and𝑆 is the wing area.
+For the tangential motion, the balance of thrust and drag leads to the equation:
+⁄𝑉 = 𝑇 𝑚−𝐶𝐷 2𝑚𝜌𝑉 2𝑆.
+Vertical equilibrium implies that𝐿 = 𝑊 cos𝜃 = 𝑚𝑔 cos𝜃, and substituting this into the expression for lift gives:
+𝐶𝐿 = 2𝑚𝑔 𝜌𝑉 2𝑆 cos𝜃.
+The centripetal force required for a curved path is related to the radius of curvature𝑅 through the horizontal component
+of the lift force, leading to:
+𝑅 = 𝑉 2 cos𝜃 𝑔 tan𝜃 .
+The parametric equations of motion can now be described in terms of position, velocity, and path curvature. The
+position update is given by:
+⁄𝑥 =𝑉 cos𝜃 cos𝜙, ⁄𝑦 =𝑉 cos𝜃 sin𝜙, ⁄𝑧 =𝑉 sin𝜃,
+where𝜙 is the heading angle. The velocity update is:
+⁄𝑉 = 𝑇 𝑚−𝐶𝐷 2𝑚𝜌𝑉 2𝑆.
+The curvature of the path is defined as𝜅 = 1 𝑅, and substituting for𝑅 gives:
+𝜅 = 𝑔 tan𝜃 𝑉 2 cos𝜃.
+For straight flight, when𝜃 = 0, the radius of curvature becomes infinite (𝑅→∞ ), indicating no curvature. In this
+case, lift balances weight (𝐿 =𝑊 =𝑚𝑔), and the drag force is balanced by thrust (𝑇 = 𝐷). For a circular path with
+𝜃 ≠ 0, the radius of curvature depends on𝜃, given by𝑅 = 𝑉 2 𝑔 tan𝜃, and the aircraft performs a coordinated turn.
+These equations provide a parametric representation of the aircraft’s motion, which can be utilized for path planning
+optimization by varying𝜃 to balance between straight paths and curved trajectories.
+B. A computationally efficient quasi-3D representation model of DEMs
+The paper proposes a novel quasi-3D representation of digital elevation models to support terrain-aware path
+planning. The surface-based representation models the DEM in a simplified 2D grid of latitude and longitude, with
+altitude as an associated third component. This approach reduces computational cost and complexity while retaining
+sufficient detail for precise path planning.
+Another approach explored in the paper is the use of a checker-board style representation of DEMs, inspired in the
+approach used in topology optimization. The checker-board representation further enhances computational efficiency
+by discretizing the terrain into grid cells, where altitude is treated as a density-like parameter inspired by topology
+optimization. These representations provide flexible and efficient ways to model terrain in the optimization process.
+Figure 1 presents two examples of the proposed approaches to simplify the representation of DEMs.
+2
+
+Fig. 1 Illustrations of the two approaches proposed to simplified the representation of DEMs
+C. Energy consumption modeling and data gathering constraints
+Third, the paper incorporates an improved energy consumption model, which refines predictions by including
+aerodynamic effects, terrain-induced flight adjustments, and path curvature. This improved modeling ensures that the
+optimization process produces realistic and feasible results. Fourth, the framework integrates data gathering constraints,
+such as Ground Sample Distance and sensor coverage, directly into the meta-heuristic optimization algorithm. This
+integration ensures that the optimized paths are both energy-efficient and compliant with mission-specific requirements,
+making the framework practical for real-world monitoring missions.
+Expected Results
+The proposed framework is expected to achieve several important outcomes. First, it will generate energy-efficient
+path plans that optimize UAV performance while satisfying terrain constraints and mission-specific requirements. The
+generalized motion framework enables the meta-heuristic algorithm to explore a wide range of path geometries, from
+straight flight to coordinated turns, ensuring minimal energy consumption without compromising dynamic feasibility.
+Second, the quasi-3D DEM representation will provide scalable and computationally efficient terrain modeling.
+The surface-based representation will facilitate smooth and precise path planning over variable altitudes, while the
+checker-board approach will offer a computationally lightweight alternative for discrete optimization tasks. These
+representations are expected to significantly reduce the computational cost and complexity of the path planning process,
+making the framework applicable to real-world scenarios involving complex and rugged terrains.
+Third, the refined energy consumption model will improve the accuracy of energy predictions, allowing for more
+reliable mission planning. This enhancement will enable UAV operators to make informed decisions about mission
+feasibility and performance, particularly in energy-constrained scenarios. Finally, the integration of data gathering
+constraints into the optimization process will ensure that the paths are not only energy-efficient but also robust and
+capable of meeting operational requirements, such as achieving adequate Ground Sample Distance and sensor coverage.
+Overall, the framework is anticipated to provide a comprehensive and practical solution for energy-efficient path
+planning in UAV monitoring missions, with applications in environmental monitoring, disaster response, and other
+scenarios requiring precise and efficient UAV operations in challenging environments.
+3

@@ -36,8 +36,18 @@ def mesh_files(data):
 
 
 def solver_script(data):
+    if is_parent_case(data):
+        return ROOT / 'analysis/flowpanel/sweptwing/run_parent_app.jl'
     return ROOT / ('analysis/flowpanel/sweptwing/solve_ordered.jl' if is_weber_case(data)
                    else 'analysis/flowpanel/solve.jl')
+
+
+def is_parent_case(data):
+    """Recognize only the two exported, reproducible parent-panel methods."""
+    return (is_weber_case(data) and not data.get('reference_case', False) and
+            data.get('pressure_reconstruction') in (
+                'parent panels / center collocation / LS gradient',
+                'parent panels / center collocation / quadratic gradient (experimental)'))
 
 
 def read_case(folder):
@@ -58,12 +68,23 @@ def read_case(folder):
 def configure_run(folder, speed, alpha, density):
     """Never modify a mesh case or overwrite previous simulation results."""
     data = read_case(folder)
+    if data.get('reference_case', False):
+        raise ValueError("Choose FLOWPanel original reference in Execution route to run a fresh tutorial. Its saved mesh must not use the WingCAD solver.")
+    parent = is_parent_case(data)
+    if data.get('result_only', False) and not parent:
+        raise ValueError("This saved case has no supported execution adapter. Open a supported mesh case before running a simulation.")
+    if parent and (not data.get('connected_root') or data.get('closed_tips', True)
+                   or data.get('triangulation') != 'mirrored_shortest'
+                   or data.get('panels') != 4 * data.get('contour_intervals', 0) * data.get('span_intervals', 0)):
+        raise ValueError('The parent-panel adapter requires a connected, symmetric, open-tip ordered Weber mesh.')
     if not all(math.isfinite(v) for v in (speed, alpha, density)) or speed <= 0 or density <= 0:
         raise ValueError("Use finite conditions with positive speed and density.")
-    limit = 31104 if is_weber_case(data) else 8000
+    limit = 118584 if parent else 31104 if is_weber_case(data) else 8000
     if data["panels"] > limit:
         raise ValueError(f"This mesh exceeds the {limit:,}-panel limit for this adapter.")
     data.update(speed_mps=speed, aoa_deg=alpha, density_kg_m3=density)
+    if parent:
+        data.update(result_only=False, execution_solver='parent_panels')
     run = Path(folder) / "runs" / uuid4().hex
     run.mkdir(parents=True)
     for name in mesh_files(data):

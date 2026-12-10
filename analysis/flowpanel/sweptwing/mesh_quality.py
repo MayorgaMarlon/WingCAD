@@ -4,6 +4,8 @@ import numpy as np
 
 def stations(count, spacing='cosine'):
     t = np.linspace(0.,1.,count+1)
+    if spacing == 'uniform':
+        return t
     if spacing == 'cosine':
         return (1-np.cos(np.pi*t))/2
     if spacing == 'bounded':

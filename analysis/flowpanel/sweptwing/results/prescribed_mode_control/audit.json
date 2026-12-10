@@ -1,0 +1,134 @@
+{
+  "pairs": [
+    {
+      "mode": "constant",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "induced_change_RMS_mps": 5.8720075071911655,
+      "exact_gradient_change_RMS_mps": 0.0,
+      "reconstructed_gradient_change_RMS_mps": 0.0,
+      "total_with_exact_gradient_change_RMS_mps": 5.8720075071911655,
+      "total_with_reconstructed_gradient_change_RMS_mps": 5.8720075071911655,
+      "gradient_error_change_RMS_mps": 0.0
+    },
+    {
+      "mode": "constant",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "induced_change_RMS_mps": 2.1804025021151947,
+      "exact_gradient_change_RMS_mps": 0.0,
+      "reconstructed_gradient_change_RMS_mps": 0.0,
+      "total_with_exact_gradient_change_RMS_mps": 2.1804025021151947,
+      "total_with_reconstructed_gradient_change_RMS_mps": 2.1804025021151947,
+      "gradient_error_change_RMS_mps": 0.0
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "induced_change_RMS_mps": 10.62473232187672,
+      "exact_gradient_change_RMS_mps": 2.3010953944505346,
+      "reconstructed_gradient_change_RMS_mps": 2.750555608512747,
+      "total_with_exact_gradient_change_RMS_mps": 10.657727972106425,
+      "total_with_reconstructed_gradient_change_RMS_mps": 10.737792134964876,
+      "gradient_error_change_RMS_mps": 0.7635185528027347
+    },
+    {
+      "mode": "smooth",
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "induced_change_RMS_mps": 6.912407057849408,
+      "exact_gradient_change_RMS_mps": 1.9328469331486875,
+      "reconstructed_gradient_change_RMS_mps": 2.6590748021357298,
+      "total_with_exact_gradient_change_RMS_mps": 6.968054724381756,
+      "total_with_reconstructed_gradient_change_RMS_mps": 7.145266301577453,
+      "gradient_error_change_RMS_mps": 0.8964536725029738
+    }
+  ],
+  "gradient_errors": [
+    {
+      "case": "c36_s16",
+      "mode": "constant",
+      "common_grid_gradient_error_RMS_mps": 0.0
+    },
+    {
+      "case": "c36_s16",
+      "mode": "smooth",
+      "common_grid_gradient_error_RMS_mps": 0.7689674905612791
+    },
+    {
+      "case": "c36_s24",
+      "mode": "constant",
+      "common_grid_gradient_error_RMS_mps": 0.0
+    },
+    {
+      "case": "c36_s24",
+      "mode": "smooth",
+      "common_grid_gradient_error_RMS_mps": 0.8761230028031501
+    },
+    {
+      "case": "c36_s36",
+      "mode": "constant",
+      "common_grid_gradient_error_RMS_mps": 0.0
+    },
+    {
+      "case": "c36_s36",
+      "mode": "smooth",
+      "common_grid_gradient_error_RMS_mps": 0.9497312105493618
+    }
+  ],
+  "preparation": {
+    "cases": [
+      {
+        "case": "c36_s16",
+        "mode": "constant",
+        "gradient_error_RMS_over_V": 0.0
+      },
+      {
+        "case": "c36_s16",
+        "mode": "smooth",
+        "gradient_error_RMS_over_V": 0.020555889956085913
+      },
+      {
+        "case": "c36_s24",
+        "mode": "constant",
+        "gradient_error_RMS_over_V": 0.0
+      },
+      {
+        "case": "c36_s24",
+        "mode": "smooth",
+        "gradient_error_RMS_over_V": 0.022286192858706377
+      },
+      {
+        "case": "c36_s36",
+        "mode": "constant",
+        "gradient_error_RMS_over_V": 0.0
+      },
+      {
+        "case": "c36_s36",
+        "mode": "smooth",
+        "gradient_error_RMS_over_V": 0.023851321820405856
+      }
+    ],
+    "inputs": {
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\nodes.csv": "f759c38a128c592a1747978f5b1b4d783775e2e7eb1fde562aad35b47f0e619e",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\cells.csv": "710ef1a95c7088e395899d22a67d20a545628cd13fa996c41e414058639d24ea",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\ids.csv": "d4a5bf9128ffadf9dcdfab2e42c49e28ca8449bfb8fdfc16f69ca8af6644cc1c",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\shedding.csv": "d2a2d3ccfe7ebcd46f17e5460a8811c7dd5e67e898a82e06b8baa2431df35b09",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\sample_rows.npy": "f3cda634570a09e56cffdc7f398a69b6f4b9ddc6e31adee1bd45864206d6034e",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\nodes.csv": "7f073f6c265c7bea9205d2efcfe2c6613b922d383fc8f5de538d531c11769d5c",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\cells.csv": "429111e4a263fabc8aec0f4ee4892e3e99f7f34dc6edc57aa98c7595e61d0bb3",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\ids.csv": "585c22b65d0ee3dd9cb20438f5b828f9857c5ab63a57d99cd0dc344ca6636417",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\shedding.csv": "bad1647514a2e0e725856431abf5b5d10334964a7e4bf26cd8d005ecc71ad2d3",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\sample_rows.npy": "0eb4e87df2b237df65cfe619e03b235757edc544271bcf73e826104df31b7d0a",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\nodes.csv": "67ea26a213e928af07af563d893f94f57e82bb8a043fc29efb31a79146c17328",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\cells.csv": "817be04583da0f6cd2c942d2c6579fb3aadb7a04162145c112965d31bc2299cf",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\ids.csv": "86bd6a9e83c6366b43977690f61f7f2608cd7cd6b5dd36521435fa3ca57f23f2",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\shedding.csv": "502ce8ef303c6e45355bac89c429179b3824eba7dcfd4e867643be03f60cf9f9",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\sample_rows.npy": "bbebd55895c7689d89c75ef0cd0f8b54022a7966ad313ffda6f696c3c7fe5406"
+    },
+    "formula": "Gamma=Vc sin(pi xi)^2 sin(pi eta)^2; xi=(x-|y|)/c, eta=2|y|/b. Constant control Gamma=Vc.",
+    "note": "Known derivative, not an exact solved aerodynamic velocity. No transfer between meshes."
+  },
+  "note": "Prescribed strengths are not a solved wing flow. Exact refers only to the tangent derivative of the prescribed potential, not to induced velocity. Fixed chord resolution and original containing-panel sampling remain. No pressure convergence or production correction is asserted."
+}

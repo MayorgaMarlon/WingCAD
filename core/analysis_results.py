@@ -7,6 +7,7 @@ def result_tables(data):
         return [(label, data[key], unit) for key, label, unit in specification if key in data]
 
     conditions = rows([
+        ('execution_route', 'Execution route', ''),
         ('speed_mps', 'Speed', 'm/s'), ('aoa_deg', 'Angle of attack', 'deg'),
         ('density_kg_m3', 'Air density', 'kg/m³'), ('sref_m2', 'Reference area', 'm²'),
         ('bref_m', 'Reference span', 'm'), ('panels', 'Surface panels', ''),
@@ -14,7 +15,9 @@ def result_tables(data):
         ('pressure_reconstruction', 'Pressure method', ''),
     ])
     results = rows([
-        ('CL', 'Lift coefficient CL', ''), ('CD_inviscid', 'Inviscid drag coefficient CD', ''),
+        ('CD_trefftz', 'Induced drag CD (Trefftz, rigid wake)', ''),
+        ('CL_wake', 'Lift coefficient (wake)', ''),
+        ('CL', 'Lift coefficient CL (pressure)', ''), ('CD_inviscid', 'Inviscid drag CD (pressure)', ''),
         ('Cm', 'Moment coefficient Cm', ''), ('Cp_min', 'Minimum Cp', ''),
         ('Cp_max', 'Maximum Cp', ''), ('solve_seconds', 'Linear solve time', 's'),
         ('normal_velocity_residual_mps', 'Maximum normal velocity residual', 'm/s'),

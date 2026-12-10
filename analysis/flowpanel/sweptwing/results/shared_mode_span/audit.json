@@ -1,0 +1,88 @@
+{
+  "pairs": [
+    {
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "shared_velocity_change_RMS_mps": 0.8302315426814056,
+      "difference_velocity_change_RMS_mps": 0.18086494375101486,
+      "shared_Cp_contribution_RMS": 0.032547987701006746,
+      "difference_Cp_contribution_RMS": 0.00805690222224463,
+      "total_raw_Cp_change_RMS": 0.033477998957412984,
+      "saved_Cp_change_RMS": 0.03347799895741099,
+      "contribution_correlation": -0.014679639313254604
+    },
+    {
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "shared_velocity_change_RMS_mps": 0.8243185628235967,
+      "difference_velocity_change_RMS_mps": 0.1876571339487266,
+      "shared_Cp_contribution_RMS": 0.02760147847809318,
+      "difference_Cp_contribution_RMS": 0.007463777154446907,
+      "total_raw_Cp_change_RMS": 0.027151276293703244,
+      "saved_Cp_change_RMS": 0.02715127629370133,
+      "contribution_correlation": -0.20761227030642979
+    }
+  ],
+  "inputs": [
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\audit.toml",
+      "sha256": "2726e0f5e9c612f58c368d92d2f6e45bd2bd7e92b6f5a14ceb5027ffc3b5baf0"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\provenance.json",
+      "sha256": "7e5c289cae8cf100dc232e01e46d1a9833fe3a33c522a9ef0feeaef9c13a96d0"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\sample_rows.npy",
+      "sha256": "f3cda634570a09e56cffdc7f398a69b6f4b9ddc6e31adee1bd45864206d6034e"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\shared_total_velocity.csv",
+      "sha256": "c180933d6fbf796de019cce70dfbd4d3ee6687098f4689c16c91ec7ad7205328"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\difference_total_velocity.csv",
+      "sha256": "fee42a997eb06c64dd3068f70cc84034fa76b7e2f138f405012f345097139669"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\audit.toml",
+      "sha256": "f76559d09f641c9f5bd42e3ea959a530978bd3c071c48bd48cee3721c899870c"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\provenance.json",
+      "sha256": "d491989ea911c820a078c335a3d4f03ef51463e50125a867b7a4f29720e760d8"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\sample_rows.npy",
+      "sha256": "0eb4e87df2b237df65cfe619e03b235757edc544271bcf73e826104df31b7d0a"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\shared_total_velocity.csv",
+      "sha256": "49f900e0e421235eb5f67dc6db0697d3bde788692ff1d85d02e8112a02ade3f3"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\difference_total_velocity.csv",
+      "sha256": "4ccc8e502d550d4311f8106770ebbc1aee28806a0a51c85378f7238204c6c2e1"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\audit.toml",
+      "sha256": "7a84d92973e22bfd1f40c3788d80e8ea884387a373e22ac4eda9d7130620f6df"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\provenance.json",
+      "sha256": "a1a033143022ad5e4654bcf5be6401fa9847f9b5099da78fec56dae96f8d6bf3"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\sample_rows.npy",
+      "sha256": "bbebd55895c7689d89c75ef0cd0f8b54022a7966ad313ffda6f696c3c7fe5406"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\shared_total_velocity.csv",
+      "sha256": "df9a3901e521e379ecf8f51ca09e41b1fa2013e530801e966e0b00cd1d300009"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\difference_total_velocity.csv",
+      "sha256": "4328b9c658211438a93d18912d328a7e38f85df6b07861480333bb9d0e2fdaf1"
+    }
+  ]
+}

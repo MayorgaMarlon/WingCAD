@@ -1,0 +1,191 @@
+[
+  {
+    "level": "coarse",
+    "identical_contour": true,
+    "identical_physical_settings": true,
+    "baseline_min_span_mm": 9.56429807730355,
+    "uniform_min_span_mm": 77.78749999999991,
+    "baseline_quality": {
+      "panels": 3072,
+      "unmatched_reflected_triangles": 0,
+      "all": {
+        "count": 3072,
+        "aspect_max": 124.80540842932776,
+        "aspect_p95": 64.21413626653762,
+        "quality_min": 0.013987012880216525
+      },
+      "leading_edge": {
+        "count": 640,
+        "aspect_max": 90.29974312358941,
+        "aspect_p95": 72.60087604269013,
+        "quality_min": 0.01920974288798989
+      },
+      "trailing_edge": {
+        "count": 512,
+        "aspect_max": 124.80540842932776,
+        "aspect_p95": 115.92746583153406,
+        "quality_min": 0.013987012880216525
+      },
+      "tip": {
+        "count": 576,
+        "aspect_max": 33.45750179332391,
+        "aspect_p95": 17.05320547973104,
+        "quality_min": 0.053247779253789894
+      }
+    },
+    "uniform_quality": {
+      "panels": 3072,
+      "unmatched_reflected_triangles": 0,
+      "all": {
+        "count": 3072,
+        "aspect_max": 66.49033653257254,
+        "aspect_p95": 48.107372786585664,
+        "quality_min": 0.02643076842667278
+      },
+      "leading_edge": {
+        "count": 640,
+        "aspect_max": 48.1073727865859,
+        "aspect_p95": 48.107372786585664,
+        "quality_min": 0.03609734570044563
+      },
+      "trailing_edge": {
+        "count": 512,
+        "aspect_max": 66.49033653257254,
+        "aspect_p95": 66.49033653256541,
+        "quality_min": 0.02643076842667278
+      },
+      "tip": {
+        "count": 192,
+        "aspect_max": 66.4903365325664,
+        "aspect_p95": 48.10737278658535,
+        "quality_min": 0.026430768426675254
+      }
+    }
+  },
+  {
+    "level": "medium",
+    "identical_contour": true,
+    "identical_physical_settings": true,
+    "baseline_min_span_mm": 5.717156365360779,
+    "uniform_min_span_mm": 51.85833333333312,
+    "baseline_quality": {
+      "panels": 6912,
+      "unmatched_reflected_triangles": 0,
+      "all": {
+        "count": 6912,
+        "aspect_max": 132.47706019135876,
+        "aspect_p95": 67.47705433448348,
+        "quality_min": 0.013171131835495526
+      },
+      "leading_edge": {
+        "count": 1344,
+        "aspect_max": 94.9173626661605,
+        "aspect_p95": 77.66766372481717,
+        "quality_min": 0.018264070316861135
+      },
+      "trailing_edge": {
+        "count": 1248,
+        "aspect_max": 132.47706019135876,
+        "aspect_p95": 108.40149216870034,
+        "quality_min": 0.013171131835495526
+      },
+      "tip": {
+        "count": 1152,
+        "aspect_max": 31.80409695722811,
+        "aspect_p95": 14.46644933683548,
+        "quality_min": 0.05609365060872585
+      }
+    },
+    "uniform_quality": {
+      "panels": 6912,
+      "unmatched_reflected_triangles": 0,
+      "all": {
+        "count": 6912,
+        "aspect_max": 70.10279464970998,
+        "aspect_p95": 55.632262320698096,
+        "quality_min": 0.02505042252239394
+      },
+      "leading_edge": {
+        "count": 1344,
+        "aspect_max": 50.22735539319384,
+        "aspect_p95": 50.22735539319352,
+        "quality_min": 0.03453518040235369
+      },
+      "trailing_edge": {
+        "count": 1248,
+        "aspect_max": 70.10279464970998,
+        "aspect_p95": 70.10279464969945,
+        "quality_min": 0.02505042252239394
+      },
+      "tip": {
+        "count": 288,
+        "aspect_max": 70.10279464969967,
+        "aspect_p95": 55.632262320701486,
+        "quality_min": 0.02505042252239768
+      }
+    }
+  },
+  {
+    "level": "fine",
+    "identical_contour": true,
+    "identical_physical_settings": true,
+    "baseline_min_span_mm": 3.614951312262747,
+    "uniform_min_span_mm": 34.57222222222208,
+    "baseline_quality": {
+      "panels": 15552,
+      "unmatched_reflected_triangles": 0,
+      "all": {
+        "count": 15552,
+        "aspect_max": 136.17174891019397,
+        "aspect_p95": 65.33921170095357,
+        "quality_min": 0.012811227135834222
+      },
+      "leading_edge": {
+        "count": 3024,
+        "aspect_max": 97.16092609535697,
+        "aspect_p95": 77.6884339170547,
+        "quality_min": 0.017836008108521914
+      },
+      "trailing_edge": {
+        "count": 2736,
+        "aspect_max": 136.17174891019397,
+        "aspect_p95": 111.47864118209608,
+        "quality_min": 0.012811227135834222
+      },
+      "tip": {
+        "count": 2808,
+        "aspect_max": 44.55100891899868,
+        "aspect_p95": 16.930674662068864,
+        "quality_min": 0.0397195582970688
+      }
+    },
+    "uniform_quality": {
+      "panels": 15552,
+      "unmatched_reflected_triangles": 0,
+      "all": {
+        "count": 15552,
+        "aspect_max": 71.84184919936328,
+        "aspect_p95": 53.00746923603513,
+        "quality_min": 0.024436043299700137
+      },
+      "leading_edge": {
+        "count": 3024,
+        "aspect_max": 51.260416763943745,
+        "aspect_p95": 51.26041676393157,
+        "quality_min": 0.03381688471478854
+      },
+      "trailing_edge": {
+        "count": 2736,
+        "aspect_max": 71.84184919936328,
+        "aspect_p95": 71.84184919933143,
+        "quality_min": 0.024436043299700137
+      },
+      "tip": {
+        "count": 864,
+        "aspect_max": 71.8418491993471,
+        "aspect_p95": 53.00746923603078,
+        "quality_min": 0.024436043299705723
+      }
+    }
+  }
+]

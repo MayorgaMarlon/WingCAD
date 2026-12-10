@@ -1,0 +1,71 @@
+"""Capture the saved Weber result using WingCAD's actual pressure viewer."""
+from pathlib import Path
+import sys
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from PySide6.QtWidgets import QApplication
+from gui.analysis_view import AnalysisView
+app = QApplication([])
+view = AnalysisView()
+view.resize(1000, 520)
+view.show()
+app.processEvents()
+path = ROOT/'exports/flowpanel/gui_weber_validation/coarse/runs/fd358acda60c4b1799e9f3f8248b3843/results/wing_C.vtk'
+view.load(path, True)
+view.details.hide()
+app.processEvents()
+camera = view.renderer.GetActiveCamera()
+b = view.actor.GetBounds()
+c = [(b[i]+b[i+1])/2 for i in (0,2,4)]
+length = max(b[i+1]-b[i] for i in (0,2,4))
+camera.SetFocalPoint(*c)
+camera.SetPosition(c[0]-1.3*length,c[1]-.55*length,c[2]+1.25*length)
+camera.SetViewUp(0,0,1)
+camera.ParallelProjectionOn()
+# Reserve a separate strip for the legend so the aircraft is centered in
+# its own viewport and cannot overlap the color scale.
+scale = view.renderer.GetActors2D().GetItemAsObject(0)
+view.renderer.RemoveActor2D(scale)
+view.renderer.SetViewport(0,0,.83,1)
+legend = view.vtk.vtkRenderer()
+legend.SetBackground(1,1,1)
+legend.SetViewport(.83,0,1,1)
+view.widget.GetRenderWindow().AddRenderer(legend)
+scale.SetPosition(.12,.17)
+scale.SetWidth(.65)
+scale.SetHeight(.66)
+scale.SetTitleRatio(.12)
+scale.SetTitle('')
+title = view.vtk.vtkTextActor()
+title.SetInput('Cp')
+title.GetPositionCoordinate().SetCoordinateSystemToNormalizedViewport()
+title.SetPosition(.18,.87)
+title.GetTextProperty().SetColor(.12,.16,.2)
+title.GetTextProperty().SetFontFamilyToTimes()
+title.GetTextProperty().SetFontSize(16)
+legend.AddViewProp(title)
+scale.GetTitleTextProperty().SetFontFamilyToTimes()
+scale.GetLabelTextProperty().SetFontFamilyToTimes()
+scale.GetTitleTextProperty().SetFontSize(16)
+scale.GetLabelTextProperty().SetFontSize(11)
+scale.GetTitleTextProperty().ItalicOff()
+scale.GetLabelTextProperty().ItalicOff()
+legend.AddActor2D(scale)
+view.fit()
+camera.Zoom(1.22)
+# Center the projected geometry rather than only its 3D bounding box.
+import numpy as np
+from vtkmodules.util.numpy_support import vtk_to_numpy
+points = vtk_to_numpy(view.mapper.GetInput().GetPoints().GetData())
+direction = np.array(camera.GetDirectionOfProjection())
+right = np.cross(direction, camera.GetViewUp()); right /= np.linalg.norm(right)
+up = np.cross(right, direction)
+delta = points - np.array(camera.GetFocalPoint())
+shift = sum((.5*((delta@axis).min()+(delta@axis).max())*axis for axis in (right,up)), np.zeros(3))
+camera.SetFocalPoint(*(np.array(camera.GetFocalPoint())+shift))
+camera.SetPosition(*(np.array(camera.GetPosition())+shift))
+app.processEvents()
+view.save_image(ROOT/'reports/illustrated_guide/04_weber_cp.png')
+print('Saved Weber Cp view:', view.full_range)
+view.finalize()
+view.close()

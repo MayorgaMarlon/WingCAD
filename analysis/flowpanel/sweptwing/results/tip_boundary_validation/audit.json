@@ -1,0 +1,190 @@
+{
+  "method": "Experimental quadratic reconstruction only on triangles touching open edges; linear interior unchanged",
+  "criteria": {
+    "CL_relative_percent": 1.0,
+    "CD_relative_percent": 5.0,
+    "Cp_rms": 0.02,
+    "Cp_p95": 0.05,
+    "pressure_domain": "0.01 <= x/c <= 0.99; 0.05 <= abs(2y/b) <= 0.95",
+    "required_successive_passing_pairs": 2,
+    "convergence_type": "engineering mesh sensitivity, not a continuum error bound"
+  },
+  "cases": {
+    "coarse": {
+      "panels": 6144,
+      "CL": 0.2618145142778377,
+      "CD": 0.005021963991382173,
+      "Cp_min": -112.63668829686398,
+      "baseline_CL": 0.26060908479193273,
+      "baseline_CD": 0.004596434667342692,
+      "baseline_Cp_min": -1.0128576320186307,
+      "CD_outer_5_percent": 0.0003094324917955046,
+      "max_condition": 1737.5227453845548,
+      "boundary_cells": 192,
+      "source": "exports\\flowpanel\\weber\\chord_resolved\\coarse\\results\\wing_C.vtk",
+      "sha256": "72d2e9b1b633e407316048ccb159a70e8afb91f686d72f26ab7d3b520ec9d1a5"
+    },
+    "medium": {
+      "panels": 13824,
+      "CL": 0.2638793504758188,
+      "CD": 0.005050491299434745,
+      "Cp_min": -87.35105807862931,
+      "baseline_CL": 0.26283213808479433,
+      "baseline_CD": 0.004770987870034969,
+      "baseline_Cp_min": -1.724839016358453,
+      "CD_outer_5_percent": -0.0002167690491877071,
+      "max_condition": 1292.8561786779107,
+      "boundary_cells": 288,
+      "source": "exports\\flowpanel\\weber\\chord_resolved\\medium\\results\\wing_C.vtk",
+      "sha256": "69cf0c4e93e38484979668692406b0abde6ef4b8403286392fd55a0a49734cec"
+    },
+    "fine": {
+      "panels": 31104,
+      "CL": 0.26639403259499544,
+      "CD": 0.005275676336669626,
+      "Cp_min": -62.29590976705473,
+      "baseline_CL": 0.2654763691118606,
+      "baseline_CD": 0.005038759449939122,
+      "baseline_Cp_min": -2.840924994624389,
+      "CD_outer_5_percent": -0.000716116057817022,
+      "max_condition": 1097.0353467643909,
+      "boundary_cells": 432,
+      "source": "exports\\flowpanel\\weber\\chord_resolved\\fine\\results\\wing_C.vtk",
+      "sha256": "cb22ae9fce9b0aab6a6eef0c0dd13d33310bae433123bdfaeac742a17f0fcad7"
+    },
+    "c36_s36": {
+      "panels": 10368,
+      "CL": 0.2592590185434643,
+      "CD": 0.003930594219888993,
+      "Cp_min": -10.079100832918261,
+      "baseline_CL": 0.25887313424984687,
+      "baseline_CD": 0.0040441398169161254,
+      "baseline_Cp_min": -4.831777655271185,
+      "CD_outer_5_percent": -0.001515305824911387,
+      "max_condition": 134.38991131543614,
+      "boundary_cells": 144,
+      "source": "exports\\flowpanel\\weber\\directional_bounded\\c36_s36\\results\\wing_C.vtk",
+      "sha256": "bff442477cbb35f064adce03ecd971984abb82cf463b81f8395177f17600dd41"
+    },
+    "c36_s54": {
+      "panels": 15552,
+      "CL": 0.2573406289253697,
+      "CD": 0.0026289532661973834,
+      "Cp_min": -16.066767342031106,
+      "baseline_CL": 0.2571999829709159,
+      "baseline_CD": 0.002877021275742313,
+      "baseline_Cp_min": -8.762702312030381,
+      "CD_outer_5_percent": -0.0021034581451908575,
+      "max_condition": 335.4191038909714,
+      "boundary_cells": 144,
+      "source": "exports\\flowpanel\\weber\\stability_cross\\c36_s54\\results\\wing_C.vtk",
+      "sha256": "99a1f528fef61fa1d7374547f18faa3447f0c4f36c0490e26fb8cf465db4bbb9"
+    },
+    "c54_s36": {
+      "panels": 15552,
+      "CL": 0.26315382821782035,
+      "CD": 0.004658061298791092,
+      "Cp_min": -18.114217016457275,
+      "baseline_CL": 0.26247004192515716,
+      "baseline_CD": 0.004611693439440658,
+      "baseline_Cp_min": -4.407586072606183,
+      "CD_outer_5_percent": -0.0012931011337805561,
+      "max_condition": 290.8913255445134,
+      "boundary_cells": 216,
+      "source": "exports\\flowpanel\\weber\\directional_bounded\\c54_s36\\results\\wing_C.vtk",
+      "sha256": "c8634c97d4e6e387973f8fa223c20a9d35fecccb7e76448a17d4ea13f7eeb6bc"
+    },
+    "c54_s54": {
+      "panels": 23328,
+      "CL": 0.26279936181710495,
+      "CD": 0.004031969972380957,
+      "Cp_min": -14.691814142473014,
+      "baseline_CL": 0.26245267241181747,
+      "baseline_CD": 0.0041752235625341074,
+      "baseline_Cp_min": -8.353085466085394,
+      "CD_outer_5_percent": -0.002071934754489769,
+      "max_condition": 161.3778466346628,
+      "boundary_cells": 216,
+      "source": "exports\\flowpanel\\weber\\stability_cross\\c54_s54\\results\\wing_C.vtk",
+      "sha256": "4d5deb3b9208abdbd4e54361d68e6c5edc5941982d923cdc7a064bebecf273ce"
+    },
+    "c72_s36": {
+      "panels": 20736,
+      "CL": 0.2649607499829434,
+      "CD": 0.004992203246321788,
+      "Cp_min": -29.620755996391487,
+      "baseline_CL": 0.26409161038032963,
+      "baseline_CD": 0.004836378578261547,
+      "baseline_Cp_min": -3.8285558598476275,
+      "CD_outer_5_percent": -0.0010469819614542253,
+      "max_condition": 505.2191550321406,
+      "boundary_cells": 288,
+      "source": "exports\\flowpanel\\weber\\stability_cross\\c72_s36\\results\\wing_C.vtk",
+      "sha256": "4ca753ba406b05ec6851fbc13a08b499f7779ad490706d6dcd54295e3c866454"
+    },
+    "c72_s54": {
+      "panels": 31104,
+      "CL": 0.2655728433089664,
+      "CD": 0.004743241551799575,
+      "Cp_min": -12.37370801877617,
+      "baseline_CL": 0.2650256216904464,
+      "baseline_CD": 0.004757414251164808,
+      "baseline_Cp_min": -7.537777258164413,
+      "CD_outer_5_percent": -0.0018653380089099596,
+      "max_condition": 224.9236170834546,
+      "boundary_cells": 288,
+      "source": "exports\\flowpanel\\weber\\stability_cross\\c72_s54\\results\\wing_C.vtk",
+      "sha256": "6f2a2c6b798299ac1a48e8608a8c7ecface4689f86edda18b2d6b4c0706cc598"
+    }
+  },
+  "pairs": [
+    {
+      "old": "coarse",
+      "new": "medium",
+      "CL_relative_percent": 0.7886637620823089,
+      "CD_relative_percent": 0.5680508283517183,
+      "Cp_rms": 0.02040308541400479,
+      "Cp_p95": 0.04033612718935395,
+      "passed": false
+    },
+    {
+      "old": "medium",
+      "new": "fine",
+      "CL_relative_percent": 0.9529666169945772,
+      "CD_relative_percent": 4.458675876940599,
+      "Cp_rms": 0.017637919775794087,
+      "Cp_p95": 0.03671338840780281,
+      "passed": true
+    },
+    {
+      "old": "c36_s36",
+      "new": "c36_s54",
+      "CL_relative_percent": 0.739950968291192,
+      "CD_relative_percent": 33.11562783828575,
+      "Cp_rms": 0.021622850466666375,
+      "Cp_p95": 0.04343087074573182,
+      "passed": false
+    },
+    {
+      "old": "c54_s36",
+      "new": "c54_s54",
+      "CL_relative_percent": 0.13469931374967548,
+      "CD_relative_percent": 13.441028064027948,
+      "Cp_rms": 0.01996718336675362,
+      "Cp_p95": 0.04153966559737626,
+      "passed": false
+    },
+    {
+      "old": "c72_s36",
+      "new": "c72_s54",
+      "CL_relative_percent": 0.2310128296596492,
+      "CD_relative_percent": 4.987010388762636,
+      "Cp_rms": 0.020404015763838716,
+      "Cp_p95": 0.04214969109655441,
+      "passed": false
+    }
+  ],
+  "simultaneous_passed": false,
+  "all_held_out_pairs_passed": false,
+  "production_solver_changed": false
+}

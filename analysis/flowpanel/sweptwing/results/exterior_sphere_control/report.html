@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8">
+<style>body{font:18px system-ui;max-width:1100px;margin:35px auto}img{max-width:100%}</style>
+<h1>Analytic exterior sphere validation</h1><img src="errors.png">
+<p>Unit sphere, unit freestream, 256 identical physical targets at each distance on every mesh.
+The exact induced velocity is (e_x - 3 rhat_x rhat)/(2 r^3).
+No surface gradient is added outside. Four solved meshes: 80, 320, 1280, 5120 triangles.</p>
+<p>At d/R=0.1, RMS error decreases 0.20443 → 0.07915 → 0.01260 → 0.00358.
+At d/R=0.001 it increases 1.11859 → 1.44971 → 1.64370 → 1.83834.
+Thus very near-panel evaluation can worsen over this mesh range even for a known smooth
+geometry whose exterior field converges farther away. The near-field wing diagnostic alone
+does not prove a defective kernel or establish a correct surface-pressure fix.
+Mesh refinement at fixed distance and approach to a fixed discrete surface are distinct tests.</p>
+<p>This validates the exterior evaluation path at resolved distances, not wing pressure,
+open tips, the wake, or overall wing convergence.</p>

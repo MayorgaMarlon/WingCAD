@@ -1,0 +1,47 @@
+[
+  {
+    "example": "01_complete_aircraft.wingcad",
+    "triangles": 6541,
+    "ordered_triangles": 6301
+  },
+  {
+    "example": "02_manta_uav.wingcad",
+    "triangles": 2999,
+    "ordered_triangles": 2856
+  },
+  {
+    "example": "03_sierra_glider.wingcad",
+    "triangles": 6616,
+    "ordered_triangles": 6312
+  },
+  {
+    "example": "04_kestrel_twin_boom.wingcad",
+    "triangles": 9069,
+    "ordered_triangles": 8568
+  },
+  {
+    "example": "05_orbit_box_wing.wingcad",
+    "triangles": 11480,
+    "ordered_triangles": 10920
+  },
+  {
+    "example": "06_atlas_cargo.wingcad",
+    "triangles": 6671,
+    "ordered_triangles": 6312
+  },
+  {
+    "example": "07_aurora_airliner.wingcad",
+    "triangles": 12099,
+    "ordered_triangles": 10920
+  },
+  {
+    "example": "08_weber_swept_wing.wingcad",
+    "triangles": 2384,
+    "ordered_triangles": 2304
+  },
+  {
+    "example": "09_weber_matched_reference.wingcad",
+    "triangles": 2364,
+    "ordered_triangles": 2304
+  }
+]

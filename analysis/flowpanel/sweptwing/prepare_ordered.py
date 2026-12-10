@@ -1,4 +1,4 @@
-"""Independent cosine-distributed mesh sampled from WingCAD's actual BRep.
+"""Independent mesh with selectable spacing sampled from WingCAD's actual BRep.
 
 No FLOWPanel geometry, profile interpolation or reference nodes are used.
 Restricted to the constant-chord, untwisted Weber benchmark.
@@ -31,14 +31,17 @@ COUNTS = {'coarse': (16, 12), 'medium': (24, 18), 'fine': (36, 27), 'ultra': (54
           'extended': (60, 45), 'verification': (66, 50)}
 
 
-def cad_contour(shape, count, spacing='cosine', metric='chord'):
+def cad_contour(shape, count, spacing='cosine', metric='chord', fractions=None):
     y = 622.3
     section = BRepAlgoAPI_Section(shape, gp_Pln(gp_Pnt(0, y, 0), gp_Dir(0, 1, 0)))
     section.Build()
     assert section.IsDone()
     explorer = TopExp_Explorer(section.Shape(), TopAbs_EDGE)
     sides = {}
-    x = 497.84*stations(count,spacing)
+    fractions=stations(count,spacing) if fractions is None else np.asarray(fractions,dtype=float)
+    assert len(fractions)==count+1 and fractions[0]==0 and fractions[-1]==1
+    assert np.all(np.diff(fractions)>0)
+    x = 497.84*fractions
     while explorer.More():
         curve = BRepAdaptor_Curve(TopoDS.Edge_s(explorer.Current()))
         lo, hi = curve.FirstParameter(), curve.LastParameter()
@@ -76,6 +79,8 @@ def main():
     parser.add_argument('--resolutions', nargs='+', help='Independent named resolutions NAME:CHORD_PER_SIDE:HALF_SPAN')
     parser.add_argument('--triangulation', choices=('structured','mirrored_shortest'), default='structured')
     parser.add_argument('--spacing', choices=('cosine','bounded'), default='cosine')
+    parser.add_argument('--span-spacing', choices=('cosine','bounded','uniform'), default=None,
+                        help='Override span spacing only; default inherits --spacing')
     parser.add_argument('--contour-metric',choices=('chord','arc'),default='chord',help='Place profile nodes by x/c or by actual CAD curve length')
     parser.add_argument('--closed-tips',action='store_true',help='Separate diagnostic: include the CAD tip faces, unlike the open-tip tutorial')
     args = parser.parse_args(); output = args.output.resolve()
@@ -121,7 +126,7 @@ def main():
     for level,(nc,ns) in counts.items():
         folder = output/level; folder.mkdir()
         contour = cad_contour(shape, nc,args.spacing,args.contour_metric)
-        span = 1244.6*(1-stations(ns,args.spacing))
+        span = 1244.6*(1-stations(ns,args.span_spacing or args.spacing))
         maxdist = 0.
         halves = []
         for side, sign in (('L', -1), ('R', 1)):
@@ -151,7 +156,8 @@ def main():
                       speed_mps=30., aoa_deg=4.2, density_kg_m3=1.225, bref_m=2.4892,
                       sref_m2=2.4892*.49784, reference_nodes_used=False, connected_root=args.connected,
                       pressure_reconstruction=args.pressure_mode,triangulation=args.triangulation,
-                      spacing=args.spacing,closed_tips=args.closed_tips,contour_metric=args.contour_metric)
+                      spacing=args.spacing,span_spacing=args.span_spacing or args.spacing,
+                      closed_tips=args.closed_tips,contour_metric=args.contour_metric)
         (folder/'case.toml').write_text(''.join(f'{k} = {json.dumps(v)}\n' for k,v in config.items()))
         print(level, config['panels'], maxdist, flush=True)
 

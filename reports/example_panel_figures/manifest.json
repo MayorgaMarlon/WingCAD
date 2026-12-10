@@ -1,0 +1,44 @@
+[
+  {
+    "project": "examples\\01_complete_aircraft.wingcad",
+    "title": "Conventional aircraft",
+    "triangles": 35042,
+    "sha256": "ce09003f4342e62130887448e0f83bd9870609f93dd16c0d591397d3eb6fae14"
+  },
+  {
+    "project": "examples\\02_manta_uav.wingcad",
+    "title": "Manta UAV",
+    "triangles": 13695,
+    "sha256": "d8d4a8206f0589360563a61cfb71c8c4cb667650b4c422ad09075fa9df694afb"
+  },
+  {
+    "project": "examples\\03_sierra_glider.wingcad",
+    "title": "Sierra glider",
+    "triangles": 30977,
+    "sha256": "3cd74d7f66e34f5211fd4e82c782d5d6779e3f13ab809ca69682b1dedcbdb870"
+  },
+  {
+    "project": "examples\\04_kestrel_twin_boom.wingcad",
+    "title": "Kestrel twin-boom UAV",
+    "triangles": 24325,
+    "sha256": "0b2781876dd1049421203532babe33f8f8ac13e130e2fba50690996cf80dfade"
+  },
+  {
+    "project": "examples\\05_orbit_box_wing.wingcad",
+    "title": "Orbit box-wing",
+    "triangles": 30059,
+    "sha256": "7f504de6d3ab6dc4103f44c41328cf56b9f90eb6fce2885c522cd6262a9b01c6"
+  },
+  {
+    "project": "examples\\06_atlas_cargo.wingcad",
+    "title": "Atlas cargo aircraft",
+    "triangles": 80747,
+    "sha256": "9e87f9f86f6de3b6b020b538d1c096e3b7915a93c4f9e19713fc1bc60edf9b32"
+  },
+  {
+    "project": "examples\\07_aurora_airliner.wingcad",
+    "title": "Aurora airliner",
+    "triangles": 140807,
+    "sha256": "721c56b954ae8c2cd708dd099a924be2d7197b13778c4c7f7ec90652e0e7ef44"
+  }
+]

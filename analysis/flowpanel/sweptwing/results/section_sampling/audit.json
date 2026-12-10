@@ -1,0 +1,30 @@
+[
+  {
+    "field": "Chord-linear field",
+    "eta": 0.041,
+    "RMS": 0.0021467123088301314,
+    "maximum_error": 0.004275052322416317,
+    "direction_reversals": 0
+  },
+  {
+    "field": "Span-linear field",
+    "eta": 0.041,
+    "RMS": 0.005469041999652597,
+    "maximum_error": 0.006802388704629833,
+    "direction_reversals": 94
+  },
+  {
+    "field": "Chord-linear field",
+    "eta": 0.163,
+    "RMS": 0.003876753871641929,
+    "maximum_error": 0.008554960301659642,
+    "direction_reversals": 0
+  },
+  {
+    "field": "Span-linear field",
+    "eta": 0.163,
+    "RMS": 0.023051921935193502,
+    "maximum_error": 0.03177163084798407,
+    "direction_reversals": 94
+  }
+]

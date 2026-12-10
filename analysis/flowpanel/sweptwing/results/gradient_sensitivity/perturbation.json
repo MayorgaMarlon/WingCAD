@@ -1,0 +1,39 @@
+{
+  "case": "exports\\flowpanel\\weber\\chord_resolved\\coarse",
+  "input_sha256": "72d2e9b1b633e407316048ccb159a70e8afb91f686d72f26ab7d3b520ec9d1a5",
+  "seed": 20261012,
+  "potential_noise_rms_over_speed_chord": 1e-06,
+  "note": "Numerical perturbation of saved potential; not mesh convergence or a physical uncertainty estimate.",
+  "results": [
+    {
+      "method": "baseline",
+      "max_retained_condition": 103.60630179230095,
+      "rms_delta_velocity_over_speed": 8.194687086012673e-05,
+      "max_delta_velocity_over_speed": 0.0012398878699121554
+    },
+    {
+      "method": "ambient",
+      "max_retained_condition": 1871096.0092480518,
+      "rms_delta_velocity_over_speed": 0.00015046118673718738,
+      "max_delta_velocity_over_speed": 0.0026244155604660483
+    },
+    {
+      "method": "conditioned_10",
+      "max_retained_condition": 9.190728371317935,
+      "rms_delta_velocity_over_speed": 8.192007031838037e-05,
+      "max_delta_velocity_over_speed": 0.001239887748947211
+    },
+    {
+      "method": "conditioned_100",
+      "max_retained_condition": 98.88830711688883,
+      "rms_delta_velocity_over_speed": 8.475808946442535e-05,
+      "max_delta_velocity_over_speed": 0.001239887748947211
+    },
+    {
+      "method": "conditioned_1000",
+      "max_retained_condition": 987.736000560819,
+      "rms_delta_velocity_over_speed": 8.419659377652754e-05,
+      "max_delta_velocity_over_speed": 0.001239887748947211
+    }
+  ]
+}

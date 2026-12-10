@@ -1,0 +1,3243 @@
+expected = "-.5 sign(CPoffset) times facet-tangential gradient of x, y, z"
+note = "Local derivative consistency, not physical open-sheet gauge invariance or an aerodynamic convergence claim."
+
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1536
+case = "cad_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.2782048657527377
+region = "all"
+maximum_error = 21.10273687766041
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 2
+case = "cad_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 15.385061337540185
+region = "changed_corners"
+maximum_error = 21.10273687766041
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1534
+case = "cad_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.2089829036478468
+region = "other"
+maximum_error = 1.6898320709720662
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.2099726568976141
+region = "all"
+maximum_error = 1.9333453569752943
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 2
+case = "cad_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 1.7185864835667883
+region = "changed_corners"
+maximum_error = 1.9333453569752943
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.20898290364784686
+region = "other"
+maximum_error = 1.6898320709721024
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.005502395687968158
+region = "all"
+maximum_error = 0.04308441577674956
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 2
+case = "cad_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 2.7555366465536837e-5
+region = "changed_corners"
+maximum_error = 2.7966169667881696e-5
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.0055027877721377004
+region = "other"
+maximum_error = 0.04308441577674956
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1536
+case = "cad_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.24489392237718605
+region = "all"
+maximum_error = 14.769029835198957
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 2
+case = "cad_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 10.511412871097265
+region = "changed_corners"
+maximum_error = 14.769029835198957
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1534
+case = "cad_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.2103194783172267
+region = "other"
+maximum_error = 1.689781249425194
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.2113067129078412
+region = "all"
+maximum_error = 1.9371565467500407
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 2
+case = "cad_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 1.721974686506358
+region = "changed_corners"
+maximum_error = 1.9371565467500407
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.2103194783172267
+region = "other"
+maximum_error = 1.68978124942523
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.0055023956879681575
+region = "all"
+maximum_error = 0.04308441577674954
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 2
+case = "cad_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 2.7555366464694334e-5
+region = "changed_corners"
+maximum_error = 2.796616966678572e-5
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.0055027877721377
+region = "other"
+maximum_error = 0.04308441577674954
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1536
+case = "cad_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.010437871418246742
+region = "all"
+maximum_error = 0.10386850804336076
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 2
+case = "cad_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0016188981410056856
+region = "changed_corners"
+maximum_error = 0.0017754478437277932
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1534
+case = "cad_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.010438597316577598
+region = "other"
+maximum_error = 0.10386850804336076
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.010437855853851997
+region = "all"
+maximum_error = 0.10386850804336076
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 2
+case = "cad_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0005837308447779663
+region = "changed_corners"
+maximum_error = 0.0007196488280669089
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.010438597316577583
+region = "other"
+maximum_error = 0.10386850804336076
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.009509079661573577
+region = "all"
+maximum_error = 0.03630707285946835
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 2
+case = "cad_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.00025429550632485637
+region = "changed_corners"
+maximum_error = 0.00025808647077578905
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.009509756782411014
+region = "other"
+maximum_error = 0.03630707285946835
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1536
+case = "cad_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.2782048657527377
+region = "all"
+maximum_error = 21.10273687766041
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 2
+case = "cad_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 15.385061337540185
+region = "changed_corners"
+maximum_error = 21.10273687766041
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1534
+case = "cad_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.2089829036478468
+region = "other"
+maximum_error = 1.6898320709720662
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.2099726568976141
+region = "all"
+maximum_error = 1.9333453569752943
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 2
+case = "cad_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 1.7185864835667883
+region = "changed_corners"
+maximum_error = 1.9333453569752943
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.20898290364784686
+region = "other"
+maximum_error = 1.6898320709721024
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.005502395687968158
+region = "all"
+maximum_error = 0.04308441577674956
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 2
+case = "cad_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 2.7555366465536837e-5
+region = "changed_corners"
+maximum_error = 2.7966169667881696e-5
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.0055027877721377004
+region = "other"
+maximum_error = 0.04308441577674956
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1536
+case = "cad_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.24489392237718605
+region = "all"
+maximum_error = 14.769029835198957
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 2
+case = "cad_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 10.511412871097265
+region = "changed_corners"
+maximum_error = 14.769029835198957
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1534
+case = "cad_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.2103194783172267
+region = "other"
+maximum_error = 1.689781249425194
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.2113067129078412
+region = "all"
+maximum_error = 1.9371565467500407
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 2
+case = "cad_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 1.721974686506358
+region = "changed_corners"
+maximum_error = 1.9371565467500407
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.2103194783172267
+region = "other"
+maximum_error = 1.68978124942523
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.0055023956879681575
+region = "all"
+maximum_error = 0.04308441577674954
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 2
+case = "cad_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 2.7555366464694334e-5
+region = "changed_corners"
+maximum_error = 2.796616966678572e-5
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.0055027877721377
+region = "other"
+maximum_error = 0.04308441577674954
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1536
+case = "cad_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.010437871418246742
+region = "all"
+maximum_error = 0.10386850804336076
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 2
+case = "cad_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0016188981410056856
+region = "changed_corners"
+maximum_error = 0.0017754478437277932
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "native"
+cells = 1534
+case = "cad_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.010438597316577598
+region = "other"
+maximum_error = 0.10386850804336076
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.010437855853851997
+region = "all"
+maximum_error = 0.10386850804336076
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 2
+case = "cad_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0005837308447779663
+region = "changed_corners"
+maximum_error = 0.0007196488280669089
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "constant_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.010438597316577583
+region = "other"
+maximum_error = 0.10386850804336076
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1536
+case = "cad_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.009509079661573577
+region = "all"
+maximum_error = 0.03630707285946835
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 2
+case = "cad_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.00025429550632485637
+region = "changed_corners"
+maximum_error = 0.00025808647077578905
+[[cases]]
+constant_response_max = 12.70805229306302
+method = "tangent_consistent"
+cells = 1534
+case = "cad_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.009509756782411014
+region = "other"
+maximum_error = 0.03630707285946835
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7776
+case = "cad_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.21166816379987277
+region = "all"
+maximum_error = 49.76146348647764
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 2
+case = "cad_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 36.54753398851054
+region = "changed_corners"
+maximum_error = 49.76146348647764
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7774
+case = "cad_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.10006133155720646
+region = "other"
+maximum_error = 0.7228500953029968
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7776
+case = "cad_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.10010332405730381
+region = "all"
+maximum_error = 0.7424101392722571
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 2
+case = "cad_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.5768149855857396
+region = "changed_corners"
+maximum_error = 0.7424101392722571
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7774
+case = "cad_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.10006133155720415
+region = "other"
+maximum_error = 0.7228500953029968
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7776
+case = "cad_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.0024329216952645406
+region = "all"
+maximum_error = 0.017167161044922066
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 2
+case = "cad_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 1.569284783547734e-5
+region = "changed_corners"
+maximum_error = 1.590291791827152e-5
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7774
+case = "cad_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.0024329533795798587
+region = "other"
+maximum_error = 0.017167161044922066
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7776
+case = "cad_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.16339900405075988
+region = "all"
+maximum_error = 35.45898829407915
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 2
+case = "cad_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 25.075543366438023
+region = "changed_corners"
+maximum_error = 35.45898829407915
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7774
+case = "cad_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.1015956138397127
+region = "other"
+maximum_error = 0.7228310785334934
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7776
+case = "cad_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.10163731868180259
+region = "all"
+maximum_error = 0.7464431344096274
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 2
+case = "cad_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.5794196178538412
+region = "changed_corners"
+maximum_error = 0.7464431344096274
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7774
+case = "cad_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.1015956138397113
+region = "other"
+maximum_error = 0.7228310785334896
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7776
+case = "cad_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.0024329216952645406
+region = "all"
+maximum_error = 0.017167161044922125
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 2
+case = "cad_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 1.5692847835667746e-5
+region = "changed_corners"
+maximum_error = 1.590291791863438e-5
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7774
+case = "cad_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.0024329533795798583
+region = "other"
+maximum_error = 0.017167161044922125
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7776
+case = "cad_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0049925816036834525
+region = "all"
+maximum_error = 0.07599502362485326
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 2
+case = "cad_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0014940575740354396
+region = "changed_corners"
+maximum_error = 0.001590067668474487
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7774
+case = "cad_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.004992640802625814
+region = "other"
+maximum_error = 0.07599502362485326
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7776
+case = "cad_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0049925764742158926
+region = "all"
+maximum_error = 0.07599502362485326
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 2
+case = "cad_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0005155675487294625
+region = "changed_corners"
+maximum_error = 0.0006037362435215447
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7774
+case = "cad_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.004992640802625792
+region = "other"
+maximum_error = 0.07599502362485326
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7776
+case = "cad_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.004319877633444129
+region = "all"
+maximum_error = 0.014072188952475402
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 2
+case = "cad_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0001443199765668268
+region = "changed_corners"
+maximum_error = 0.00014625189547295283
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7774
+case = "cad_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0043199338314257995
+region = "other"
+maximum_error = 0.014072188952475402
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7776
+case = "cad_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.21166816379987277
+region = "all"
+maximum_error = 49.76146348647764
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 2
+case = "cad_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 36.54753398851054
+region = "changed_corners"
+maximum_error = 49.76146348647764
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7774
+case = "cad_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.10006133155720646
+region = "other"
+maximum_error = 0.7228500953029968
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7776
+case = "cad_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.10010332405730381
+region = "all"
+maximum_error = 0.7424101392722571
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 2
+case = "cad_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.5768149855857396
+region = "changed_corners"
+maximum_error = 0.7424101392722571
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7774
+case = "cad_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.10006133155720415
+region = "other"
+maximum_error = 0.7228500953029968
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7776
+case = "cad_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.0024329216952645406
+region = "all"
+maximum_error = 0.017167161044922066
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 2
+case = "cad_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 1.569284783547734e-5
+region = "changed_corners"
+maximum_error = 1.590291791827152e-5
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7774
+case = "cad_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.0024329533795798587
+region = "other"
+maximum_error = 0.017167161044922066
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7776
+case = "cad_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.16339900405075988
+region = "all"
+maximum_error = 35.45898829407915
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 2
+case = "cad_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 25.075543366438023
+region = "changed_corners"
+maximum_error = 35.45898829407915
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7774
+case = "cad_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.1015956138397127
+region = "other"
+maximum_error = 0.7228310785334934
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7776
+case = "cad_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.10163731868180259
+region = "all"
+maximum_error = 0.7464431344096274
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 2
+case = "cad_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.5794196178538412
+region = "changed_corners"
+maximum_error = 0.7464431344096274
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7774
+case = "cad_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.1015956138397113
+region = "other"
+maximum_error = 0.7228310785334896
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7776
+case = "cad_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.0024329216952645406
+region = "all"
+maximum_error = 0.017167161044922125
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 2
+case = "cad_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 1.5692847835667746e-5
+region = "changed_corners"
+maximum_error = 1.590291791863438e-5
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7774
+case = "cad_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.0024329533795798583
+region = "other"
+maximum_error = 0.017167161044922125
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7776
+case = "cad_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0049925816036834525
+region = "all"
+maximum_error = 0.07599502362485326
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 2
+case = "cad_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0014940575740354396
+region = "changed_corners"
+maximum_error = 0.001590067668474487
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "native"
+cells = 7774
+case = "cad_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.004992640802625814
+region = "other"
+maximum_error = 0.07599502362485326
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7776
+case = "cad_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0049925764742158926
+region = "all"
+maximum_error = 0.07599502362485326
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 2
+case = "cad_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0005155675487294625
+region = "changed_corners"
+maximum_error = 0.0006037362435215447
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "constant_consistent"
+cells = 7774
+case = "cad_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.004992640802625792
+region = "other"
+maximum_error = 0.07599502362485326
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7776
+case = "cad_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.004319877633444129
+region = "all"
+maximum_error = 0.014072188952475402
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 2
+case = "cad_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0001443199765668268
+region = "changed_corners"
+maximum_error = 0.00014625189547295283
+[[cases]]
+constant_response_max = 28.59085847635197
+method = "tangent_consistent"
+cells = 7774
+case = "cad_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0043199338314257995
+region = "other"
+maximum_error = 0.014072188952475402
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3456
+case = "cad_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.23606808652129455
+region = "all"
+maximum_error = 32.730566651900894
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 2
+case = "cad_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 23.98212289689581
+region = "changed_corners"
+maximum_error = 32.730566651900894
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3454
+case = "cad_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.14554981246075813
+region = "other"
+maximum_error = 1.1077620719859325
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3456
+case = "cad_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.14575321449991582
+region = "all"
+maximum_error = 1.203196996882644
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 2
+case = "cad_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 1.0038321476235839
+region = "changed_corners"
+maximum_error = 1.203196996882644
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3454
+case = "cad_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.14554981246075796
+region = "other"
+maximum_error = 1.1077620719857075
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3456
+case = "cad_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.0036496209282760547
+region = "all"
+maximum_error = 0.026974900388696384
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 2
+case = "cad_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 2.0143698417795138e-5
+region = "changed_corners"
+maximum_error = 2.0425444382513956e-5
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3454
+case = "cad_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.00364973053314474
+region = "other"
+maximum_error = 0.026974900388696384
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3456
+case = "cad_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.19445207042103516
+region = "all"
+maximum_error = 23.202864208051995
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 2
+case = "cad_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 16.420672353838953
+region = "changed_corners"
+maximum_error = 23.202864208051995
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3454
+case = "cad_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.1470294441500696
+region = "other"
+maximum_error = 1.1077360973212897
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3456
+case = "cad_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.14723197976261088
+region = "all"
+maximum_error = 1.2070267833412807
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 2
+case = "cad_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 1.0069188871638317
+region = "changed_corners"
+maximum_error = 1.2070267833412807
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3454
+case = "cad_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.14702944415006955
+region = "other"
+maximum_error = 1.1077360973213084
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3456
+case = "cad_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.003649620928276054
+region = "all"
+maximum_error = 0.026974900388696255
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 2
+case = "cad_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 2.014369841647219e-5
+region = "changed_corners"
+maximum_error = 2.0425444379793164e-5
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3454
+case = "cad_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.0036497305331447388
+region = "other"
+maximum_error = 0.026974900388696255
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3456
+case = "cad_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.007169500865540587
+region = "all"
+maximum_error = 0.07588100592634792
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 2
+case = "cad_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0015323613042095426
+region = "changed_corners"
+maximum_error = 0.0016522291227437853
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3454
+case = "cad_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.007169706349384583
+region = "other"
+maximum_error = 0.07588100592634792
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3456
+case = "cad_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.007169492241102781
+region = "all"
+maximum_error = 0.07588100592634792
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 2
+case = "cad_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0005377649295441371
+region = "changed_corners"
+maximum_error = 0.0006453167454233485
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3454
+case = "cad_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0071697063493845765
+region = "other"
+maximum_error = 0.07588100592634792
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3456
+case = "cad_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.006428548065634152
+region = "all"
+maximum_error = 0.02135004753009121
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 2
+case = "cad_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.00018553737044814763
+region = "changed_corners"
+maximum_error = 0.00018813243250301434
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3454
+case = "cad_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.006428740971888055
+region = "other"
+maximum_error = 0.02135004753009121
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3456
+case = "cad_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.23606808652129455
+region = "all"
+maximum_error = 32.730566651900894
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 2
+case = "cad_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 23.98212289689581
+region = "changed_corners"
+maximum_error = 32.730566651900894
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3454
+case = "cad_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.14554981246075813
+region = "other"
+maximum_error = 1.1077620719859325
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3456
+case = "cad_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.14575321449991582
+region = "all"
+maximum_error = 1.203196996882644
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 2
+case = "cad_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 1.0038321476235839
+region = "changed_corners"
+maximum_error = 1.203196996882644
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3454
+case = "cad_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.14554981246075796
+region = "other"
+maximum_error = 1.1077620719857075
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3456
+case = "cad_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.0036496209282760547
+region = "all"
+maximum_error = 0.026974900388696384
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 2
+case = "cad_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 2.0143698417795138e-5
+region = "changed_corners"
+maximum_error = 2.0425444382513956e-5
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3454
+case = "cad_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.00364973053314474
+region = "other"
+maximum_error = 0.026974900388696384
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3456
+case = "cad_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.19445207042103516
+region = "all"
+maximum_error = 23.202864208051995
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 2
+case = "cad_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 16.420672353838953
+region = "changed_corners"
+maximum_error = 23.202864208051995
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3454
+case = "cad_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.1470294441500696
+region = "other"
+maximum_error = 1.1077360973212897
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3456
+case = "cad_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.14723197976261088
+region = "all"
+maximum_error = 1.2070267833412807
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 2
+case = "cad_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 1.0069188871638317
+region = "changed_corners"
+maximum_error = 1.2070267833412807
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3454
+case = "cad_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.14702944415006955
+region = "other"
+maximum_error = 1.1077360973213084
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3456
+case = "cad_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.003649620928276054
+region = "all"
+maximum_error = 0.026974900388696255
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 2
+case = "cad_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 2.014369841647219e-5
+region = "changed_corners"
+maximum_error = 2.0425444379793164e-5
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3454
+case = "cad_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.0036497305331447388
+region = "other"
+maximum_error = 0.026974900388696255
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3456
+case = "cad_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.007169500865540587
+region = "all"
+maximum_error = 0.07588100592634792
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 2
+case = "cad_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0015323613042095426
+region = "changed_corners"
+maximum_error = 0.0016522291227437853
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "native"
+cells = 3454
+case = "cad_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.007169706349384583
+region = "other"
+maximum_error = 0.07588100592634792
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3456
+case = "cad_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.007169492241102781
+region = "all"
+maximum_error = 0.07588100592634792
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 2
+case = "cad_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0005377649295441371
+region = "changed_corners"
+maximum_error = 0.0006453167454233485
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "constant_consistent"
+cells = 3454
+case = "cad_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0071697063493845765
+region = "other"
+maximum_error = 0.07588100592634792
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3456
+case = "cad_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.006428548065634152
+region = "all"
+maximum_error = 0.02135004753009121
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 2
+case = "cad_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.00018553737044814763
+region = "changed_corners"
+maximum_error = 0.00018813243250301434
+[[cases]]
+constant_response_max = 19.0612402191133
+method = "tangent_consistent"
+cells = 3454
+case = "cad_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.006428740971888055
+region = "other"
+maximum_error = 0.02135004753009121
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1440
+case = "official_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.5661277279640201
+region = "all"
+maximum_error = 114.4193103202971
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 2
+case = "official_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 34.65306808335192
+region = "changed_corners"
+maximum_error = 114.4193103202971
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1438
+case = "official_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.3078744521245406
+region = "other"
+maximum_error = 4.811027098295534
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1440
+case = "official_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.31484045170513825
+region = "all"
+maximum_error = 5.047407107442273
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 2
+case = "official_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 4.813620452275534
+region = "changed_corners"
+maximum_error = 5.047407107442273
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1438
+case = "official_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.3078744521245415
+region = "other"
+maximum_error = 4.81102709829551
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1440
+case = "official_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.0058611579168012335
+region = "all"
+maximum_error = 0.06672399894081824
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 2
+case = "official_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 1.0537934046431167e-6
+region = "changed_corners"
+maximum_error = 3.1454243913374436e-6
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1438
+case = "official_coarse"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.005861708881660424
+region = "other"
+maximum_error = 0.06672399894081824
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1440
+case = "official_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.46135603032857514
+region = "all"
+maximum_error = 81.69909877102562
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 2
+case = "official_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 25.056912916604386
+region = "changed_corners"
+maximum_error = 81.69909877102562
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1438
+case = "official_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.30796888188811494
+region = "other"
+maximum_error = 4.8109597532087784
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1440
+case = "official_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.31493909031387135
+region = "all"
+maximum_error = 5.049717804312206
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 2
+case = "official_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 4.8158178442174195
+region = "changed_corners"
+maximum_error = 5.049717804312206
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1438
+case = "official_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.30796888188811533
+region = "other"
+maximum_error = 4.810959753208774
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1440
+case = "official_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.005861157916801229
+region = "all"
+maximum_error = 0.06672399894081918
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 2
+case = "official_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 1.0537934046818172e-6
+region = "changed_corners"
+maximum_error = 3.1454243915015194e-6
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1438
+case = "official_coarse"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.00586170888166042
+region = "other"
+maximum_error = 0.06672399894081918
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1440
+case = "official_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.018080511630420085
+region = "all"
+maximum_error = 0.29819864360242443
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 2
+case = "official_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.003193709220780343
+region = "changed_corners"
+maximum_error = 0.010098642651834269
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1438
+case = "official_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.018082158220521068
+region = "other"
+maximum_error = 0.29819864360242443
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1440
+case = "official_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.018080464417183664
+region = "all"
+maximum_error = 0.29819864360242443
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 2
+case = "official_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.001057120269522458
+region = "changed_corners"
+maximum_error = 0.0033429865575618253
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1438
+case = "official_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.018082158220521078
+region = "other"
+maximum_error = 0.29819864360242443
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1440
+case = "official_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.010114847864749794
+region = "all"
+maximum_error = 0.05614989966532827
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 2
+case = "official_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 9.846267236387547e-6
+region = "changed_corners"
+maximum_error = 2.938467115508578e-5
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1438
+case = "official_coarse"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.010115798687216638
+region = "other"
+maximum_error = 0.05614989966532827
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1440
+case = "official_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.5661277279640201
+region = "all"
+maximum_error = 114.4193103202971
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 2
+case = "official_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 34.65306808335192
+region = "changed_corners"
+maximum_error = 114.4193103202971
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1438
+case = "official_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.3078744521245406
+region = "other"
+maximum_error = 4.811027098295534
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1440
+case = "official_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.31484045170513825
+region = "all"
+maximum_error = 5.047407107442273
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 2
+case = "official_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 4.813620452275534
+region = "changed_corners"
+maximum_error = 5.047407107442273
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1438
+case = "official_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.3078744521245415
+region = "other"
+maximum_error = 4.81102709829551
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1440
+case = "official_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.0058611579168012335
+region = "all"
+maximum_error = 0.06672399894081824
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 2
+case = "official_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 1.0537934046431167e-6
+region = "changed_corners"
+maximum_error = 3.1454243913374436e-6
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1438
+case = "official_coarse"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.005861708881660424
+region = "other"
+maximum_error = 0.06672399894081824
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1440
+case = "official_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.46135603032857514
+region = "all"
+maximum_error = 81.69909877102562
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 2
+case = "official_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 25.056912916604386
+region = "changed_corners"
+maximum_error = 81.69909877102562
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1438
+case = "official_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.30796888188811494
+region = "other"
+maximum_error = 4.8109597532087784
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1440
+case = "official_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.31493909031387135
+region = "all"
+maximum_error = 5.049717804312206
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 2
+case = "official_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 4.8158178442174195
+region = "changed_corners"
+maximum_error = 5.049717804312206
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1438
+case = "official_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.30796888188811533
+region = "other"
+maximum_error = 4.810959753208774
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1440
+case = "official_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.005861157916801229
+region = "all"
+maximum_error = 0.06672399894081918
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 2
+case = "official_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 1.0537934046818172e-6
+region = "changed_corners"
+maximum_error = 3.1454243915015194e-6
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1438
+case = "official_coarse"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.00586170888166042
+region = "other"
+maximum_error = 0.06672399894081918
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1440
+case = "official_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.018080511630420085
+region = "all"
+maximum_error = 0.29819864360242443
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 2
+case = "official_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.003193709220780343
+region = "changed_corners"
+maximum_error = 0.010098642651834269
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "native"
+cells = 1438
+case = "official_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.018082158220521068
+region = "other"
+maximum_error = 0.29819864360242443
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1440
+case = "official_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.018080464417183664
+region = "all"
+maximum_error = 0.29819864360242443
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 2
+case = "official_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.001057120269522458
+region = "changed_corners"
+maximum_error = 0.0033429865575618253
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "constant_consistent"
+cells = 1438
+case = "official_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.018082158220521078
+region = "other"
+maximum_error = 0.29819864360242443
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1440
+case = "official_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.010114847864749794
+region = "all"
+maximum_error = 0.05614989966532827
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 2
+case = "official_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 9.846267236387547e-6
+region = "changed_corners"
+maximum_error = 2.938467115508578e-5
+[[cases]]
+constant_response_max = 65.54384958538651
+method = "tangent_consistent"
+cells = 1438
+case = "official_coarse"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.010115798687216638
+region = "other"
+maximum_error = 0.05614989966532827
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7776
+case = "official_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.5094206874937288
+region = "all"
+maximum_error = 275.37247293894904
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 2
+case = "official_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 83.25380278334613
+region = "changed_corners"
+maximum_error = 275.37247293894904
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7774
+case = "official_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.1352246700714643
+region = "other"
+maximum_error = 2.4124995666602826
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7776
+case = "official_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.1360445106632984
+region = "all"
+maximum_error = 2.6537978484184737
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 2
+case = "official_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 2.5315057292084697
+region = "changed_corners"
+maximum_error = 2.6537978484184737
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7774
+case = "official_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.1352246700714645
+region = "other"
+maximum_error = 2.4124995666601516
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7776
+case = "official_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.0030635004968767696
+region = "all"
+maximum_error = 0.054161196912903435
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 2
+case = "official_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 9.433506023777514e-6
+region = "changed_corners"
+maximum_error = 9.888031159207494e-6
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7774
+case = "official_fine"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.0030635538068155615
+region = "other"
+maximum_error = 0.054161196912903435
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7776
+case = "official_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.37555598216515557
+region = "all"
+maximum_error = 196.71800013996454
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 2
+case = "official_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 59.35853134657519
+region = "changed_corners"
+maximum_error = 196.71800013996454
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7774
+case = "official_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.13571240786599648
+region = "other"
+maximum_error = 2.412471109019287
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7776
+case = "official_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.13653074407316085
+region = "all"
+maximum_error = 2.656365674329036
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 2
+case = "official_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 2.533738157135454
+region = "changed_corners"
+maximum_error = 2.656365674329036
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7774
+case = "official_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.13571240786599684
+region = "other"
+maximum_error = 2.4124711090192767
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7776
+case = "official_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.0030635004968767683
+region = "all"
+maximum_error = 0.0541611969129029
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 2
+case = "official_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 9.433506023888828e-6
+region = "changed_corners"
+maximum_error = 9.88803115932413e-6
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7774
+case = "official_fine"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.0030635538068155602
+region = "other"
+maximum_error = 0.0541611969129029
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7776
+case = "official_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.007169107682849307
+region = "all"
+maximum_error = 0.1536204639165194
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 2
+case = "official_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.003409578545527615
+region = "changed_corners"
+maximum_error = 0.010747845049877705
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7774
+case = "official_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.007169204220180567
+region = "other"
+maximum_error = 0.1536204639165194
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7776
+case = "official_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.007169082526972977
+region = "all"
+maximum_error = 0.1536204639165194
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 2
+case = "official_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0011231134810576295
+region = "changed_corners"
+maximum_error = 0.0035801493761544105
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7774
+case = "official_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.007169204220180564
+region = "other"
+maximum_error = 0.1536204639165194
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7776
+case = "official_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.00469034047119833
+region = "all"
+maximum_error = 0.024396457059880784
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 2
+case = "official_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 8.829165680467946e-5
+region = "changed_corners"
+maximum_error = 9.254594995728196e-5
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7774
+case = "official_fine"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.004690422062676005
+region = "other"
+maximum_error = 0.024396457059880784
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7776
+case = "official_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.5094206874937288
+region = "all"
+maximum_error = 275.37247293894904
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 2
+case = "official_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 83.25380278334613
+region = "changed_corners"
+maximum_error = 275.37247293894904
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7774
+case = "official_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.1352246700714643
+region = "other"
+maximum_error = 2.4124995666602826
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7776
+case = "official_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.1360445106632984
+region = "all"
+maximum_error = 2.6537978484184737
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 2
+case = "official_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 2.5315057292084697
+region = "changed_corners"
+maximum_error = 2.6537978484184737
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7774
+case = "official_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.1352246700714645
+region = "other"
+maximum_error = 2.4124995666601516
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7776
+case = "official_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.0030635004968767696
+region = "all"
+maximum_error = 0.054161196912903435
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 2
+case = "official_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 9.433506023777514e-6
+region = "changed_corners"
+maximum_error = 9.888031159207494e-6
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7774
+case = "official_fine"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.0030635538068155615
+region = "other"
+maximum_error = 0.054161196912903435
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7776
+case = "official_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.37555598216515557
+region = "all"
+maximum_error = 196.71800013996454
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 2
+case = "official_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 59.35853134657519
+region = "changed_corners"
+maximum_error = 196.71800013996454
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7774
+case = "official_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.13571240786599648
+region = "other"
+maximum_error = 2.412471109019287
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7776
+case = "official_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.13653074407316085
+region = "all"
+maximum_error = 2.656365674329036
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 2
+case = "official_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 2.533738157135454
+region = "changed_corners"
+maximum_error = 2.656365674329036
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7774
+case = "official_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.13571240786599684
+region = "other"
+maximum_error = 2.4124711090192767
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7776
+case = "official_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.0030635004968767683
+region = "all"
+maximum_error = 0.0541611969129029
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 2
+case = "official_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 9.433506023888828e-6
+region = "changed_corners"
+maximum_error = 9.88803115932413e-6
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7774
+case = "official_fine"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.0030635538068155602
+region = "other"
+maximum_error = 0.0541611969129029
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7776
+case = "official_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.007169107682849307
+region = "all"
+maximum_error = 0.1536204639165194
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 2
+case = "official_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.003409578545527615
+region = "changed_corners"
+maximum_error = 0.010747845049877705
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "native"
+cells = 7774
+case = "official_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.007169204220180567
+region = "other"
+maximum_error = 0.1536204639165194
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7776
+case = "official_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.007169082526972977
+region = "all"
+maximum_error = 0.1536204639165194
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 2
+case = "official_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0011231134810576295
+region = "changed_corners"
+maximum_error = 0.0035801493761544105
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "constant_consistent"
+cells = 7774
+case = "official_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.007169204220180564
+region = "other"
+maximum_error = 0.1536204639165194
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7776
+case = "official_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.00469034047119833
+region = "all"
+maximum_error = 0.024396457059880784
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 2
+case = "official_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 8.829165680467946e-5
+region = "changed_corners"
+maximum_error = 9.254594995728196e-5
+[[cases]]
+constant_response_max = 157.30462578122194
+method = "tangent_consistent"
+cells = 7774
+case = "official_fine"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.004690422062676005
+region = "other"
+maximum_error = 0.024396457059880784
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3456
+case = "official_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.5292416658450325
+region = "all"
+maximum_error = 183.426209117741
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 2
+case = "official_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 55.420788132822686
+region = "changed_corners"
+maximum_error = 183.426209117741
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3454
+case = "official_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.1989108549754481
+region = "other"
+maximum_error = 3.3463744005229357
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3456
+case = "official_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.2011911616853592
+region = "all"
+maximum_error = 3.5848853486527923
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 2
+case = "official_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 3.419025926281503
+region = "changed_corners"
+maximum_error = 3.5848853486527923
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3454
+case = "official_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.1989108549754484
+region = "other"
+maximum_error = 3.3463744005228446
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3456
+case = "official_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.004186079271589023
+region = "all"
+maximum_error = 0.0462338040157246
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 2
+case = "official_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 4.753757711596026e-6
+region = "changed_corners"
+maximum_error = 4.951534935198815e-6
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3454
+case = "official_medium"
+side = "L"
+axis = 1
+area_weighted_RMS = 0.004186243192380252
+region = "other"
+maximum_error = 0.0462338040157246
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3456
+case = "official_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.40338648125569176
+region = "all"
+maximum_error = 131.02340632939448
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 2
+case = "official_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 39.634239628115225
+region = "changed_corners"
+maximum_error = 131.02340632939448
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3454
+case = "official_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.19926017754106207
+region = "other"
+maximum_error = 3.3463310689256147
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3456
+case = "official_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.20153955359769388
+region = "all"
+maximum_error = 3.5873975482634464
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 2
+case = "official_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 3.4213199784075186
+region = "changed_corners"
+maximum_error = 3.5873975482634464
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3454
+case = "official_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.1992601775410623
+region = "other"
+maximum_error = 3.346331068925604
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3456
+case = "official_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.004186079271589022
+region = "all"
+maximum_error = 0.04623380401572452
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 2
+case = "official_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 4.7537577115594785e-6
+region = "changed_corners"
+maximum_error = 4.95153493515755e-6
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3454
+case = "official_medium"
+side = "L"
+axis = 2
+area_weighted_RMS = 0.004186243192380252
+region = "other"
+maximum_error = 0.04623380401572452
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3456
+case = "official_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.011459409484900818
+region = "all"
+maximum_error = 0.21910535829289482
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 2
+case = "official_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0034076748897470966
+region = "changed_corners"
+maximum_error = 0.010759153921001179
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3454
+case = "official_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.011459818539164704
+region = "other"
+maximum_error = 0.21910535829289482
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3456
+case = "official_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.01145937413770408
+region = "all"
+maximum_error = 0.21910535829289482
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 2
+case = "official_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.0011258861344908663
+region = "changed_corners"
+maximum_error = 0.0035751279934069626
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3454
+case = "official_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.011459818539164715
+region = "other"
+maximum_error = 0.21910535829289482
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3456
+case = "official_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.006913303996774996
+region = "all"
+maximum_error = 0.03674888609079069
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 2
+case = "official_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 4.446452153067912e-5
+region = "changed_corners"
+maximum_error = 4.63152988821228e-5
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3454
+case = "official_medium"
+side = "L"
+axis = 3
+area_weighted_RMS = 0.006913574700880484
+region = "other"
+maximum_error = 0.03674888609079069
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3456
+case = "official_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.5292416658450325
+region = "all"
+maximum_error = 183.426209117741
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 2
+case = "official_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 55.420788132822686
+region = "changed_corners"
+maximum_error = 183.426209117741
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3454
+case = "official_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.1989108549754481
+region = "other"
+maximum_error = 3.3463744005229357
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3456
+case = "official_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.2011911616853592
+region = "all"
+maximum_error = 3.5848853486527923
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 2
+case = "official_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 3.419025926281503
+region = "changed_corners"
+maximum_error = 3.5848853486527923
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3454
+case = "official_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.1989108549754484
+region = "other"
+maximum_error = 3.3463744005228446
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3456
+case = "official_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.004186079271589023
+region = "all"
+maximum_error = 0.0462338040157246
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 2
+case = "official_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 4.753757711596026e-6
+region = "changed_corners"
+maximum_error = 4.951534935198815e-6
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3454
+case = "official_medium"
+side = "R"
+axis = 1
+area_weighted_RMS = 0.004186243192380252
+region = "other"
+maximum_error = 0.0462338040157246
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3456
+case = "official_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.40338648125569176
+region = "all"
+maximum_error = 131.02340632939448
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 2
+case = "official_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 39.634239628115225
+region = "changed_corners"
+maximum_error = 131.02340632939448
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3454
+case = "official_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.19926017754106207
+region = "other"
+maximum_error = 3.3463310689256147
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3456
+case = "official_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.20153955359769388
+region = "all"
+maximum_error = 3.5873975482634464
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 2
+case = "official_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 3.4213199784075186
+region = "changed_corners"
+maximum_error = 3.5873975482634464
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3454
+case = "official_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.1992601775410623
+region = "other"
+maximum_error = 3.346331068925604
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3456
+case = "official_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.004186079271589022
+region = "all"
+maximum_error = 0.04623380401572452
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 2
+case = "official_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 4.7537577115594785e-6
+region = "changed_corners"
+maximum_error = 4.95153493515755e-6
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3454
+case = "official_medium"
+side = "R"
+axis = 2
+area_weighted_RMS = 0.004186243192380252
+region = "other"
+maximum_error = 0.04623380401572452
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3456
+case = "official_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.011459409484900818
+region = "all"
+maximum_error = 0.21910535829289482
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 2
+case = "official_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0034076748897470966
+region = "changed_corners"
+maximum_error = 0.010759153921001179
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "native"
+cells = 3454
+case = "official_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.011459818539164704
+region = "other"
+maximum_error = 0.21910535829289482
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3456
+case = "official_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.01145937413770408
+region = "all"
+maximum_error = 0.21910535829289482
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 2
+case = "official_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.0011258861344908663
+region = "changed_corners"
+maximum_error = 0.0035751279934069626
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "constant_consistent"
+cells = 3454
+case = "official_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.011459818539164715
+region = "other"
+maximum_error = 0.21910535829289482
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3456
+case = "official_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.006913303996774996
+region = "all"
+maximum_error = 0.03674888609079069
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 2
+case = "official_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 4.446452153067912e-5
+region = "changed_corners"
+maximum_error = 4.63152988821228e-5
+[[cases]]
+constant_response_max = 104.86991814717737
+method = "tangent_consistent"
+cells = 3454
+case = "official_medium"
+side = "R"
+axis = 3
+area_weighted_RMS = 0.006913574700880484
+region = "other"
+maximum_error = 0.03674888609079069

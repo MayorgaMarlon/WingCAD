@@ -1,0 +1,89 @@
+{
+  "cases": [
+    {
+      "neighbors": 8,
+      "potential_on_fine_velocity_RMS": 8.510041828239453,
+      "operator_plus_transfer_velocity_RMS": 8.523150723505967,
+      "shared_total_velocity_RMS": 0.8243185628235967,
+      "Cp_contribution_RMS": {
+        "potential_on_fine": 0.05099818962319831,
+        "operator_plus_transfer": 0.05333684144247062,
+        "shared_total": 0.02760147847809318
+      }
+    },
+    {
+      "neighbors": 16,
+      "potential_on_fine_velocity_RMS": 7.978983293722556,
+      "operator_plus_transfer_velocity_RMS": 7.985543808465125,
+      "shared_total_velocity_RMS": 0.8243185628235967,
+      "Cp_contribution_RMS": {
+        "potential_on_fine": 0.02910718377953082,
+        "operator_plus_transfer": 0.030138480449920534,
+        "shared_total": 0.02760147847809318
+      }
+    }
+  ],
+  "transfer_velocity_sensitivity_RMS_mps": 6.227703598735415,
+  "transfer_checks": {
+    "checks": [
+      {
+        "neighbors": 8,
+        "half": -1,
+        "affine_max_error": 5.10702591327572e-15,
+        "roundtrip_RMS_over_Vc": 0.005866557413659303,
+        "max_condition": 3.792531669214127,
+        "outside_centroid_hull": 148,
+        "expanded_stencils": 0,
+        "maximum_neighbors": 8,
+        "maximum_neighbor_distance": 0.06992763271915553
+      },
+      {
+        "neighbors": 8,
+        "half": 1,
+        "affine_max_error": 5.10702591327572e-15,
+        "roundtrip_RMS_over_Vc": 0.005866557413659273,
+        "max_condition": 3.792531669214166,
+        "outside_centroid_hull": 148,
+        "expanded_stencils": 0,
+        "maximum_neighbors": 8,
+        "maximum_neighbor_distance": 0.06992763271915553
+      },
+      {
+        "neighbors": 16,
+        "half": -1,
+        "affine_max_error": 5.773159728050814e-15,
+        "roundtrip_RMS_over_Vc": 0.007043474473316432,
+        "max_condition": 3.3754721094901523,
+        "outside_centroid_hull": 148,
+        "expanded_stencils": 0,
+        "maximum_neighbors": 16,
+        "maximum_neighbor_distance": 0.10291042548892392
+      },
+      {
+        "neighbors": 16,
+        "half": 1,
+        "affine_max_error": 4.884981308350689e-15,
+        "roundtrip_RMS_over_Vc": 0.0070434744733164035,
+        "max_condition": 3.3754721094901248,
+        "outside_centroid_hull": 148,
+        "expanded_stencils": 0,
+        "maximum_neighbors": 16,
+        "maximum_neighbor_distance": 0.10291042548892385
+      }
+    ],
+    "inputs": {
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\nodes.csv": "7f073f6c265c7bea9205d2efcfe2c6613b922d383fc8f5de538d531c11769d5c",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\cells.csv": "429111e4a263fabc8aec0f4ee4892e3e99f7f34dc6edc57aa98c7595e61d0bb3",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\shared.csv": "03ab61ac28762bdedf5321847d321b161fba5e94d5cde245b0329828bbd8af3e",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\nodes.csv": "67ea26a213e928af07af563d893f94f57e82bb8a043fc29efb31a79146c17328",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\cells.csv": "817be04583da0f6cd2c942d2c6579fb3aadb7a04162145c112965d31bc2299cf",
+      "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\shared.csv": "39933453ec9faeef0a6a1f2819af0637043b4bf4fa87de999ef822c4989f2908"
+    },
+    "note": "Extrapolation near boundaries is retained and counted; roundtrip is not proof of exact transfer. No new aerodynamic solve."
+  },
+  "replay": {
+    "targets": 2496,
+    "baseline_replay_max_mps": 0.0
+  },
+  "note": "Operator term includes transfer and panel-sampling changes. This is conditional on interpolation; not a unique physical error decomposition. Boundary extrapolation is retained and counted."
+}

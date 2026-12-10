@@ -85,8 +85,12 @@ def main():
     final_case=configs[names[-1]]
     extreme_drag_percent=100*final_case['extreme_panel_CD_contribution']/final_case['CD_inviscid']
     spacing=final_case.get('spacing','cosine')
+    span_spacing=final_case.get('span_spacing',spacing)
     contour_metric=final_case.get('contour_metric','chord')
     reconstruction=final_case.get('pressure_reconstruction','legacy_flowpanel')
+    root_note=('The connected case shares root nodes, avoiding an artificial open boundary between half-wings.'
+               if final_case.get('connected_root',False) else
+               'The case uses two separately indexed half-wing grids, as in the official tutorial; opposite control-point offset signs preserve the surface convention.')
     reconstruction_note=('Original FLOWPanel pressure and force corrections are retained.'
                          if reconstruction=='legacy_flowpanel' else
                          'Wake-crossing gradient stencils are excluded. Only actual paired TE panels receive the Kutta pressure correction; forces use that same Cp without another index-based correction.')
@@ -141,7 +145,7 @@ def main():
 <h1>Independent CAD mesh: convergence assessment</h1>
 {experimental_note}
 <p>Engineering criteria passed: <strong>{passed}</strong>. Same WingCAD RAE101 BRep, dimensions and conditions;
-{spacing} spacing; contour coordinate: {contour_metric}. No reference nodes or profile interpolant used.</p>
+{spacing} contour spacing; {span_spacing} span spacing; contour coordinate: {contour_metric}. No reference nodes or profile interpolant used.</p>
 <p><strong>Not a full convergence claim.</strong> {ratio_note}
 In the finest mesh, panels with Cp below -10 contribute
 {extreme_drag_percent:.2f}% of the net inviscid CD (signed). Tip pressures remain unresolved;
@@ -155,7 +159,7 @@ Tip, root and edge singular regions are excluded from this local criterion; this
 one wake per upper/lower TE edge pair, directions aligned with freestream.
 The original unstructured results remain preserved; this changes the panel distribution,
 not the CAD. Agreement with experimental or reference coefficients is not an acceptance criterion.</p>
-<p>The connected case shares root nodes, avoiding an artificial open boundary between half-wings.
+<p>{root_note}
 Pressure reconstruction: {reconstruction}. Adaptive stencil: {final_case.get('adaptive_stencil',False)}.
 {reconstruction_note} Raw singular tip values are retained above.</p>
 <p><a href="convergence.json">Full numerical audit</a> · <a href="pressure_cuts.csv">Raw pressure cuts</a></p>

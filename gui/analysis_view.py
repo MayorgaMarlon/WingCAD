@@ -26,6 +26,10 @@ class AnalysisView(QWidget):
         for control in (fit, self.edges, self.wake, self.range):
             bar.addWidget(control)
         bar.addStretch()
+        export_image = QPushButton('Export image')
+        export_image.setToolTip('Save the current 3D view as a high-resolution PNG.')
+        export_image.clicked.connect(self.export_image)
+        bar.addWidget(export_image)
         layout.addLayout(bar)
         self.splitter = QSplitter(Qt.Orientation.Horizontal, self)
         self.widget = QVTKRenderWindowInteractor(self)
@@ -59,7 +63,7 @@ class AnalysisView(QWidget):
         layout.addWidget(self.splitter)
         self.details.hide()
         self.renderer = vtk.vtkRenderer()
-        self.renderer.SetBackground(.12, .15, .20)
+        self.renderer.SetBackground(1., 1., 1.)
         self.widget.GetRenderWindow().AddRenderer(self.renderer)
         self.widget.SetInteractorStyle(vtk.vtkInteractorStyleTrackballCamera())
         self.widget.Initialize()
@@ -155,6 +159,8 @@ class AnalysisView(QWidget):
             scale.UnconstrainedFontSizeOn()
             scale.GetTitleTextProperty().SetFontSize(18)
             scale.GetLabelTextProperty().SetFontSize(12)
+            scale.GetTitleTextProperty().SetColor(.12, .16, .2)
+            scale.GetLabelTextProperty().SetColor(.12, .16, .2)
             self.renderer.AddActor2D(scale)
         else:
             self.mapper.ScalarVisibilityOff()
@@ -190,6 +196,27 @@ class AnalysisView(QWidget):
     def fit(self):
         self.renderer.ResetCamera()
         self.widget.GetRenderWindow().Render()
+
+    def save_image(self, path):
+        window = self.widget.GetRenderWindow()
+        window.Render()
+        capture = self.vtk.vtkWindowToImageFilter()
+        capture.SetInput(window)
+        capture.SetScale(2)
+        capture.SetInputBufferTypeToRGB()
+        capture.ReadFrontBufferOff()
+        capture.Update()
+        writer = self.vtk.vtkPNGWriter()
+        writer.SetFileName(str(path))
+        writer.SetInputConnection(capture.GetOutputPort())
+        writer.Write()
+
+    def export_image(self):
+        if self.actor is None:
+            return
+        filename, _ = QFileDialog.getSaveFileName(self, 'Export 3D view', 'WingCAD_view.png', 'PNG (*.png)')
+        if filename:
+            self.save_image(filename)
 
     def finalize(self):
         self.widget.Finalize()

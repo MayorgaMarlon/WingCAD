@@ -10,10 +10,10 @@ from uuid import uuid4
 
 from PySide6.QtCore import QProcess, QProcessEnvironment, QTimer
 from PySide6.QtGui import QTextCursor
-from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QFormLayout,
+from PySide6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QGridLayout, QFormLayout,
     QPushButton, QLabel, QComboBox, QDoubleSpinBox, QLineEdit, QFileDialog,
     QMessageBox, QPlainTextEdit, QTabWidget, QGroupBox, QProgressBar, QScrollArea)
-from core.flowpanel_workflow import ROOT, read_case, configure_run, is_weber_case, solver_script, validate_weber_document
+from core.flowpanel_workflow import ROOT, read_case, configure_run, is_weber_case, is_parent_case, solver_script, validate_weber_document
 
 
 class FlowPanelPanel(QWidget):
@@ -51,6 +51,10 @@ class FlowPanelPanel(QWidget):
         layout.addWidget(self.case_label)
         self.controls = QGroupBox("Mesh and simulation settings")
         form = QFormLayout(self.controls)
+        self.execution_route = QComboBox()
+        self.execution_route.addItem('WingCAD model / selected case', 'wingcad')
+        self.execution_route.addItem('FLOWPanel original reference (fixed conditions)', 'reference')
+        form.addRow('Execution route', self.execution_route)
         self.mode = QComboBox()
         self.mode.addItem("Complete aircraft", "aircraft")
         self.mode.addItem("Wing only", "wing")
@@ -74,7 +78,9 @@ class FlowPanelPanel(QWidget):
         row.addWidget(browse)
         form.addRow("Julia executable", row)
         layout.addWidget(self.controls)
-        buttons = QHBoxLayout()
+        buttons = QGridLayout()
+        buttons.setHorizontalSpacing(8)
+        buttons.setVerticalSpacing(6)
         self.prepare_button = QPushButton("Prepare mesh")
         self.open_button = QPushButton("Open case")
         self.configure_button = QPushButton("Configure simulation")
@@ -83,16 +89,29 @@ class FlowPanelPanel(QWidget):
         self.result_button = QPushButton("View results")
         self.plots_button = QPushButton('View plots')
         self.cancel_button = QPushButton("Cancel task")
-        for button, callback in ((self.prepare_button, self.prepare), (self.open_button, self.open_case),
+        for index, (button, callback) in enumerate(((self.prepare_button, self.prepare), (self.open_button, self.open_case),
                                  (self.configure_button, self.configure),
                                  (self.run_button, self.run), (self.mesh_button, self.view_mesh),
                                  (self.result_button, self.view_results), (self.plots_button, self.view_plots),
-                                 (self.cancel_button, self.cancel)):
-            buttons.addWidget(button)
+                                 (self.cancel_button, self.cancel))):
+            buttons.addWidget(button, index // 4, index % 4)
             button.clicked.connect(callback)
+        self.run_button.setProperty('role', 'primary')
+        self.cancel_button.setProperty('role', 'danger')
+        for button, tip in (
+            (self.prepare_button, 'Build an aerodynamic mesh from the supported model using the selected resolution.'),
+            (self.open_button, 'Load an existing mesh or saved simulation case.'),
+            (self.configure_button, 'Set the flow conditions for the next simulation.'),
+            (self.run_button, 'Start the solver. Progress and errors appear in Task log.'),
+            (self.mesh_button, 'Inspect the selected aerodynamic mesh before running.'),
+            (self.result_button, 'Display the pressure field and coefficients of the saved run.'),
+            (self.plots_button, 'Display pressure and loading plots from the selected saved run.'),
+        ):
+            button.setToolTip(tip)
         layout.addLayout(buttons)
         self.task_status = QLabel("Ready. A simulation computes a steady result, not an animation.")
         self.task_status.setWordWrap(True)
+        self.task_status.setProperty('role', 'status')
         layout.addWidget(self.task_status)
         self.progress = QProgressBar()
         self.progress.setRange(0, 0)
@@ -106,6 +125,9 @@ class FlowPanelPanel(QWidget):
         self.log.setReadOnly(True)
         self.log.setMaximumBlockCount(3000)
         self.tabs.addTab(self.log, "Task log")
+        from gui.results_overview import ResultsOverview
+        self.overview = ResultsOverview(self)
+        self.tabs.addTab(self.overview, 'Results overview')
         # Keep setup in its own page so results retain the full working height.
         layout.removeWidget(note)
         layout.removeWidget(self.controls)
@@ -118,12 +140,30 @@ class FlowPanelPanel(QWidget):
         self.setup_page.setWidgetResizable(True)
         self.setup_page.setWidget(setup)
         self.tabs.insertTab(0, self.setup_page, 'Simulation setup')
+        self.tabs.setTabToolTip(0, 'Choose the execution route, mesh resolution and flow conditions.')
+        self.tabs.setTabToolTip(self.tabs.indexOf(self.overview), 'Presentation summary for the selected saved run.')
         self.tabs.setCurrentWidget(self.setup_page)
         layout.addWidget(self.tabs, 1)
+        self.execution_route.currentIndexChanged.connect(lambda _: self.set_busy(self.busy()))
         self.set_busy(False)
 
     def refresh_layout(self):
         if self.busy():
+            return
+        reference = self.execution_route.currentData() == 'reference'
+        for widget in (self.speed, self.alpha, self.density, self.level):
+            widget.setEnabled(not reference)
+        self.prepare_button.setEnabled(not reference)
+        self.configure_button.setEnabled(not reference)
+        self.run_button.setText('Run FLOWPanel reference' if reference else 'Run simulation')
+        if reference:
+            self.mode.setEnabled(False)
+            self.speed.setValue(30)
+            self.alpha.setValue(4.2)
+            self.density.setValue(1.225)
+            self.layout_note.setText('FLOWPanel original Weber tutorial: its own geometry, mesh and native solver. '
+                'Fixed: 2,880 triangles, RAE101, 30 m/s, 4.2 degrees, 1.225 kg/m³. '
+                'The CAD document and WingCAD settings are not used. Each Run simulation creates a new reference run.')
             return
         types = sorted(o.tipo for o in self.application.documento.objetos)
         kind = 'weber' if types == ['Ala'] else 'manta' if types == ['Ala', 'Fuselaje'] else 'unsupported'
@@ -156,6 +196,7 @@ class FlowPanelPanel(QWidget):
             return
         self.case = None
         self.layout_kind = None
+        self.overview.load(None)
         self.case_label.setText('No mesh case selected. Prepare a mesh or open an existing case.')
         self.summary.setText('Model loaded. Prepare a new mesh after applying geometry edits.')
         self.tabs.setCurrentWidget(self.log)
@@ -196,6 +237,8 @@ class FlowPanelPanel(QWidget):
         self.plots_button.setEnabled(not busy and self.case is not None)
         if not busy:
             self.refresh_layout()
+            if self.execution_route.currentData() == 'reference':
+                self.run_button.setEnabled(True)
 
     def start(self, executable, arguments, done):
         logs = ROOT / "exports/flowpanel/logs"
@@ -305,12 +348,14 @@ class FlowPanelPanel(QWidget):
     def select_case(self, folder):
         data = read_case(folder)
         self.case = Path(folder)
+        self.overview.load(self.case)
+        self.execution_route.setCurrentIndex(1 if data.get('reference_case') else 0)
         if self.plots is not None:
             self.tabs.setTabEnabled(self.tabs.indexOf(self.plots), False)
             if self.tabs.currentWidget() is self.plots:
                 self.tabs.setCurrentWidget(self.setup_page)
         moment = f"; moment reference: {data['moment_reference_m']} m" if 'moment_reference_m' in data else ''
-        adapter = 'Weber wing' if is_weber_case(data) else 'Manta'
+        adapter = 'FLOWPanel original reference' if data.get('reference_case') else 'WingCAD Weber wing' if is_weber_case(data) else 'Manta'
         self.case_label.setText(f"{adapter}  ·  {data['panels']:,} panels  ·  Reference area {data['sref_m2']:.3f} m²")
         self.case_label.setToolTip(f"Case: {folder}{moment}")
         self.speed.setValue(data["speed_mps"])
@@ -338,15 +383,39 @@ class FlowPanelPanel(QWidget):
             executable = self.julia.text().strip()
             if not Path(executable).is_file():
                 raise ValueError("Select an installed Julia executable first.")
+            if self.execution_route.currentData() == 'reference':
+                root = ROOT / 'exports/flowpanel/reference_app' / uuid4().hex
+                root.mkdir(parents=True)
+                self.start(executable, ['--startup-file=no', '--project=' + str(ROOT/'analysis/flowpanel'),
+                    str(ROOT/'analysis/flowpanel/sweptwing/run_reference_app.jl'), str(root/'native')],
+                    lambda: self.package_reference(root))
+                return
             run = configure_run(self.case, self.speed.value(), self.alpha.value(), self.density.value())
+            parent = is_parent_case(read_case(run))
+            if parent:
+                self.log.appendPlainText('Grouped-panel run: preserving the loaded mesh and pressure reconstruction. Large meshes may take several minutes.')
             self.start(executable, ["--startup-file=no", "--project=" + str(ROOT / "analysis/flowpanel"),
-                str(solver_script(read_case(run))), str(run)], lambda: self.run_complete(run))
+                str(solver_script(read_case(run))), str(run)],
+                lambda: self.package_parent(run) if parent else self.run_complete(run))
         except Exception as error:
             self.error(error)
 
     def run_complete(self, folder):
         self.select_case(folder)
         self.view_results()
+
+    def package_parent(self, run):
+        self.start(sys.executable, [str(ROOT/'analysis/flowpanel/sweptwing/package_parent_app.py'), str(run)],
+                   lambda: self.run_complete(run/'parent_solution'/'wingcad_view'))
+
+    def package_reference(self, root):
+        self.start(sys.executable, [str(ROOT/'analysis/flowpanel/package_reference.py'),
+            str(root/'native'), str(root/'case')], lambda: self.reference_complete(root/'case'))
+
+    def reference_complete(self, case):
+        self.run_complete(case)
+        self.start(sys.executable, [str(ROOT/'analysis/flowpanel/plot_run.py'), str(case)],
+                   lambda: self.show_plots(case/'results/plots'))
 
     def view_mesh(self):
         folder = self.case
@@ -366,9 +435,12 @@ class FlowPanelPanel(QWidget):
         try:
             folder = self.case / "results"
             data = tomllib.loads((folder / "coefficients.toml").read_text(encoding="utf-8"))
+            self.overview.load(self.case)
             self.show_file(folder / ('wing_C.vtk' if is_weber_case(read_case(self.case)) else 'manta.vtk'), True)
             moment = f"    Cm: {data['Cm']:.5f}" if 'Cm' in data else ''
-            self.summary.setText(f"CL: {data['CL']:.5f}    CD (inviscid): {data['CD_inviscid']:.5f}    "
+            if 'CD_trefftz' in data:
+                moment += f"    CD Trefftz: {data['CD_trefftz']:.6f}    CL wake: {data['CL_wake']:.6f}"
+            self.summary.setText(f"CL (pressure): {data['CL']:.5f}    CD (pressure, inviscid): {data['CD_inviscid']:.5f}    "
                 f"{moment}    Cp: {data['Cp_min']:.3f} to {data['Cp_max']:.3f}")
         except FileNotFoundError:
             self.error("No completed results for this case. Run a simulation or open an existing run's case.toml.")
@@ -388,6 +460,7 @@ class FlowPanelPanel(QWidget):
             self.error(error)
 
     def show_plots(self,folder):
+        self.overview.load(self.case)
         if self.plots is None:
             from gui.analysis_plots import AnalysisPlots
             self.plots=AnalysisPlots(self)

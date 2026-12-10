@@ -1,0 +1,10 @@
+# GUI adapter: one isolated input case, a fresh solution, no plotting/GUI.
+include(joinpath(@__DIR__, "solve_parent_panels.jl"))
+length(ARGS) == 1 || error("Usage: run_parent_app.jl RUN_CASE")
+source = abspath(only(ARGS))
+output = joinpath(source, "parent_solution")
+println("Solving grouped panels with the saved mesh and requested flow conditions..."); flush(stdout)
+result = run_parent(source, output; return_diagnostics=true)
+writedlm(joinpath(output,"principal_direct.csv"),transpose(result.principal),',')
+writedlm(joinpath(output,"gradient_direct.csv"),transpose(result.grad),',')
+println("Grouped solve complete; direct velocity diagnostics saved."); flush(stdout)

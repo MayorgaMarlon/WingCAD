@@ -1,0 +1,383 @@
+{
+  "validation": [
+    {
+      "study": "chord_resolved",
+      "level": "coarse",
+      "neighbors": 8,
+      "upper": true,
+      "quadratic_RMS": 0.0013234239641362953,
+      "max_condition": 4.320706065448688,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 142,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.07897226751823548
+    },
+    {
+      "study": "chord_resolved",
+      "level": "coarse",
+      "neighbors": 8,
+      "upper": false,
+      "quadratic_RMS": 0.0013234239641362968,
+      "max_condition": 4.320706065448677,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 142,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.07897226751823515
+    },
+    {
+      "study": "chord_resolved",
+      "level": "coarse",
+      "neighbors": 16,
+      "upper": true,
+      "quadratic_RMS": 0.0024732192757041345,
+      "max_condition": 3.084487695350648,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.11572508231280454
+    },
+    {
+      "study": "chord_resolved",
+      "level": "coarse",
+      "neighbors": 16,
+      "upper": false,
+      "quadratic_RMS": 0.0024732192757041384,
+      "max_condition": 3.0844876953506484,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.11572508231280454
+    },
+    {
+      "study": "chord_resolved",
+      "level": "medium",
+      "neighbors": 8,
+      "upper": true,
+      "quadratic_RMS": 0.0006863294500364461,
+      "max_condition": 4.717581795232905,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 88,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.05477891949148643
+    },
+    {
+      "study": "chord_resolved",
+      "level": "medium",
+      "neighbors": 8,
+      "upper": false,
+      "quadratic_RMS": 0.000686329450036441,
+      "max_condition": 4.717581795232909,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 88,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.05477891949148643
+    },
+    {
+      "study": "chord_resolved",
+      "level": "medium",
+      "neighbors": 16,
+      "upper": true,
+      "quadratic_RMS": 0.0012347827235797122,
+      "max_condition": 4.605577176921189,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.07365287559508996
+    },
+    {
+      "study": "chord_resolved",
+      "level": "medium",
+      "neighbors": 16,
+      "upper": false,
+      "quadratic_RMS": 0.0012347827235797064,
+      "max_condition": 4.6055771769211855,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.07365287559508996
+    },
+    {
+      "study": "chord_resolved",
+      "level": "fine",
+      "neighbors": 8,
+      "upper": true,
+      "quadratic_RMS": 0.0002695591678967245,
+      "max_condition": 4.921268215698171,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 136,
+      "maximum_neighbors": 32,
+      "maximum_neighbor_distance": 0.03705349084242785
+    },
+    {
+      "study": "chord_resolved",
+      "level": "fine",
+      "neighbors": 8,
+      "upper": false,
+      "quadratic_RMS": 0.0002695591678967297,
+      "max_condition": 4.921268215697701,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 136,
+      "maximum_neighbors": 32,
+      "maximum_neighbor_distance": 0.03705349084242785
+    },
+    {
+      "study": "chord_resolved",
+      "level": "fine",
+      "neighbors": 16,
+      "upper": true,
+      "quadratic_RMS": 0.0005133162134326616,
+      "max_condition": 3.952865686587915,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 18,
+      "maximum_neighbors": 32,
+      "maximum_neighbor_distance": 0.051323836974266505
+    },
+    {
+      "study": "chord_resolved",
+      "level": "fine",
+      "neighbors": 16,
+      "upper": false,
+      "quadratic_RMS": 0.0005133162134326636,
+      "max_condition": 3.952865686587546,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 18,
+      "maximum_neighbors": 32,
+      "maximum_neighbor_distance": 0.05132383697426642
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "coarse",
+      "neighbors": 8,
+      "upper": true,
+      "quadratic_RMS": 0.0016961400312832792,
+      "max_condition": 3.5434195618685864,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 8,
+      "maximum_neighbor_distance": 0.0884477450281407
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "coarse",
+      "neighbors": 8,
+      "upper": false,
+      "quadratic_RMS": 0.0016961400312858223,
+      "max_condition": 3.5434195618687134,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 8,
+      "maximum_neighbor_distance": 0.08844774501378827
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "coarse",
+      "neighbors": 16,
+      "upper": true,
+      "quadratic_RMS": 0.0033891481820537053,
+      "max_condition": 1.969835910871125,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.13871826216161137
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "coarse",
+      "neighbors": 16,
+      "upper": false,
+      "quadratic_RMS": 0.0033891481820585664,
+      "max_condition": 1.9698359108712191,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.13871826215381683
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "medium",
+      "neighbors": 8,
+      "upper": true,
+      "quadratic_RMS": 0.0007670856889000324,
+      "max_condition": 4.03643485910779,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 8,
+      "maximum_neighbor_distance": 0.05611657686714244
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "medium",
+      "neighbors": 8,
+      "upper": false,
+      "quadratic_RMS": 0.0007670856889023136,
+      "max_condition": 4.036434859107788,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 8,
+      "maximum_neighbor_distance": 0.05611657686865024
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "medium",
+      "neighbors": 16,
+      "upper": true,
+      "quadratic_RMS": 0.001545567121998913,
+      "max_condition": 1.9588522041043956,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.08262767336182514
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "medium",
+      "neighbors": 16,
+      "upper": false,
+      "quadratic_RMS": 0.001545567122006271,
+      "max_condition": 1.9588522040720189,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.0826276733618248
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "fine",
+      "neighbors": 8,
+      "upper": true,
+      "quadratic_RMS": 0.0003386380843671778,
+      "max_condition": 4.118652080182933,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 12,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.03809335306267512
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "fine",
+      "neighbors": 8,
+      "upper": false,
+      "quadratic_RMS": 0.00033863808436775686,
+      "max_condition": 4.118652079261314,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 12,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.03809335306267527
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "fine",
+      "neighbors": 16,
+      "upper": true,
+      "quadratic_RMS": 0.0006870991919834159,
+      "max_condition": 3.092149673478291,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.053344461305911625
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "fine",
+      "neighbors": 16,
+      "upper": false,
+      "quadratic_RMS": 0.00068709919198861,
+      "max_condition": 3.0921496734783953,
+      "outside_centroid_hull": 0,
+      "expanded_stencils": 0,
+      "maximum_neighbors": 16,
+      "maximum_neighbor_distance": 0.05334446128815482
+    }
+  ],
+  "pairs": [
+    {
+      "study": "chord_resolved",
+      "neighbors": 8,
+      "pair": "coarse to medium",
+      "Cp_RMS": 0.016384738480344056,
+      "Cp_p95": 0.026548594867335903
+    },
+    {
+      "study": "chord_resolved",
+      "neighbors": 8,
+      "pair": "medium to fine",
+      "Cp_RMS": 0.014615606225446444,
+      "Cp_p95": 0.0303986328145708
+    },
+    {
+      "study": "chord_resolved",
+      "neighbors": 16,
+      "pair": "coarse to medium",
+      "Cp_RMS": 0.013457656677825211,
+      "Cp_p95": 0.023137011921556906
+    },
+    {
+      "study": "chord_resolved",
+      "neighbors": 16,
+      "pair": "medium to fine",
+      "Cp_RMS": 0.012784263852385427,
+      "Cp_p95": 0.023742301122944173
+    },
+    {
+      "study": "uniform_span_arc",
+      "neighbors": 8,
+      "pair": "coarse to medium",
+      "Cp_RMS": 0.023092092795403543,
+      "Cp_p95": 0.04368655647326174
+    },
+    {
+      "study": "uniform_span_arc",
+      "neighbors": 8,
+      "pair": "medium to fine",
+      "Cp_RMS": 0.018253882727187483,
+      "Cp_p95": 0.035628533298409426
+    },
+    {
+      "study": "uniform_span_arc",
+      "neighbors": 16,
+      "pair": "coarse to medium",
+      "Cp_RMS": 0.022098353801739988,
+      "Cp_p95": 0.04207551605814049
+    },
+    {
+      "study": "uniform_span_arc",
+      "neighbors": 16,
+      "pair": "medium to fine",
+      "Cp_RMS": 0.017331513170112545,
+      "Cp_p95": 0.03613175737856339
+    }
+  ],
+  "neighbor_sensitivity": [
+    {
+      "study": "chord_resolved",
+      "level": "coarse",
+      "Cp_RMS_8_vs_16": 0.007632105254922829
+    },
+    {
+      "study": "chord_resolved",
+      "level": "medium",
+      "Cp_RMS_8_vs_16": 0.004413749760142767
+    },
+    {
+      "study": "chord_resolved",
+      "level": "fine",
+      "Cp_RMS_8_vs_16": 0.0048306262984915615
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "coarse",
+      "Cp_RMS_8_vs_16": 0.008914946369847885
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "medium",
+      "Cp_RMS_8_vs_16": 0.007823059022549893
+    },
+    {
+      "study": "uniform_span_arc",
+      "level": "fine",
+      "Cp_RMS_8_vs_16": 0.00572020148940279
+    }
+  ],
+  "note": "Supplemental affine reconstruction of saved Cp only. No solver or force changes. No new convergence acceptance and no subtraction from raw errors. Different neighbor counts expose reconstruction sensitivity."
+}

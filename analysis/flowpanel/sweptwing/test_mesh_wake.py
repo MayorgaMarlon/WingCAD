@@ -6,6 +6,14 @@ from analysis.flowpanel.sweptwing.wake_forces import trefftz
 
 
 class MeshWakeTests(unittest.TestCase):
+    def test_uniform_spacing_refines_nested_intervals(self):
+        coarse=stations(16,'uniform')
+        fine=stations(32,'uniform')
+        np.testing.assert_allclose(np.diff(coarse),1/16)
+        np.testing.assert_allclose(fine[::2],coarse)
+        self.assertEqual(coarse[0],0)
+        self.assertEqual(coarse[-1],1)
+
     def test_closed_tip_manifold(self):
         nc,ns=16,4
         angle=np.arange(nc)*2*np.pi/nc

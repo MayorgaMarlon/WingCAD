@@ -1,0 +1,65 @@
+{
+  "constant_consistent": {
+    "Cp_validation_passed": true,
+    "finest": {
+      "constant_response_max": 7.105427357601002e-15,
+      "Cp_max": 0.9958458010071964,
+      "Cp_min": -1.3648891718186462,
+      "method": "constant_consistent",
+      "velocity_vector_RMS_error": 0.02227162710867872,
+      "Cp_RMS_error": 0.04195346065243861,
+      "principal_normal_RMS": 1.1505281441213465e-13,
+      "panels": 5120,
+      "Cp_max_error": 0.3317626342251434,
+      "velocity_normal_RMS": 1.150405251021253e-13
+    }
+  },
+  "least_squares": {
+    "Cp_validation_passed": true,
+    "finest": {
+      "constant_response_max": 7.105427357601002e-15,
+      "Cp_max": 0.9958402151266686,
+      "Cp_min": -1.2518677046722178,
+      "method": "least_squares",
+      "velocity_vector_RMS_error": 0.012471517824075823,
+      "Cp_RMS_error": 0.03073209439181491,
+      "principal_normal_RMS": 1.1505281441213465e-13,
+      "panels": 5120,
+      "Cp_max_error": 0.09853866695477054,
+      "velocity_normal_RMS": 1.1505247488687403e-13
+    }
+  },
+  "native": {
+    "Cp_validation_passed": true,
+    "finest": {
+      "constant_response_max": 7.105427357601002e-15,
+      "Cp_max": 0.9958458010071967,
+      "Cp_min": -1.3648891718186422,
+      "method": "native",
+      "velocity_vector_RMS_error": 0.022271627108678745,
+      "Cp_RMS_error": 0.04195346065243875,
+      "principal_normal_RMS": 1.1505281441213465e-13,
+      "panels": 5120,
+      "Cp_max_error": 0.3317626342251434,
+      "velocity_normal_RMS": 1.1504970218193507e-13
+    }
+  },
+  "tangent_consistent": {
+    "Cp_validation_passed": true,
+    "finest": {
+      "constant_response_max": 7.105427357601002e-15,
+      "Cp_max": 0.9958116813389609,
+      "method": "tangent_consistent",
+      "velocity_vector_RMS_error": 0.013970168417198139,
+      "fallback_cells": 0,
+      "Cp_RMS_error": 0.032453356813818196,
+      "panels": 5120,
+      "velocity_normal_RMS": 1.150508729156445e-13,
+      "Cp_min": -1.2758009875556588,
+      "condition_limit": 100.0,
+      "principal_normal_RMS": 1.1505281441213465e-13,
+      "maximum_retained_condition": 1.290695761411197,
+      "Cp_max_error": 0.10624711296616152
+    }
+  }
+}

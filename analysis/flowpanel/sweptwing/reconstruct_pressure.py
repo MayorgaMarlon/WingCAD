@@ -30,11 +30,19 @@ def load_fields(path):
     return nodes,cells,fields
 
 
-def gradient(nodes,cells,gamma,te_nodes,normal_sign=1,order=1,rings=2,adaptive=False,diagnostics=None,free_intercept=False,unfold=False):
+def gradient(nodes,cells,gamma,te_nodes,normal_sign=1,order=1,rings=2,adaptive=False,diagnostics=None,free_intercept=False,unfold=False,boundary_quadratic=False,ambient_affine=False,conditioned_ambient=False,condition_limit=100.):
     assert order in (1,2) and rings>=2
     assert not adaptive or (order==2 and rings<=6)
+    if boundary_quadratic and (order != 1 or rings != 2 or adaptive or free_intercept or unfold):
+        raise ValueError('Boundary quadratic experiment requires the unchanged linear interior method')
+    if ambient_affine and conditioned_ambient:
+        raise ValueError('Choose one ambient reconstruction')
+    if conditioned_ambient and (not np.isfinite(condition_limit) or condition_limit<=1):
+        raise ValueError('Condition limit must be finite and greater than one')
+    if (ambient_affine or conditioned_ambient) and (order != 1 or rings != 2 or adaptive or free_intercept or unfold or boundary_quadratic):
+        raise ValueError('Ambient affine reconstruction must be evaluated separately')
     stats=diagnostics if diagnostics is not None else {}
-    stats.update(expanded_stencil_cells=0,linear_fallback_cells=0,maximum_candidate_condition=0.)
+    stats.update(expanded_stencil_cells=0,linear_fallback_cells=0,maximum_candidate_condition=0.,truncated_stencils=0)
     triangles=nodes[cells];centers=triangles.mean(axis=1)
     vectors=np.cross(triangles[:,1]-triangles[:,0],triangles[:,2]-triangles[:,0])
     areas=np.linalg.norm(vectors,axis=1)/2;normals=vectors/(2*areas[:,None])
@@ -51,8 +59,12 @@ def gradient(nodes,cells,gamma,te_nodes,normal_sign=1,order=1,rings=2,adaptive=F
         elif len(neighbors)==2:
             i,j=neighbors;adjacency[i].append(j);adjacency[j].append(i)
             shared[i,j]=shared[j,i]=(a,b)
+    boundary={i for edge,ids in edges.items() if len(ids)==1 for i in ids}
+    stats['boundary_quadratic_cells']=len(boundary) if boundary_quadratic else 0
     result=np.zeros_like(centers);conditions=[]
     for i in range(len(cells)):
+        local_order=2 if boundary_quadratic and i in boundary else order
+        local_rings=3 if boundary_quadratic and i in boundary else rings
         seen={i};frontier={i}
         transforms={i:(np.eye(3),np.zeros(3))}
         tangent=triangles[i,1]-triangles[i,0];tangent/=np.linalg.norm(tangent)
@@ -67,6 +79,21 @@ def gradient(nodes,cells,gamma,te_nodes,normal_sign=1,order=1,rings=2,adaptive=F
             displacement=centers[neighbors]-centers[i]
             if unfold:
                 displacement=np.array([transforms[j][0]@centers[j]+transforms[j][1]-centers[i] for j in neighbors])
+            if ambient_affine or conditioned_ambient:
+                # Fit a smooth ambient extension before tangent projection.
+                # Isotropic distance weighting preserves rotation invariance.
+                # Rank-two planar stencils use the minimum-norm solution.
+                weight=1/np.maximum(np.linalg.norm(displacement,axis=1),1e-15)
+                matrix=displacement*weight[:,None]
+                cutoff=1/condition_limit if conditioned_ambient else 1e-12
+                slope,_,rank,singular=np.linalg.lstsq(matrix,(gamma[neighbors]-gamma[i])*weight,rcond=cutoff)
+                if rank<2:return None,float('inf')
+                if conditioned_ambient and rank<np.count_nonzero(singular>singular[0]*1e-12):
+                    stats['truncated_stencils']+=1
+                condition=float(singular[0]/singular[rank-1])
+                stats['maximum_candidate_condition']=max(stats['maximum_candidate_condition'],condition)
+                slope-=normals[i]*(slope@normals[i])
+                return -.5*normal_sign*slope,condition
             design=np.column_stack((displacement@tangent,displacement@bitangent))
             scale=np.sqrt(np.mean(design**2,axis=0));assert min(scale)>1e-15
             weight=1/np.maximum(np.linalg.norm(displacement,axis=1),1e-15)
@@ -92,7 +119,7 @@ def gradient(nodes,cells,gamma,te_nodes,normal_sign=1,order=1,rings=2,adaptive=F
             return -.5*normal_sign*(slope[0]*tangent+slope[1]*bitangent),condition
 
         used=0
-        for ring in range(1,(6 if adaptive else rings)+1):
+        for ring in range(1,(6 if adaptive else local_rings)+1):
             following=set()
             for k in sorted(frontier):
                 for j in sorted(adjacency[k]):
@@ -109,8 +136,8 @@ def gradient(nodes,cells,gamma,te_nodes,normal_sign=1,order=1,rings=2,adaptive=F
                         transforms[j]=(rk@rotation,rk@(anchor-rotation@anchor)+tk)
             seen.update(following);frontier=following
             if ring==2:linear_neighbors=sorted(seen-{i})
-            if ring<rings:continue
-            value,condition=fit(sorted(seen-{i}),order);used=ring
+            if ring<local_rings:continue
+            value,condition=fit(sorted(seen-{i}),local_order);used=ring
             if not adaptive or (value is not None and condition<=1000):break
         if adaptive and (value is None or condition>1000):
             value,condition=fit(linear_neighbors,1);stats['linear_fallback_cells']+=1
@@ -183,7 +210,7 @@ def process(study,output,append=False,order=1,rings=2,adaptive=False,free_interc
                       recovered_nodal_potential=recovered,
                       quad_potential=quad,
                       unfolded_stencil=unfold,
-                      experimental_reconstruction=(order==2 or free_intercept or recovered or quad or unfold),
+                      experimental_reconstruction=(order==2 or rings!=2 or adaptive or free_intercept or recovered or quad or unfold),
                       parent_solution_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
                       maximum_scaled_gradient_condition=condition,
                       normal_velocity_max_mps=float(np.max(abs(np.sum(principal*normals,axis=1)))))

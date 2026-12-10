@@ -1,0 +1,102 @@
+{
+  "WingCAD": {
+    "interior_RMS": 0.02895800525884801,
+    "bands": [
+      {
+        "x_min": 0.01,
+        "x_max": 0.05,
+        "rms": 0.0582403645618661,
+        "squared_error_share_percent": 16.714581930689686
+      },
+      {
+        "x_min": 0.05,
+        "x_max": 0.2,
+        "rms": 0.024710075360146834,
+        "squared_error_share_percent": 11.433497079148314
+      },
+      {
+        "x_min": 0.2,
+        "x_max": 0.8,
+        "rms": 0.020380257734986123,
+        "squared_error_share_percent": 29.88268028788892
+      },
+      {
+        "x_min": 0.8,
+        "x_max": 0.99,
+        "rms": 0.042123190971902154,
+        "squared_error_share_percent": 41.96924070227309
+      }
+    ],
+    "paired_triangle_differences": {
+      "coarse": {
+        "median_jump": 0.03308142694407312,
+        "p95_jump": 0.10330541191430397,
+        "rms_jump": 0.05184495193979899,
+        "median_center_separation_m": 0.03669770851007402
+      },
+      "medium": {
+        "median_jump": 0.028823177359111884,
+        "p95_jump": 0.10298892177025373,
+        "rms_jump": 0.05175382008420065,
+        "median_center_separation_m": 0.024462081522935098
+      },
+      "fine": {
+        "median_jump": 0.016484548065038324,
+        "p95_jump": 0.0975243845641697,
+        "rms_jump": 0.046444796554638984,
+        "median_center_separation_m": 0.016304912985440442
+      }
+    },
+    "note": "Paired differences include real spatial variation; these statistics alone do not prove oscillations or their cause."
+  },
+  "Official": {
+    "interior_RMS": 0.0314252335527875,
+    "bands": [
+      {
+        "x_min": 0.01,
+        "x_max": 0.05,
+        "rms": 0.06608684644420196,
+        "squared_error_share_percent": 18.27501167185666
+      },
+      {
+        "x_min": 0.05,
+        "x_max": 0.2,
+        "rms": 0.03429739108639132,
+        "squared_error_share_percent": 18.703951764449528
+      },
+      {
+        "x_min": 0.2,
+        "x_max": 0.8,
+        "rms": 0.01609857520458068,
+        "squared_error_share_percent": 15.83271313892355
+      },
+      {
+        "x_min": 0.8,
+        "x_max": 0.99,
+        "rms": 0.0484710973611309,
+        "squared_error_share_percent": 47.18832342477025
+      }
+    ],
+    "paired_triangle_differences": {
+      "coarse": {
+        "median_jump": 0.042039441893471086,
+        "p95_jump": 0.1076712827892541,
+        "rms_jump": 0.05715907325259075,
+        "median_center_separation_m": 0.046277525237263806
+      },
+      "medium": {
+        "median_jump": 0.03481259428448802,
+        "p95_jump": 0.10635920224904782,
+        "rms_jump": 0.05611966600495918,
+        "median_center_separation_m": 0.027264585368763233
+      },
+      "fine": {
+        "median_jump": 0.0207159472740866,
+        "p95_jump": 0.10465995870668007,
+        "rms_jump": 0.049240033689890994,
+        "median_center_separation_m": 0.01828757597165745
+      }
+    },
+    "note": "Paired differences include real spatial variation; these statistics alone do not prove oscillations or their cause."
+  }
+}

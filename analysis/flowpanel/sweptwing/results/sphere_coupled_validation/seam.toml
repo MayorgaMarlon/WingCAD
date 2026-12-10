@@ -1,0 +1,53 @@
+same_potential = true
+note = "Artificial partition of a smooth closed sphere; no split-body re-solve. This does not reproduce the wing root crease or its trailing edge."
+same_geometry = true
+same_principal_velocity = true
+
+[[cases]]
+method = "native"
+joined_Cp_RMS = 0.11704390032286875
+panels = 320
+topology_change_Cp_RMS = 0.11622487631319436
+seam_split_Cp_RMS = 0.3392456928632425
+split_Cp_RMS = 0.1722492645770128
+seam_joined_Cp_RMS = 0.08568716421354039
+[[cases]]
+method = "least_squares"
+joined_Cp_RMS = 0.08939812952711712
+panels = 320
+topology_change_Cp_RMS = 0.02281451697919471
+seam_split_Cp_RMS = 0.08653280565621288
+split_Cp_RMS = 0.09085841192919408
+seam_joined_Cp_RMS = 0.0774675501620861
+[[cases]]
+method = "native"
+joined_Cp_RMS = 0.0689423823535962
+panels = 1280
+topology_change_Cp_RMS = 0.06909683169997677
+seam_split_Cp_RMS = 0.2003535882755362
+split_Cp_RMS = 0.0990172260290244
+seam_joined_Cp_RMS = 0.050498037105316695
+[[cases]]
+method = "least_squares"
+joined_Cp_RMS = 0.052731216469402466
+panels = 1280
+topology_change_Cp_RMS = 0.007321431710040108
+seam_split_Cp_RMS = 0.04817050716961897
+split_Cp_RMS = 0.05322825724390683
+seam_joined_Cp_RMS = 0.04357889275374441
+[[cases]]
+method = "native"
+joined_Cp_RMS = 0.04195346065243873
+panels = 5120
+topology_change_Cp_RMS = 0.03667161751517285
+seam_split_Cp_RMS = 0.10384590449026357
+split_Cp_RMS = 0.05607328703067528
+seam_joined_Cp_RMS = 0.030681200942102478
+[[cases]]
+method = "least_squares"
+joined_Cp_RMS = 0.03073209439181489
+panels = 5120
+topology_change_Cp_RMS = 0.0027372790879860672
+seam_split_Cp_RMS = 0.027524883482311475
+split_Cp_RMS = 0.03090707760753654
+seam_joined_Cp_RMS = 0.026094444667310496

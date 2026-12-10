@@ -31,9 +31,9 @@ class AnalysisPlots(QWidget):
         layout=QVBoxLayout(self)
         self.title=QLabel();layout.addWidget(self.title)
         self.pages=QTabWidget();layout.addWidget(self.pages,1)
-        note=QLabel('Saved WingCAD run only. No reference or experimental overlays. '
+        self.note=QLabel('Selected saved run only. No comparison or experimental overlays. '
                     'Raw panel values; no smoothing. Preliminary: convergence is not established.')
-        note.setWordWrap(True);layout.addWidget(note)
+        self.note.setWordWrap(True);layout.addWidget(self.note)
         export=QPushButton('Open PNG and CSV files')
         export.clicked.connect(lambda: QDesktopServices.openUrl(QUrl.fromLocalFile(str(self.folder))))
         layout.addWidget(export)
@@ -41,6 +41,7 @@ class AnalysisPlots(QWidget):
     def load(self,folder):
         data=json.loads((folder/'manifest.json').read_text(encoding='utf-8'))
         self.folder=folder
+        self.note.setText(data.get('display_note','Selected saved run only. No comparison or experimental overlays. Raw panel values; no smoothing. Preliminary: convergence is not established.'))
         self.title.setText(data['title']);self.title.setToolTip(data['run']+'\n'+data['method'])
         while self.pages.count():
             widget=self.pages.widget(0);self.pages.removeTab(0);widget.deleteLater()

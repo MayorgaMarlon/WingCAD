@@ -1,0 +1,66 @@
+{
+  "same_resolution_comparisons": [
+    {
+      "level": "coarse",
+      "panels": 3072,
+      "CL_original": 0.25007999102676687,
+      "CL_flipped": 0.25172644128417293,
+      "CD_original": 0.00490919993055234,
+      "CD_flipped": 0.005215258642821915,
+      "CL_signed_percent": 0.6583694483697666,
+      "CD_signed_percent": 6.234390870186846,
+      "Cp_difference_RMS": 0.03590198486505089,
+      "Cp_difference_p95": 0.06225510287197131
+    },
+    {
+      "level": "medium",
+      "panels": 6912,
+      "CL_original": 0.25569713148993056,
+      "CL_flipped": 0.2577964272833332,
+      "CD_original": 0.00503277623313961,
+      "CD_flipped": 0.006030551267795003,
+      "CL_signed_percent": 0.8210087384125764,
+      "CD_signed_percent": 19.825539392856093,
+      "Cp_difference_RMS": 0.02587502290277596,
+      "Cp_difference_p95": 0.055057835304436545
+    },
+    {
+      "level": "fine",
+      "panels": 15552,
+      "CL_original": 0.2602530777715548,
+      "CL_flipped": 0.26414824848487245,
+      "CD_original": 0.005537009345077612,
+      "CD_flipped": 0.007155082670485548,
+      "CL_signed_percent": 1.4966857439959735,
+      "CD_signed_percent": 29.222875103983693,
+      "Cp_difference_RMS": 0.023762056086823313,
+      "Cp_difference_p95": 0.05633173105873147
+    }
+  ],
+  "flipped_refinement": [
+    {
+      "old": "coarse",
+      "new": "medium",
+      "metrics": {
+        "CL_relative_percent": 2.4113422365145576,
+        "CD_relative_percent": 15.632832057049084,
+        "Cp_rms": 0.0371990397678195,
+        "Cp_p95": 0.061684007955375986
+      },
+      "passed": false
+    },
+    {
+      "old": "medium",
+      "new": "fine",
+      "metrics": {
+        "CL_relative_percent": 2.463890313948469,
+        "CD_relative_percent": 18.64724057145304,
+        "Cp_rms": 0.026589698328745175,
+        "Cp_p95": 0.04998967281824651
+      },
+      "passed": false
+    }
+  ],
+  "convergence_passed": false,
+  "note": "Re-solved strengths; identical nodes and planar surface. Both raw cell pressures retained. No smoothing."
+}

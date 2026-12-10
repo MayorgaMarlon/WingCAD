@@ -1,0 +1,90 @@
+{
+  "fixed_point_pairs": [
+    {
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "actual_velocity_change_RMS_mps": 13.03950909686606,
+      "raw_Cp_change_RMS": 0.3182001025101118,
+      "raw_Cp_change_p95": 0.7596760632669252,
+      "smooth_exact_change_RMS_mps": 22.322754256594234,
+      "smooth_approx_change_RMS_mps": 22.475701338948436
+    },
+    {
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "actual_velocity_change_RMS_mps": 17.589033811017792,
+      "raw_Cp_change_RMS": 1.2290739248213436,
+      "raw_Cp_change_p95": 0.4800173415189981,
+      "smooth_exact_change_RMS_mps": 9.431995839811483,
+      "smooth_approx_change_RMS_mps": 9.682460503070695
+    }
+  ],
+  "coefficients": [
+    {
+      "case": "c36_s16",
+      "panels": 4608,
+      "CL": 0.253949657345663,
+      "CD": 0.005065905814840752,
+      "CL_difference_percent": -6.485150559998132,
+      "CD_difference_percent": -23.219457250562357
+    },
+    {
+      "case": "c36_s24",
+      "panels": 6912,
+      "CL": 0.25569713148993056,
+      "CD": 0.00503277623313961,
+      "CL_difference_percent": -5.841657738588079,
+      "CD_difference_percent": -23.7215801397451
+    },
+    {
+      "case": "c36_s36",
+      "panels": 10368,
+      "CL": 0.2540541594065324,
+      "CD": 0.0033267172418525066,
+      "CL_difference_percent": -6.446668545135347,
+      "CD_difference_percent": -49.57917404325507
+    }
+  ],
+  "reference": {
+    "Cp_max": 0.662232359525093,
+    "panels": 2880,
+    "speed_mps": 30.0,
+    "CD_inviscid": 0.006597903105963465,
+    "source_sha256": "943be6f413f051f67df493e75477dfb79132978622992a1784c05093f9bfe3c1",
+    "span_intervals": 15,
+    "reference_nodes_used": true,
+    "flowpanel_version": "2.0.0",
+    "note": "Official geometry and pressure; only resolution changes. In-place LU validated by identity control.",
+    "density_kg_m3": 1.225,
+    "aoa_deg": 4.2,
+    "contour_intervals": 48,
+    "pressure_reconstruction": "legacy_flowpanel",
+    "Cp_min": -1.2597038868626385,
+    "CL": 0.2715607829840911
+  },
+  "preparation": {
+    "cases": [
+      {
+        "case": "c36_s16",
+        "source": "exports\\flowpanel\\weber\\uniform_span_cross\\c36_s16\\results\\wing_C.vtk",
+        "sha256": "5e8dfb24e1bf34d6b17a1cc033ab2ad54485696516d964520fef87c0be28333f",
+        "max_target_plane_distance_m": 1.704365815147213e-16
+      },
+      {
+        "case": "c36_s24",
+        "source": "exports\\flowpanel\\weber\\uniform_span_arc\\medium\\results\\wing_C.vtk",
+        "sha256": "64eeca5941e750fd0b8edfa5612e094aed1c2d200770e431e942082c0a0790cf",
+        "max_target_plane_distance_m": 1.214306433183765e-16
+      },
+      {
+        "case": "c36_s36",
+        "source": "exports\\flowpanel\\weber\\uniform_span_cross\\c36_s36\\results\\wing_C.vtk",
+        "sha256": "2a7e23049c4f312a55b085e69505fa34105bec96e862b44bb027a5f5fd82333d",
+        "max_target_plane_distance_m": 1.597029800071148e-16
+      }
+    ],
+    "targets": 2322,
+    "target_sha256": "8f1d1261972ee726eeb51b502dcd66438a856127848b2635a3421800fd2a6099"
+  },
+  "note": "Fixed-point Cp is a diagnostic Bernoulli evaluation, with original piecewise-constant gradients and no new TE averaging. CL/CD are unchanged original full-panel force integrals, not reintegrated from these targets. Fixed targets do not cure discontinuous discrete fields or prove convergence. Reference uses the official geometry/mesh and native pressure method; WingCAD uses independent CAD and LS pressure."
+}

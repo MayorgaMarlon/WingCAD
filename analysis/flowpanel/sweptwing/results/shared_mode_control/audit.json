@@ -1,0 +1,18 @@
+{
+  "results": {
+    "shared_gradient_RMS_mps": 11.159152337373419,
+    "note": "Exact fixed-mesh linear velocity decomposition including original wake. Neither mode is independently a solved flow; no pressure/force superposition or convergence claim.",
+    "difference_total_RMS_mps": 5.917740169598467,
+    "linearity_max_mps": 9.492850949754938e-12,
+    "targets": 576,
+    "shared_induced_RMS_mps": 12.452735980444706,
+    "shared_total_RMS_mps": 8.763869803862331,
+    "principal_replay_max_mps": 4.827027666465256e-12
+  },
+  "provenance": {
+    "source": "exports\\flowpanel\\weber\\uniform_span_arc\\medium\\results\\wing_C.vtk",
+    "sha256": "64eeca5941e750fd0b8edfa5612e094aed1c2d200770e431e942082c0a0790cf",
+    "targets": 576,
+    "pairing_max_distance_m": 1.7543300145916874e-11
+  }
+}

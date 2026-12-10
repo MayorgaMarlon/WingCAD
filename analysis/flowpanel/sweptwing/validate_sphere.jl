@@ -60,5 +60,7 @@ function validate(output)
     @assert passed "Sphere pressure validation failed; do not infer wing pressure accuracy"
 end
 
-length(ARGS)==1 || error("Usage: validate_sphere.jl OUTPUT.toml")
-validate(abspath(ARGS[1]))
+if abspath(PROGRAM_FILE)==@__FILE__
+    length(ARGS)==1 || error("Usage: validate_sphere.jl OUTPUT.toml")
+    validate(abspath(ARGS[1]))
+end

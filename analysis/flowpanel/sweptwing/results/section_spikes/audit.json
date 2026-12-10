@@ -1,0 +1,150 @@
+{
+  "source": "exports\\flowpanel\\gui_weber_validation\\coarse\\runs\\fd358acda60c4b1799e9f3f8248b3843\\results\\wing_C.vtk",
+  "sha256": "72d2e9b1b633e407316048ccb159a70e8afb91f686d72f26ab7d3b520ec9d1a5",
+  "sections": [
+    {
+      "eta": 0.041,
+      "surface": 0,
+      "panels": 96,
+      "interior_turns": 34,
+      "max_saved_vs_Bernoulli_Cp": 0.00405910059859127,
+      "Cp_last_panels": [
+        0.15220175586766205,
+        0.13100100690152283,
+        0.14103737081666257,
+        0.05286876704201048,
+        0.0979917336348165,
+        -0.1464068008355328
+      ],
+      "last_cell_ids": [
+        5755,
+        5754,
+        5757,
+        5756,
+        5759,
+        5758
+      ]
+    },
+    {
+      "eta": 0.041,
+      "surface": 1,
+      "panels": 96,
+      "interior_turns": 40,
+      "max_saved_vs_Bernoulli_Cp": 0.00405910059859127,
+      "Cp_last_panels": [
+        0.17753615970666103,
+        0.1434717022445805,
+        0.16380588835238274,
+        0.06306392043440545,
+        0.11655466473187558,
+        -0.1464068008355328
+      ],
+      "last_cell_ids": [
+        5573,
+        5572,
+        5571,
+        5570,
+        5569,
+        5568
+      ]
+    },
+    {
+      "eta": 0.163,
+      "surface": 0,
+      "panels": 96,
+      "interior_turns": 56,
+      "max_saved_vs_Bernoulli_Cp": 0.0031816090850219636,
+      "Cp_last_panels": [
+        0.13148725158521657,
+        0.11354908716446332,
+        0.12112919197459769,
+        0.039696637660719625,
+        0.08092381547211458,
+        -0.15580872975410187
+      ],
+      "last_cell_ids": [
+        5371,
+        5370,
+        5373,
+        5372,
+        5375,
+        5374
+      ]
+    },
+    {
+      "eta": 0.163,
+      "surface": 1,
+      "panels": 96,
+      "interior_turns": 60,
+      "max_saved_vs_Bernoulli_Cp": 0.0031816090850217416,
+      "Cp_last_panels": [
+        0.15004947439080785,
+        0.12250438027124298,
+        0.13801753553812013,
+        0.0471936190172737,
+        0.09478913558081237,
+        -0.15580872975410187
+      ],
+      "last_cell_ids": [
+        5189,
+        5188,
+        5187,
+        5186,
+        5185,
+        5184
+      ]
+    }
+  ],
+  "last_panel_jumps": [
+    {
+      "eta": 0.041,
+      "surface": 0,
+      "from_cell": 5759,
+      "to_cell": 5758,
+      "delta_Cp": -0.24439853447034932,
+      "principal_contribution": -0.09715592849755862,
+      "gradient_contribution": -0.15130170657138184,
+      "Kutta_contribution": 0.004059100598591159,
+      "normal_angle_deg": 0.0,
+      "share_edge": true
+    },
+    {
+      "eta": 0.041,
+      "surface": 1,
+      "from_cell": 5569,
+      "to_cell": 5568,
+      "delta_Cp": -0.2629614655674084,
+      "principal_contribution": -0.10087421749625751,
+      "gradient_contribution": -0.15802814747255992,
+      "Kutta_contribution": -0.004059100598591145,
+      "normal_angle_deg": 0.0,
+      "share_edge": true
+    },
+    {
+      "eta": 0.163,
+      "surface": 0,
+      "from_cell": 5375,
+      "to_cell": 5374,
+      "delta_Cp": -0.23673254522621645,
+      "principal_contribution": -0.09153049842724392,
+      "gradient_contribution": -0.14838365588399444,
+      "Kutta_contribution": 0.0031816090850219636,
+      "normal_angle_deg": 0.0,
+      "share_edge": true
+    },
+    {
+      "eta": 0.163,
+      "surface": 1,
+      "from_cell": 5185,
+      "to_cell": 5184,
+      "delta_Cp": -0.25059786533491424,
+      "principal_contribution": -0.09429005960388409,
+      "gradient_contribution": -0.15312619664600896,
+      "Kutta_contribution": -0.0031816090850215195,
+      "normal_angle_deg": 0.0,
+      "share_edge": true
+    }
+  ],
+  "gradient_reproduction_max": 1.7845280808614916e-11,
+  "note": "Exact adjacent-cell Bernoulli difference decomposition. Contributions are not independent physical errors. No field has been altered."
+}

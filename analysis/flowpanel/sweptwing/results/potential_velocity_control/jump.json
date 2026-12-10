@@ -1,0 +1,22 @@
+[
+  {
+    "old": "c24_s24",
+    "new": "c36_s24",
+    "jump_change_RMS_over_Vc": 0.0019179749799582324
+  },
+  {
+    "old": "c36_s24",
+    "new": "c54_s24",
+    "jump_change_RMS_over_Vc": 0.001274182623776889
+  },
+  {
+    "old": "c36_s16",
+    "new": "c36_s24",
+    "jump_change_RMS_over_Vc": 0.002813602017067333
+  },
+  {
+    "old": "c36_s24",
+    "new": "c36_s36",
+    "jump_change_RMS_over_Vc": 0.002335869319974001
+  }
+]

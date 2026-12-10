@@ -1,0 +1,46 @@
+{
+  "note": "Same physical target coordinates for all meshes; constant strength and zero surface gradient. No aerodynamic solve.",
+  "targets": 2322,
+  "cases": [
+    {
+      "boundary_edges": 144,
+      "case": "c36_s16",
+      "surface_boundary_max_difference_mps": 3.0261869399250685e-12,
+      "fixed_target_difference_from_first_RMS_mps": 0.0,
+      "panels": 4608,
+      "wake_max_mps": 1.674216321134736e-13,
+      "cancellation_passed": true
+    },
+    {
+      "boundary_edges": 144,
+      "case": "c36_s24",
+      "surface_boundary_max_difference_mps": 2.2517543385447425e-12,
+      "fixed_target_difference_from_first_RMS_mps": 3.5218945177792983e-13,
+      "panels": 6912,
+      "wake_max_mps": 8.482103908136196e-14,
+      "cancellation_passed": true
+    },
+    {
+      "boundary_edges": 144,
+      "case": "c36_s36",
+      "surface_boundary_max_difference_mps": 3.5750291615954666e-12,
+      "fixed_target_difference_from_first_RMS_mps": 4.005731829405299e-13,
+      "panels": 10368,
+      "wake_max_mps": 1.4344081478157023e-13,
+      "cancellation_passed": true
+    }
+  ],
+  "successive_pairs": [
+    {
+      "old": "c36_s16",
+      "new": "c36_s24",
+      "RMS_velocity_difference_mps": 3.5218945177792983e-13
+    },
+    {
+      "old": "c36_s24",
+      "new": "c36_s36",
+      "RMS_velocity_difference_mps": 3.4656801767538487e-13
+    }
+  ],
+  "medium_centroid_reproduction_max_mps": 4.53681536782824e-12
+}

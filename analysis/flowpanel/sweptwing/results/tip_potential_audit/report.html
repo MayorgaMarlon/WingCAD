@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Potencial y presión en las puntas</title>
+<style>body{font:16px system-ui;max-width:1200px;margin:30px auto;padding:15px;color:#183047}img{width:100%}td,th{padding:10px;border-bottom:1px solid #ccc}table{border-collapse:collapse}</style>
+<h1>Separación del error de reconstrucción y del potencial resuelto</h1>
+<p>Cuatro mallas reales del ala Weber, con 54 divisiones de cuerda por superficie y
+16, 24, 36 y 54 divisiones por semiala. Misma geometría y condiciones. No se calcula
+una nueva solución aerodinámica ni se modifica el simulador.</p>
+<p>Sobre sus triángulos se evalúan dos potenciales analíticos: uno afín y otro sinusoidal.
+Se compara el gradiente lineal actual con la derivada analítica proyectada al plano
+de cada triángulo. La zona de punta es |2y/b| &gt; 0,95; el RMS se pondera por área.
+Los errores de velocidad se normalizan por V, no por el gradiente exacto.</p>
+<table><tr><th>Paneles</th><th>Error RMS campo suave / V</th><th>Máximo |ΔGamma|/(distancia × V) en el stencil del Cp mínimo</th><th>Cp mínimo resuelto</th></tr><tr><td>6912</td><td>0.2429%</td><td>1.9452</td><td>-0.9743</td></tr><tr><td>10368</td><td>0.2270%</td><td>3.4731</td><td>-2.0762</td></tr><tr><td>15552</td><td>0.2198%</td><td>4.3528</td><td>-4.4076</td></tr><tr><td>23328</td><td>0.2162%</td><td>5.7247</td><td>-8.3531</td></tr></table>
+<img src="diagnostics.png" alt="Campos conocidos y campo resuelto">
+<h2>Interpretación y límites</h2>
+<p>El error RMS del campo suave disminuye de aproximadamente 0,243% a 0,216% de V.
+En cambio, crecen las diferencias espaciales del potencial aerodinámico antes de
+convertir velocidad a Cp. Esto descarta atribuir toda la sensibilidad sólo a la
+fórmula de presión o al orden del ajuste local.</p>
+<p>El máximo error del campo afín permanece cerca del 5% de V: la proyección entre
+triángulos con normales distintas también introduce error. La cuerda permanece fija,
+por lo que este ensayo no demuestra convergencia geométrica ni de gradiente en ambas direcciones.</p>
+<p>Los stencils examinados corresponden al mínimo de Cp de cada malla; sus ubicaciones
+pueden cambiar. Sus cocientes de diferencias no son una estimación del orden de convergencia.
+Una derivada creciente cerca de una arista abierta puede reflejar una singularidad del
+modelo ideal. Estos datos no demuestran por sí solos un fallo de la condición de contorno.</p>
+<p><strong>No se declara corregido el tratamiento de las puntas.</strong> La siguiente
+validación debe estudiar el potencial y las fuerzas integradas cerca de esa frontera
+con una familia de mallas equilibrada. Cambiar a puntas cerradas sería otro modelo
+y debe conservarse como diagnóstico separado, no sustituir silenciosamente la referencia abierta.</p>
+<p><a href="summary.csv">Resumen CSV</a> · <a href="worst_stencils.csv">Diferencias entre paneles</a> · <a href="audit.json">Datos y hashes</a></p></html>

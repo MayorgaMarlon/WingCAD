@@ -1,0 +1,13 @@
+F_maximum_absolute_difference = 0.0
+adapter_CL = 0.2715607829840911
+Ugradmu_maximum_absolute_difference = 0.0
+passed = true
+U_maximum_absolute_difference = 0.0
+adapter_CD = 0.006597903105963465
+CL_absolute_difference = 0.0
+official_CL = 0.2715607829840911
+official_source_sha256 = "943be6f413f051f67df493e75477dfb79132978622992a1784c05093f9bfe3c1"
+official_CD = 0.006597903105963465
+Cp_maximum_absolute_difference = 0.0
+normal_maximum_absolute_difference = 0.0
+CD_absolute_difference = 0.0

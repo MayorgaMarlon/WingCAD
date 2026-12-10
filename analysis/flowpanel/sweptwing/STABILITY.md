@@ -55,3 +55,44 @@ c72 span sequence no longer passes its last two pairs; this negative result is
 retained rather than ending the series at its earlier apparently stable level.
 The next unresolved task is the tip-region pressure discretization and then a
 new fixed-method refinement study; no solver change was adopted in this turn.
+
+
+## Additional span refinement
+
+The extension adds c36_s54 (15,552 panels) and c54_s54 (23,328 panels)
+to the existing c36 and c54 sequences, increasing the half-span interval
+count from 36 to 54 while holding each sequence's chord resolution fixed.
+It uses the unchanged CAD source, bounded spacing, mirrored triangulation,
+open tips, rigid wake and linear topology-aware pressure reconstruction.
+These are directional refinements, not a new simultaneous refinement beyond
+31,104 panels. The dense solver and available workstation memory limit larger
+simultaneous runs. No numerical method or acceptance threshold is changed.
+
+```powershell
+python analysis/flowpanel/sweptwing/prepare_ordered.py --connected --triangulation mirrored_shortest --spacing bounded --append --output exports/flowpanel/weber/stability_cross --resolutions c36_s54:36:54 c54_s54:54:54
+julia --startup-file=no --project=analysis/flowpanel analysis/flowpanel/sweptwing/solve_ordered.jl exports/flowpanel/weber/stability_cross/c36_s54 exports/flowpanel/weber/stability_cross/c54_s54
+python analysis/flowpanel/sweptwing/assess_stability.py --extended-span
+```
+
+The extended audit is saved separately in `results/stability_extended/`;
+`results/stability/` remains the original audit. It checks the same residual,
+force integration, geometry/condition provenance and pressure thresholds.
+
+### Completed extension results
+
+| Refinement | CL change (%) | CD change (%) | Cp RMS | Cp p95 | Pass |
+|---|---:|---:|---:|---:|---|
+| c36_s36 to c36_s54 | 0.646321 | 28.859500 | 0.021623 | 0.043431 | False |
+| c54_s36 to c54_s54 | 0.006618 | 9.464417 | 0.019967 | 0.041540 | False |
+
+Neither new pair meets all unchanged criteria. At chord=54, CL and interior
+Cp pass, but pressure drag changes by 9.46%, above the 5% limit. At chord=36,
+both drag and interior Cp RMS fail. Minimum Cp reaches -8.762702 and
+-8.353085 respectively. Both complete solutions pass the no-flow-through
+residual check (maximum residual below 1.7e-10 m/s). This confirms a resolved
+linear system, not mesh convergence. No reference values were used as targets.
+
+The [extended report](results/stability_extended/report.html) preserves all
+previous sequences, including failing pairs. Raw per-run pressure, pressure
+difference and span-loading PNG/CSV files are available in each new case's
+`results/plots` folder. The previous report and simulations are unchanged.

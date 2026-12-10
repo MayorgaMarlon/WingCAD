@@ -1,0 +1,28 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage{wingcad-aiaa}
+\begin{document}
+\begin{center}
+{\fontsize{24}{27}\selectfont\bfseries Development of an Open-Source Parametric CAD Framework and Aerodynamic Evaluation Using Panel Methods for Multidisciplinary Optimization of Wing Configurations\par}
+\vspace{12pt}
+Marlon Mayorga\textsuperscript{*}\\
+\textit{Escuela Politécnica Nacional, Quito, 170525, Ecuador}\\[8pt]
+Victor Alulema\textsuperscript{\ensuremath{\dagger}}\\
+\textit{Escuela Politécnica Nacional, Quito, 170525, Ecuador}\\
+\textit{KU Leuven, Sint-Katelijne-Waver, 2860, Belgium}\\[8pt]
+Esteban Valencia\textsuperscript{\S}\\
+\textit{Escuela Politécnica Nacional, Quito, 170525, Ecuador}
+\end{center}
+\begingroup
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}
+\footnotetext[1]{Undergraduate Student, Department of Mechanical Engineering, Laboratory of Unmanned Aerial Systems (LUAS-EPN) and Aeronáutica y Termofluidos Aplicada (ATA-EPN) Research Group.}
+\footnotetext[2]{Joint Ph.D. Student, Department of Mechanical Engineering, Laboratory of Unmanned Aerial Systems (LUAS-EPN) and Aeronáutica y Termofluidos Aplicada (ATA-EPN) Research Group, Escuela Politécnica Nacional; and EAVISE, PSI, Department of Electrical Engineering (ESAT), KU Leuven.}
+\footnotetext[4]{Associate Professor, Department of Mechanical Engineering, Laboratory of Unmanned Aerial Systems (LUAS-EPN) and Aeronáutica y Termofluidos Aplicada (ATA-EPN) Research Group.}
+\endgroup
+\vspace{8pt}
+\begin{list}{}{\setlength{\leftmargin}{.5in}\setlength{\rightmargin}{.5in}}
+\item[]\textbf{This paper presents WingCAD, a parametric modeling environment for aircraft configurations and aerodynamic evaluation using FLOWPanel. The tool integrates geometric construction with OpenCascade, project storage, case preparation, and results visualization. A reference wing with an RAE101 airfoil and 45\ensuremath{^{\circ}} sweep is studied through two workflows: execution of the original tutorial and independent geometry and mesh generation in WingCAD. The tests distinguish drag obtained by pressure integration from induced drag estimated in the Trefftz plane. Across a refinement series for the independent model, the latter reaches 0.004830, changing by 0.36\% relative to the preceding mesh. This global stabilization coexists with sensitivity in local pressure near the tips. A controlled airfoil-contour substitution changes wake drag by approximately 0.11\%, and therefore does not by itself explain the difference between workflows. The work establishes a reproducible basis for subsequently integrating a structural model and optimization algorithms.}
+\end{list}
+\vspace{8pt}
+\input{sections}
+\input{references}
+\end{document}

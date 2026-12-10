@@ -1,0 +1,36 @@
+<!doctype html><html lang="es"><meta charset="utf-8">
+<title>WingCAD: auditoría de presión en las puntas</title>
+<style>body{font:16px system-ui;max-width:1300px;margin:30px auto;padding:15px;color:#183047}
+table{border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #ccc}img{width:100%}</style>
+<h1>Auditoría de presión: seis mallas de WingCAD</h1>
+<p>Se analizan soluciones existentes, sin modificar la geometría, la circulación resuelta,
+la presión ni los coeficientes. No se usan datos de referencia como objetivo.</p>
+<h2>Comprobaciones</h2>
+<ul><li>Se reproduce Cp = 1 − |U|²/V² y el promedio de presión de los pares reales del borde de salida.</li>
+<li>Se reproducen las fuerzas de cada panel y sus coeficientes integrados.</li>
+<li>La reconstrucción Python del gradiente coincide con Julia en c54_s54:
+diferencia máxima de componentes 3,36 × 10⁻¹¹ m/s.</li></ul>
+<h2>Hallazgos</h2>
+<p>En estas seis mallas los mínimos están a 2y/b ≈ 0,999, cerca del borde de ataque
+(x/c entre 0,0166 y 0,0334). No son paneles del borde de salida.
+La corrección de Kutta aporta aproximadamente 0,0000007 a 0,0000021 en magnitud al CD total;
+no explica los cambios observados entre resoluciones.</p>
+<p>En c54_s54, la velocidad principal en el panel de Cp mínimo tiene módulo 0,788 V;
+el salto reconstruido mediante el gradiente tiene módulo 3,466 V.
+La descomposición de Cp es 0,378577 + 3,281037 − 12,012699 = −8,353085.
+El término cuadrático del gradiente domina ese mínimo.</p>
+<p><strong>Esto localiza la sensibilidad, pero no demuestra su causa ni resuelve la convergencia.</strong>
+La diferenciación del potencial resuelto y el comportamiento de una punta abierta deben distinguirse
+mediante pruebas controladas. Un pico puntual creciente no basta para declarar incorrecto el modelo;
+también deben estabilizarse las fuerzas integradas y la presión interior.</p>
+<h2>Datos originales</h2><div style="overflow:auto"><table><tr><th>case</th><th>panels</th><th>Cp_min</th><th>worst_eta</th><th>worst_xc</th><th>worst_principal_speed_ratio</th><th>worst_gradient_speed_ratio</th><th>CD_Kutta</th></tr><tr><td>c36_s36</td><td>10368</td><td>-4.831778</td><td>0.9990318</td><td>0.02578693</td><td>0.7647112</td><td>2.644123</td><td>-2.136578e-06</td></tr><tr><td>c36_s54</td><td>15552</td><td>-8.762702</td><td>0.9993702</td><td>0.01659692</td><td>0.7508444</td><td>3.490758</td><td>-2.094712e-06</td></tr><tr><td>c54_s36</td><td>15552</td><td>-4.407586</td><td>0.9990318</td><td>0.03064865</td><td>0.788542</td><td>2.541383</td><td>-1.095429e-06</td></tr><tr><td>c54_s54</td><td>23328</td><td>-8.353085</td><td>0.9993702</td><td>0.01731946</td><td>0.7883041</td><td>3.465934</td><td>-1.11156e-06</td></tr><tr><td>c72_s36</td><td>20736</td><td>-3.828556</td><td>0.9990318</td><td>0.03334896</td><td>0.7904843</td><td>2.381965</td><td>-6.927107e-07</td></tr><tr><td>c72_s54</td><td>31104</td><td>-7.537777</td><td>0.9993702</td><td>0.0221558</td><td>0.7976911</td><td>3.276959</td><td>-7.073175e-07</td></tr></table></div>
+<h2>Descomposición algebraica del arrastre</h2>
+<p>U = Uprincipal + Ugradmu. Se separan 1−|Uprincipal|²/V², el término cruzado,
+−|Ugradmu|²/V² y el cambio por Kutta. Estas contribuciones se suman al CD original;
+no representan fuerzas físicas independientes ni resultados alternativos.</p>
+<img src="pressure_terms.png" alt="Contribuciones al arrastre de presión">
+<h2>Siguiente comprobación necesaria</h2>
+<p>Verificar el gradiente unilateral en la frontera abierta con campos de potencial conocidos,
+y separar su error del de la circulación resuelta. Cualquier variante deberá evaluarse sobre
+la misma serie de mallas, sin recortar Cp ni eliminar paneles de la integración de fuerzas.</p>
+<p><a href="audit.csv">Tabla CSV</a> · <a href="audit.json">Datos y hashes de entrada</a></p></html>

@@ -1,0 +1,27 @@
+% Layout adapted to the supplied AIAA formatting instructions.
+% This is a local layout package, not the official AIAA class.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{wingcad-aiaa}[2026/11/12 WingCAD article layout]
+\RequirePackage[letterpaper,margin=1in]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage{newtxtext,newtxmath}
+\RequirePackage{graphicx,booktabs,tabularx,array}
+\RequirePackage{titlesec,caption,float}
+\RequirePackage{xurl}
+\RequirePackage[hidelinks]{hyperref}
+\setlength{\parindent}{0.2in}
+\setlength{\parskip}{0pt}
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\Alph{subsection}}
+\renewcommand{\thesubsubsection}{\arabic{subsubsection}}
+\titleformat{\section}{\centering\bfseries\fontsize{11}{13}\selectfont}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\bfseries}{\thesubsection.}{0.5em}{}
+\titleformat{\subsubsection}{\itshape}{\thesubsubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{3pt}
+\captionsetup{font={small,bf},labelfont=bf,labelsep=quad}
+\captionsetup[figure]{name=Fig.}
+\renewcommand{\footnoterule}{\kern-3pt\hrule width .4\columnwidth\kern2.6pt}
+\pagestyle{plain}

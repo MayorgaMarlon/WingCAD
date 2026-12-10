@@ -41,23 +41,42 @@ def read_vtk(path):
     return triangles, fields["Cp"], fields["F"]
 
 
-def section(triangles, cp, eta):
-    # Exact plane/triangle intersections; plotted Cp is constant on each panel.
+def section_samples(triangles, cp, eta):
+    """Return x/c, Cp, cell ID and segment bounds, without interpolating Cp.
+
+    Deduplicate vertex intersections before computing the segment midpoint.
+    Half-open span ownership avoids counting both sides of an interior mesh row.
+    """
     y = max(eta*B/2, 1e-8)
     records = [[],[]]
-    for tri, value in zip(triangles,cp):
-        if not tri[:,1].min() <= y <= tri[:,1].max():
+    for cell_id, (tri, value) in enumerate(zip(triangles,cp)):
+        if not tri[:,1].min() <= y < tri[:,1].max():
             continue
         pts = []
         for a,b in zip(tri,np.roll(tri,-1,axis=0)):
             if (a[1]-y)*(b[1]-y) <= 0 and abs(b[1]-a[1]) > 1e-12:
-                pts.append(a+(b-a)*(y-a[1])/(b[1]-a[1]))
-        if len(pts) < 2 or np.linalg.norm(pts[0]-pts[1]) < 1e-10:
+                point=a+(b-a)*(y-a[1])/(b[1]-a[1])
+                if not any(np.linalg.norm(point-p)<1e-10 for p in pts):
+                    pts.append(point)
+        if len(pts) != 2 or np.linalg.norm(pts[0]-pts[1]) < 1e-10:
             continue
         point = np.mean(pts,axis=0)
         side = 0 if point[2]>=0 else 1
-        records[side].append(((point[0]-abs(y))/C, value))
-    return [np.array(sorted(r)) for r in records]
+        bounds=sorted((p[0]-abs(y))/C for p in pts)
+        records[side].append(((point[0]-abs(y))/C, value, cell_id, *bounds))
+    return [np.array(sorted(r),dtype=float).reshape(-1,5) for r in records]
+
+
+def section(triangles, cp, eta):
+    return [r[:,:2] for r in section_samples(triangles,cp,eta)]
+
+
+def section_plot_segments(samples):
+    """Draw each constant cell value over its actual cut interval, without ramps."""
+    points=np.full((len(samples),3,2),np.nan)
+    points[:,0,0]=samples[:,3];points[:,1,0]=samples[:,4]
+    points[:,:2,1]=samples[:,1,None]
+    return points.reshape(-1,2)
 
 
 def area(poly):

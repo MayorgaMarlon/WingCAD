@@ -1,0 +1,91 @@
+{
+  "candidates": 2322,
+  "retained": 1168,
+  "excluded": 1154,
+  "barycentric_minimum": 0.05,
+  "edge_distance_minimum_m": 1e-05,
+  "upper_retained": 584,
+  "lower_retained": 584,
+  "coverage": [
+    {
+      "eta_min": 0.05,
+      "eta_max": 0.15,
+      "candidates": 246,
+      "retained": 108
+    },
+    {
+      "eta_min": 0.15,
+      "eta_max": 0.25,
+      "candidates": 272,
+      "retained": 164
+    },
+    {
+      "eta_min": 0.25,
+      "eta_max": 0.35,
+      "candidates": 282,
+      "retained": 170
+    },
+    {
+      "eta_min": 0.35,
+      "eta_max": 0.44999999999999996,
+      "candidates": 260,
+      "retained": 104
+    },
+    {
+      "eta_min": 0.44999999999999996,
+      "eta_max": 0.5499999999999999,
+      "candidates": 204,
+      "retained": 80
+    },
+    {
+      "eta_min": 0.5499999999999999,
+      "eta_max": 0.65,
+      "candidates": 266,
+      "retained": 108
+    },
+    {
+      "eta_min": 0.65,
+      "eta_max": 0.75,
+      "candidates": 278,
+      "retained": 164
+    },
+    {
+      "eta_min": 0.75,
+      "eta_max": 0.85,
+      "candidates": 270,
+      "retained": 166
+    },
+    {
+      "eta_min": 0.85,
+      "eta_max": 0.95,
+      "candidates": 244,
+      "retained": 104
+    }
+  ],
+  "meshes": [
+    {
+      "case": "c36_s16",
+      "min_barycentric": 0.1111111111108578,
+      "min_edge_distance_m": 0.00020949511556012248
+    },
+    {
+      "case": "c36_s24",
+      "min_barycentric": 0.33333333333315013,
+      "min_edge_distance_m": 0.0006181024809367487
+    },
+    {
+      "case": "c36_s36",
+      "min_barycentric": 0.16666666666652238,
+      "min_edge_distance_m": 0.0003208419048472485
+    }
+  ],
+  "inputs": {
+    "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\nodes.csv": "f759c38a128c592a1747978f5b1b4d783775e2e7eb1fde562aad35b47f0e619e",
+    "exports\\flowpanel\\weber\\shared_mode_span\\c36_s16\\cells.csv": "710ef1a95c7088e395899d22a67d20a545628cd13fa996c41e414058639d24ea",
+    "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\nodes.csv": "7f073f6c265c7bea9205d2efcfe2c6613b922d383fc8f5de538d531c11769d5c",
+    "exports\\flowpanel\\weber\\shared_mode_span\\c36_s24\\cells.csv": "429111e4a263fabc8aec0f4ee4892e3e99f7f34dc6edc57aa98c7595e61d0bb3",
+    "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\nodes.csv": "67ea26a213e928af07af563d893f94f57e82bb8a043fc29efb31a79146c17328",
+    "exports\\flowpanel\\weber\\shared_mode_span\\c36_s36\\cells.csv": "817be04583da0f6cd2c942d2c6579fb3aadb7a04162145c112965d31bc2299cf"
+  },
+  "note": "Selection uses only geometry before evaluating velocity. Restricted sample domain; not whole-wing convergence. No force panels removed."
+}

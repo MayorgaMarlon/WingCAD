@@ -1,5 +1,6 @@
 """WingCAD-only directional refinement: fixed CAD, pressure method and criteria."""
 from pathlib import Path
+import argparse
 import csv
 import hashlib
 import json
@@ -19,17 +20,21 @@ from analysis.flowpanel.sweptwing.compare import B, C, Q, L, D
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--extended-span', action='store_true', help='Include c36_s54 and c54_s54 without changing the pressure method or thresholds')
+    args = parser.parse_args()
+    extended_chords = (36, 54, 72) if args.extended_span else (72,)
     base = ROOT/'exports/flowpanel/weber'
-    output = Path(__file__).parent/'results/stability'
+    output = Path(__file__).parent/'results'/('stability_extended' if args.extended_span else 'stability')
     output.mkdir(parents=True, exist_ok=True)
     cases = {}
     samples = {}
     provenance = []
     x, eta = np.meshgrid(np.linspace(.01, .99, 121), np.linspace(.05, .95, 25))
     for nc in (36, 54, 72, 108):
-        for ns in ((16, 24, 36, 54) if nc == 72 else (16, 24, 36)):
+        for ns in ((16, 24, 36, 54) if nc in extended_chords else (16, 24, 36)):
             key = f'c{nc}_s{ns}'
-            if nc <= 54:
+            if nc <= 54 and ns <= 36:
                 folder = base/'directional_bounded'/key
             elif (nc, ns) == (72, 24):
                 folder = base/'chord_resolved/medium'
@@ -71,7 +76,7 @@ def main():
     criteria = json.loads((base/'chord_resolved/criteria.json').read_text())
     pairs = []
     sequences = [('chord', f's{ns}', [f'c{nc}_s{ns}' for nc in (36, 54, 72, 108)]) for ns in (16, 24, 36)]
-    sequences += [('span', f'c{nc}', [f'c{nc}_s{ns}' for ns in ((16, 24, 36, 54) if nc == 72 else (16, 24, 36))]) for nc in (36, 54, 72, 108)]
+    sequences += [('span', f'c{nc}', [f'c{nc}_s{ns}' for ns in ((16, 24, 36, 54) if nc in extended_chords else (16, 24, 36))]) for nc in (36, 54, 72, 108)]
     sequence_passes = []
     for direction, fixed, names in sequences:
         checks = []
@@ -100,14 +105,14 @@ def main():
         for ns in (16, 24, 36):
             axes[0, col].plot((36, 54, 72, 108), [cases[f'c{nc}_s{ns}'][coefficient] for nc in (36, 54, 72, 108)], 'o-', label=f'span={ns}')
         for nc in (36, 54, 72, 108):
-            spans = (16, 24, 36, 54) if nc == 72 else (16, 24, 36)
+            spans = (16, 24, 36, 54) if nc in extended_chords else (16, 24, 36)
             axes[1, col].plot(spans, [cases[f'c{nc}_s{ns}'][coefficient] for ns in spans], 'o-', label=f'chord={nc}')
         for row, label in enumerate(('Chord intervals per surface', 'Span intervals per half-wing')):
             axes[row, col].set(xlabel=label, ylabel=coefficient); axes[row, col].grid(alpha=.2); axes[row, col].legend()
     fig.tight_layout(); fig.savefig(output/'directional.png', dpi=170); plt.close(fig)
     fig, axes = plt.subplots(1, 2, figsize=(12, 4))
     for nc in (36, 54, 72, 108):
-        spans = (16, 24, 36, 54) if nc == 72 else (16, 24, 36)
+        spans = (16, 24, 36, 54) if nc in extended_chords else (16, 24, 36)
         for ax, quantity in zip(axes, ('Cp_min', 'CD_outer_5_percent')):
             ax.plot(spans, [cases[f'c{nc}_s{ns}'][quantity] for ns in spans], 'o-', label=f'chord={nc}')
             ax.set(xlabel='Span intervals per half-wing', ylabel=quantity); ax.grid(alpha=.2); ax.legend()
@@ -116,9 +121,18 @@ def main():
     checks = ''.join(f'<tr><td>{p["direction"]}: {p["old"]} → {p["new"]}</td>'+''.join(f'<td>{p[k]:.5g}</td>' for k in ('CL_relative_percent', 'CD_relative_percent', 'Cp_rms', 'Cp_p95'))+f'<td>{p["passed"]}</td></tr>' for p in pairs)
     sequence_rows = ''.join(f'<li>{p["direction"]}, {p["fixed"]}: {p["two_successive_passes"]}</li>' for p in sequence_passes)
     final_pair = next(p for p in pairs if p['old']=='c72_s36' and p['new']=='c72_s54')
+    extension_note = ''
+    if args.extended_span:
+        new_pairs = [p for p in pairs if p['new'] in ('c36_s54', 'c54_s54')]
+        extension_note = '<h2>Ampliaci?n de envergadura: 36 a 54 intervalos por semiala</h2><ul>'
+        for pair in new_pairs:
+            extension_note += (f"<li>{pair['old']} ? {pair['new']}: ?CL={pair['CL_relative_percent']:.3f}%, "
+                               f"?CD={pair['CD_relative_percent']:.3f}%, Cp RMS={pair['Cp_rms']:.6f}, "
+                               f"Cp p95={pair['Cp_p95']:.6f}. Cumple: {pair['passed']}.</li>")
+        extension_note += '</ul><p>Se conservan todos los resultados y umbrales anteriores. Refinar s?lo la envergadura no demuestra convergencia simult?nea.</p>'
     html = f'''<!doctype html><html lang="es"><meta charset="utf-8"><title>Estabilidad propia de WingCAD</title>
 <style>body{{font:16px system-ui;max-width:1350px;margin:30px auto;padding:15px;color:#183047}}td,th{{padding:9px;border-bottom:1px solid #ccc}}table{{border-collapse:collapse}}img{{width:100%}}</style>
-<h1>WingCAD: refinamiento independiente de cuerda y envergadura</h1>
+<h1>WingCAD: refinamiento independiente de cuerda y envergadura</h1>{extension_note}
 <p><strong>Resultado: la estabilidad global mejora, pero la presión local todavía falla.</strong> En la extensión c72_s36 → c72_s54, CL cambia {final_pair['CL_relative_percent']:.3f}% y CD {final_pair['CD_relative_percent']:.3f}%; Cp RMS={final_pair['Cp_rms']:.6f}, frente al límite 0,02. El Cp mínimo pasa de {cases['c72_s36']['Cp_min']:.3f} a {cases['c72_s54']['Cp_min']:.3f}, en ambos casos junto a la punta. No se declara convergencia.</p>
 <p>Mismo CAD, condiciones, puntas abiertas, raíz conectada, distribución bounded, triangulación simétrica y reconstrucción lineal de presión. No se usa FLOWPanel de referencia como objetivo de ajuste.</p>
 <p>Las filas exploran resolución de cuerda y las columnas envergadura por separado. No basta que una dirección se estabilice: la otra puede seguir cambiando el resultado. Las últimas dos parejas deben cumplir CL ≤1%, CD ≤5%, Cp RMS ≤0,02 y p95 ≤0,05. Dominio local: x/c=0,01…0,99 y 2y/b=0,05…0,95; extremos excluidos sólo de ese criterio local, nunca de la fuerza total.</p>

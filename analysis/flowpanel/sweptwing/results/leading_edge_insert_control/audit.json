@@ -1,0 +1,39 @@
+{
+  "comparison": [
+    {
+      "study": "uniform_span_arc",
+      "panels": 15552,
+      "CL_relative_percent": 1.7817744982421502,
+      "CD_relative_percent": 10.018985319032247,
+      "Cp_rms": 0.022931951605712635,
+      "Cp_p95": 0.04612226017152403,
+      "LE_aspect_max": 51.260416763943745,
+      "LE_quality_min": 0.03381688471478854,
+      "converged": false
+    },
+    {
+      "study": "leading_edge_insert_control",
+      "panels": 18432,
+      "CL_relative_percent": 1.8159067443183519,
+      "CD_relative_percent": 16.010519659175326,
+      "Cp_rms": 0.027789666147961474,
+      "Cp_p95": 0.05316352355981223,
+      "LE_aspect_max": 102.66623564835153,
+      "LE_quality_min": 0.01688439084631303,
+      "converged": false
+    }
+  ],
+  "inputs": [
+    {
+      "path": "exports\\flowpanel\\weber\\uniform_span_arc\\comparison\\convergence.json",
+      "sha256": "347188b77a9fa82ddc4c432dae40147797bd803aab29f4d036ee68a9ba600a19"
+    },
+    {
+      "path": "exports\\flowpanel\\weber\\leading_edge_insert_control\\comparison\\convergence.json",
+      "sha256": "23cfd244aebf0cc37d9a748dee89d2c07bb3b98c9054f0aec0adc42700b581fd"
+    }
+  ],
+  "LE_interior_delta_CD_original": 0.0005394821742648486,
+  "LE_interior_delta_CD_inserted": 0.0008643257256699734,
+  "decision": "Rejected: no convergence improvement. Local chord insertion also worsens triangle anisotropy; this does not prove which mechanism dominates."
+}

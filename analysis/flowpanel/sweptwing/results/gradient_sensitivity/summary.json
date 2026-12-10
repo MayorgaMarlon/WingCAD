@@ -1,0 +1,46 @@
+[
+  {
+    "method": "conditioned_10",
+    "CL": 0.2654705370963203,
+    "CD": 0.005060877809253357,
+    "Cp_min": -2.8405614233402128,
+    "CL_change_percent": 1.0098147698105464,
+    "CD_change_percent": 5.10137674483,
+    "simultaneous_passed": false,
+    "all_pairs_passed": false,
+    "report": "../tip_conditioned_10/report.html"
+  },
+  {
+    "method": "conditioned_100",
+    "CL": 0.2654260229625292,
+    "CD": 0.004816694321139759,
+    "Cp_min": -3.124791051410825,
+    "CL_change_percent": 1.0367402598332243,
+    "CD_change_percent": 6.328843564007491,
+    "simultaneous_passed": false,
+    "all_pairs_passed": false,
+    "report": "../tip_conditioned_100/report.html"
+  },
+  {
+    "method": "conditioned_1000",
+    "CL": 0.26372124015124493,
+    "CD": 0.003559970357305122,
+    "Cp_min": -3.124791051410825,
+    "CL_change_percent": 1.0763909687819373,
+    "CD_change_percent": 10.425827712839396,
+    "simultaneous_passed": false,
+    "all_pairs_passed": false,
+    "report": "../tip_conditioned_1000/report.html"
+  },
+  {
+    "method": "native_topology",
+    "CL": 0.2574032113006528,
+    "CD": 0.0029532531846719057,
+    "Cp_min": -5.812682262412406,
+    "CL_change_percent": 0.28426108693724306,
+    "CD_change_percent": 5.095028417061376,
+    "simultaneous_passed": false,
+    "all_pairs_passed": false,
+    "report": "../tip_native_validation/report.html"
+  }
+]

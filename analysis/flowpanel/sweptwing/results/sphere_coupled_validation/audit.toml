@@ -1,0 +1,193 @@
+Cp_RMS_limit = 0.05
+note = "Same solved Gamma and principal velocity per mesh. Closed smooth sphere does not validate open wing edges."
+analytic_velocity = "1.5 (e_x - rhat_x rhat), unit sphere, Uinf=1"
+complete = true
+
+[[cases]]
+constant_response_max = 4.996003610813204e-16
+Cp_max = 0.7664211839634552
+Cp_min = -0.9978527860856108
+method = "native"
+velocity_vector_RMS_error = 0.08541851749250733
+Cp_RMS_error = 0.19657347686886795
+principal_normal_RMS = 7.58578812694395e-15
+panels = 80
+Cp_max_error = 0.38174645739966784
+velocity_normal_RMS = 7.573875879203552e-15
+[[cases]]
+constant_response_max = 4.996003610813204e-16
+Cp_max = 0.7449891749426789
+Cp_min = -1.1011154171679016
+method = "least_squares"
+velocity_vector_RMS_error = 0.05633087577019918
+Cp_RMS_error = 0.13214365336948722
+principal_normal_RMS = 7.58578812694395e-15
+panels = 80
+Cp_max_error = 0.23040054333693094
+velocity_normal_RMS = 7.583318483686897e-15
+[[cases]]
+constant_response_max = 4.996003610813204e-16
+Cp_max = 0.7664211839634552
+Cp_min = -0.9978527860856108
+method = "constant_consistent"
+velocity_vector_RMS_error = 0.0854185174925074
+Cp_RMS_error = 0.196573476868868
+principal_normal_RMS = 7.58578812694395e-15
+panels = 80
+Cp_max_error = 0.38174645739966784
+velocity_normal_RMS = 7.589491385914894e-15
+[[cases]]
+constant_response_max = 4.996003610813204e-16
+Cp_max = 0.7495416464111242
+method = "tangent_consistent"
+velocity_vector_RMS_error = 0.05847642202853626
+fallback_cells = 0
+Cp_RMS_error = 0.1374967972676658
+panels = 80
+velocity_normal_RMS = 7.593848786439065e-15
+Cp_min = -1.150999830288884
+condition_limit = 100.0
+principal_normal_RMS = 7.58578812694395e-15
+maximum_retained_condition = 1.2134935945545609
+Cp_max_error = 0.2828745526138987
+[[cases]]
+constant_response_max = 1.7763568394002505e-15
+Cp_max = 0.9373713622638324
+Cp_min = -1.2619421606878207
+method = "native"
+velocity_vector_RMS_error = 0.05288688018382503
+Cp_RMS_error = 0.11704390032286878
+principal_normal_RMS = 7.148486405344297e-15
+panels = 320
+Cp_max_error = 0.3540327267063037
+velocity_normal_RMS = 7.161350937359015e-15
+[[cases]]
+constant_response_max = 1.7763568394002505e-15
+Cp_max = 0.9361172863390141
+Cp_min = -1.1339660421953277
+method = "least_squares"
+velocity_vector_RMS_error = 0.03632249886403975
+Cp_RMS_error = 0.08939812952711713
+principal_normal_RMS = 7.148486405344297e-15
+panels = 320
+Cp_max_error = 0.17198970873206854
+velocity_normal_RMS = 7.147675798353106e-15
+[[cases]]
+constant_response_max = 1.7763568394002505e-15
+Cp_max = 0.9373713622638328
+Cp_min = -1.2619421606878194
+method = "constant_consistent"
+velocity_vector_RMS_error = 0.05288688018382493
+Cp_RMS_error = 0.11704390032286871
+principal_normal_RMS = 7.148486405344297e-15
+panels = 320
+Cp_max_error = 0.3540327267063037
+velocity_normal_RMS = 7.173567604828438e-15
+[[cases]]
+constant_response_max = 1.7763568394002505e-15
+Cp_max = 0.9354800786556233
+method = "tangent_consistent"
+velocity_vector_RMS_error = 0.03856032733990164
+fallback_cells = 0
+Cp_RMS_error = 0.0913094101152889
+panels = 320
+velocity_normal_RMS = 7.146221775155247e-15
+Cp_min = -1.172984383865753
+condition_limit = 100.0
+principal_normal_RMS = 7.148486405344297e-15
+maximum_retained_condition = 1.273801320805132
+Cp_max_error = 0.18646987010236238
+[[cases]]
+constant_response_max = 2.9976021664879227e-15
+Cp_max = 0.9837103443030054
+Cp_min = -1.3395699560531233
+method = "native"
+velocity_vector_RMS_error = 0.03361430145413528
+Cp_RMS_error = 0.0689423823535962
+principal_normal_RMS = 1.9700449609298646e-14
+panels = 1280
+Cp_max_error = 0.33863796069915475
+velocity_normal_RMS = 1.9678942610697988e-14
+[[cases]]
+constant_response_max = 2.9976021664879227e-15
+Cp_max = 0.9836000575835249
+Cp_min = -1.2147908377084629
+method = "least_squares"
+velocity_vector_RMS_error = 0.0211919199771493
+Cp_RMS_error = 0.052731216469402466
+principal_normal_RMS = 1.9700449609298646e-14
+panels = 1280
+Cp_max_error = 0.12664340841311716
+velocity_normal_RMS = 1.9702165568572983e-14
+[[cases]]
+constant_response_max = 2.9976021664879227e-15
+Cp_max = 0.9837103443030057
+Cp_min = -1.3395699560531251
+method = "constant_consistent"
+velocity_vector_RMS_error = 0.03361430145413536
+Cp_RMS_error = 0.06894238235359633
+principal_normal_RMS = 1.9700449609298646e-14
+panels = 1280
+Cp_max_error = 0.33863796069915475
+velocity_normal_RMS = 1.9710044314024133e-14
+[[cases]]
+constant_response_max = 2.9976021664879227e-15
+Cp_max = 0.9834482964287078
+method = "tangent_consistent"
+velocity_vector_RMS_error = 0.023047038790627285
+fallback_cells = 0
+Cp_RMS_error = 0.054533882852857235
+panels = 1280
+velocity_normal_RMS = 1.96992595018067e-14
+Cp_min = -1.2407079792980817
+condition_limit = 100.0
+principal_normal_RMS = 1.9700449609298646e-14
+maximum_retained_condition = 1.287376789217721
+Cp_max_error = 0.13425000352194116
+[[cases]]
+constant_response_max = 7.105427357601002e-15
+Cp_max = 0.9958458010071967
+Cp_min = -1.3648891718186422
+method = "native"
+velocity_vector_RMS_error = 0.022271627108678745
+Cp_RMS_error = 0.04195346065243875
+principal_normal_RMS = 1.1505281441213465e-13
+panels = 5120
+Cp_max_error = 0.3317626342251434
+velocity_normal_RMS = 1.1504970218193507e-13
+[[cases]]
+constant_response_max = 7.105427357601002e-15
+Cp_max = 0.9958402151266686
+Cp_min = -1.2518677046722178
+method = "least_squares"
+velocity_vector_RMS_error = 0.012471517824075823
+Cp_RMS_error = 0.03073209439181491
+principal_normal_RMS = 1.1505281441213465e-13
+panels = 5120
+Cp_max_error = 0.09853866695477054
+velocity_normal_RMS = 1.1505247488687403e-13
+[[cases]]
+constant_response_max = 7.105427357601002e-15
+Cp_max = 0.9958458010071964
+Cp_min = -1.3648891718186462
+method = "constant_consistent"
+velocity_vector_RMS_error = 0.02227162710867872
+Cp_RMS_error = 0.04195346065243861
+principal_normal_RMS = 1.1505281441213465e-13
+panels = 5120
+Cp_max_error = 0.3317626342251434
+velocity_normal_RMS = 1.150405251021253e-13
+[[cases]]
+constant_response_max = 7.105427357601002e-15
+Cp_max = 0.9958116813389609
+method = "tangent_consistent"
+velocity_vector_RMS_error = 0.013970168417198139
+fallback_cells = 0
+Cp_RMS_error = 0.032453356813818196
+panels = 5120
+velocity_normal_RMS = 1.150508729156445e-13
+Cp_min = -1.2758009875556588
+condition_limit = 100.0
+principal_normal_RMS = 1.1505281441213465e-13
+maximum_retained_condition = 1.290695761411197
+Cp_max_error = 0.10624711296616152
