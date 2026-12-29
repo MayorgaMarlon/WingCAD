@@ -1,0 +1,35 @@
+{
+  "Gamma_WingCAD_c122_s81_cosine": {
+    "CL_wake": 0.26134749813285957,
+    "CD_trefftz": 0.004830232606223527,
+    "span_strips": 162,
+    "speed_mps": 30.0,
+    "aoa_deg": 4.2
+  },
+  "WingCAD_source": "C:\\Users\\PERSONAL\\Desktop\\WingCAD\\exports\\flowpanel\\weber\\tip_cosine_solved_20261110\\c122_s81",
+  "WingCAD_solver_hash_saved": "da4751cd1ff5ed1e8828ab5676718e377905bec4556c1b18847e56d52cde3cb1",
+  "WingCAD_solver_hash_current": "da4751cd1ff5ed1e8828ab5676718e377905bec4556c1b18847e56d52cde3cb1",
+  "Gamma_FLOWPanel_18x60": {
+    "CL_wake": 0.27855254643643246,
+    "CD_trefftz": 0.0055279166922080816,
+    "span_strips": 120,
+    "speed_mps": 30.0,
+    "aoa_deg": 4.2
+  },
+  "tutorial_source": "C:\\Users\\PERSONAL\\Desktop\\WingCAD\\exports\\flowpanel\\weber\\tutorial_n18_s60_20261111",
+  "native_winding_signs": {
+    "L": 1.0,
+    "R": -1.0
+  },
+  "tutorial_original_source_sha256": "943be6f413f051f67df493e75477dfb79132978622992a1784c05093f9bfe3c1",
+  "tutorial_span_width_min_mm": 3.7715151515151923,
+  "tutorial_span_width_max_mm": 37.715151515151476,
+  "tutorial_first_root_width_mm": 37.715151515151476,
+  "tutorial_last_tip_width_mm": 3.7715151515151923,
+  "CPoffset": {
+    "WingCAD_body": 1e-14,
+    "WingCAD_actual_parent_center_displacement": 0.0,
+    "tutorial_left": 1e-14,
+    "tutorial_right": -1e-14
+  }
+}

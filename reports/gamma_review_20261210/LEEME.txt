@@ -1,0 +1,33 @@
+DATOS PARA REVISAR CIRCULACIÓN Y PUNTOS DE CONTROL
+
+WingCAD: c122_s81, distribución coseno, 79.056 triángulos, paneles agrupados.
+Tutorial: n_rfl=18, n_span=60, 25.920 triángulos.
+Ambos: 30 m/s, 4,2 grados, densidad 1,225 kg/m3, envergadura 2,4892 m.
+
+Los CSV Gamma contienen la circulación ligada equivalente por franja de estela:
+salto de intensidad inferior menos superior en el borde de salida, con normales
+normalizadas hacia fuera. No son las incógnitas Gamma de cada panel superficial.
+Unidades m2/s. Se exporta el ala completa con y creciente; eta = 2y/b.
+Cada valor es constante en [y_start_m, y_end_m]. No se interpoló ni suavizó.
+WingCAD tiene 162 franjas; tutorial 120. Para comparar usar los límites físicos,
+no emparejar filas por índice. La mitad derecha del tutorial tiene orientación
+nativa invertida: se invirtieron conectividad y signo de intensidad conjuntamente.
+
+El CSV de anchos contiene 60 filas de la semiala derecha, de raíz a punta.
+La semiala izquierda tiene los mismos anchos por reflexión. Son distancias en y,
+no longitudes sobre la línea barrida del borde de salida.
+
+CPoffset:
+- Tutorial izquierdo: +1e-14; derecho: -1e-14 por normales nativas invertidas.
+- WingCAD agrupado: el objeto se construye con +1e-14, PERO la matriz y las
+  velocidades se evalúan directamente en centers (promedio de cuatro vértices),
+  sin desplazamiento normal. El desplazamiento efectivo de colocación es cero.
+  No interpretar el parámetro del constructor como desplazamiento usado allí.
+- En la ruta nativa el desplazamiento normal es CPoffset multiplicado por
+  la longitud característica del panel; no es directamente una distancia en m.
+
+solve_parent_panels.jl es el archivo actual completo. metadata.json conserva
+los hashes del solucionador actual y del usado en la ejecución guardada para
+que pueda detectarse una revisión diferente. Los hashes de malla se verificaron
+antes de extraer; la fuente nativa instalada coincide con el hash de la ejecución.
+No se ejecutaron simulaciones nuevas ni se modificaron los datos originales.
